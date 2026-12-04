@@ -46,6 +46,13 @@ title_exclude:
   - electrical
   - sales
   - recruit
+  - assistant
+  - coordinator
+  - supervisor
+  - administrator
+  - \bbuyer\b
+  - safety engineer
+  - \bbim\b
   - phd intern only
 # Signals that a role is entry level / student (used for ranking, not filtering)
 entry_signals:
@@ -75,6 +82,6 @@ flag_text:
   - without (the need for )?(current or future )?sponsorship
   - export control
 # US location check: reject when a location clearly names one of these and no US marker
-non_us_markers: [canada, mexico, india, china, taiwan, japan, korea, singapore, germany, netherlands, united kingdom, "\\buk\\b", london, ireland, france, israel, malaysia, philippines, vietnam, brazil, australia, poland, czech, hungary, italy, spain, switzerland, sweden, denmark, belgium, austria, costa rica, thailand]
-us_markers: ["united states", "\\busa?\\b", remote, ", (al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\\b"]
+non_us_markers: [canada, mexico, india, china, taiwan, japan, korea, singapore, germany, netherlands, united kingdom, "\\buk\\b", london, ireland, france, israel, malaysia, philippines, vietnam, brazil, australia, poland, czech, hungary, italy, spain, switzerland, sweden, denmark, belgium, austria, costa rica, thailand, nigeria, kenya, rwanda, ghana, africa, uae, dubai, saudi, qatar, turkey, romania, portugal, finland, norway, new zealand, chile, argentina, colombia, peru]
+us_markers: ["united states", "\\busa?\\b", remote, ",\\s*(al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\\b"]
 max_age_days: 21

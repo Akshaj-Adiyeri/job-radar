@@ -15,16 +15,24 @@ UA = {"User-Agent": "Mozilla/5.0 (job-radar; personal job search)", "Accept": "a
 TIMEOUT = 30
 
 
-def _get(url, **kw):
-    r = requests.get(url, headers=UA, timeout=TIMEOUT, **kw)
+def _retry(fn):
+    for wait in (0, 15, 45, 90):
+        if wait:
+            time.sleep(wait)
+        r = fn()
+        if r.status_code not in (429, 500, 502, 503, 504):
+            break
     r.raise_for_status()
     return r
+
+
+def _get(url, **kw):
+    return _retry(lambda: requests.get(url, headers=UA, timeout=TIMEOUT, **kw))
 
 
 def _post(url, payload):
-    r = requests.post(url, json=payload, headers={**UA, "Content-Type": "application/json"}, timeout=TIMEOUT)
-    r.raise_for_status()
-    return r
+    return _retry(lambda: requests.post(url, json=payload, headers={**UA, "Content-Type": "application/json"},
+                                        timeout=TIMEOUT))
 
 
 def _strip(s):
@@ -52,9 +60,35 @@ def _date(s):
     return ""
 
 
+def greenhouse_html(b, eu=False):
+    host = "job-boards.eu.greenhouse.io" if eu else "job-boards.greenhouse.io"
+    out, seen = [], set()
+    for page in range(1, 6):
+        t = _get(f"https://{host}/{b['slug']}?page={page}").text
+        links = re.findall(r'href="(https://[^"]*?/' + re.escape(b["slug"]) + r'/jobs/(\d+)[^"]*)"[^>]*>(.*?)</a>', t, re.S)
+        new = 0
+        for href, jid, inner in links:
+            if jid in seen:
+                continue
+            seen.add(jid); new += 1
+            parts = [x for x in re.split(r"<[^>]+>", inner) if x.strip()]
+            title = _strip(parts[0]) if parts else ""
+            loc = _strip(parts[-1]) if len(parts) > 1 else ""
+            out.append(dict(company=b["company"], title=title, location=loc, url=href, posted="",
+                            id=f"gh:{b['slug']}:{jid}", text=""))
+        if not new:
+            break
+    return out
+
+
 def greenhouse(b, eu=False):
-    base = "boards-api.eu.greenhouse.io" if eu else "boards-api.greenhouse.io"
-    j = _get(f"https://{base}/v1/boards/{b['slug']}/jobs?content=true").json()
+    if eu:
+        return greenhouse_html(b, eu=True)
+    r = requests.get(f"https://boards-api.greenhouse.io/v1/boards/{b['slug']}/jobs?content=true", headers=UA, timeout=TIMEOUT)
+    if r.status_code == 404:
+        return greenhouse_html(b)
+    r.raise_for_status()
+    j = r.json()
     out = []
     for p in j.get("jobs", []):
         out.append(dict(company=b["company"], title=p.get("title", ""),
@@ -96,7 +130,7 @@ def smartrecruiters(b):
             return out
 
 
-WD_QUERIES = ["engineer", "intern", "new grad", "thermal", "mechanical"]
+WD_QUERIES = ["engineer", "intern"]
 
 
 def workday(b):
@@ -114,9 +148,10 @@ def workday(b):
                 out.append(dict(company=b["company"], title=p.get("title", ""), location=p.get("locationsText", ""),
                                 url=f"https://{b['host']}/{b['site']}{path}", posted=_date(p.get("postedOn")),
                                 id=f"wd:{b['tenant']}:{path.split('_')[-1]}", text=""))
-            if len(posts) < 20:
+            if len(posts) < 20 or offset >= 100:
                 break
-            time.sleep(0.3)
+            time.sleep(2)
+        time.sleep(3)
     return out
 
 

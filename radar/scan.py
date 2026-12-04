@@ -11,6 +11,7 @@ import datetime as dt
 import os
 import re
 import sys
+import time
 import traceback
 
 import yaml
@@ -41,6 +42,8 @@ def is_us(loc):
 def keep(p):
     t = p["title"]
     if not any_rx("title_include", t) or any_rx("title_exclude", t):
+        return False
+    if not re.search(r"engineer|intern|co-?op|graduate|rotation|program|scientist|analyst", t, re.I):
         return False
     if not is_us(p["location"]):
         return False
@@ -88,6 +91,8 @@ def main():
 
     failures, checked = [], 0
     for b in boards:
+        if b["ats"] == "workday":
+            time.sleep(5)
         try:
             posts = FETCHERS[b["ats"]](b)
             checked += 1
