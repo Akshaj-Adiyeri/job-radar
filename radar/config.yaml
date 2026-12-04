@@ -1,0 +1,80 @@
+# job-radar filters for Akshaj Adiyeri (M.S. Aero, UIUC; F-1 -> OPT -> H-1B)
+# Titles must match an include pattern and no exclude pattern (case-insensitive regex).
+title_include:
+  - thermal
+  - \bcfd\b
+  - computational fluid
+  - simulation
+  - aerodynamic
+  - heat transfer
+  - \bhvac\b
+  - mechanical
+  - aerospace
+  - facilit
+  - fluid
+  - propulsion
+  - turbomachin
+  - multiphysics
+  - \bcae\b
+  - test engineer
+  - equipment engineer
+  - process engineer
+  - manufacturing engineer
+  - reliability engineer
+  - quality engineer
+  - hookup
+  - construction engineer
+  - field engineer
+  - application(s)? engineer
+  - rotation(al)?\b
+  - development program
+title_exclude:
+  - \bsenior\b
+  - \bsr\.?\b
+  - \bstaff\b
+  - \bprincipal\b
+  - \blead\b
+  - \bmanager\b
+  - \bdirector\b
+  - \bhead of\b
+  - \bvp\b
+  - \b(ii|iii|iv|v)\b
+  - \b(2|3|4)\b(?!\d)
+  - technician
+  - software
+  - firmware
+  - electrical
+  - sales
+  - recruit
+  - phd intern only
+# Signals that a role is entry level / student (used for ranking, not filtering)
+entry_signals:
+  - new (college )?grad
+  - entry[- ]level
+  - early career
+  - university
+  - graduate
+  - \bintern(ship)?\b
+  - co-?op
+  - \bassociate\b
+  - \bengineer i\b
+  - \blevel 1\b
+  - "2027"
+# Description phrases that disqualify (checked when the board returns description text)
+hard_exclude_text:
+  - u\.?s\.? person
+  - us citizen(ship)? (is )?required
+  - must be a u\.?s\.? citizen
+  - security clearance
+  - \bitar\b
+  - active clearance
+# Description phrases flagged for review (sponsorship wording)
+flag_text:
+  - (not|unable to|cannot|will not|won't) (be able to )?(provide |offer )?(visa )?sponsor
+  - sponsorship is not available
+  - without (the need for )?(current or future )?sponsorship
+  - export control
+# US location check: reject when a location clearly names one of these and no US marker
+non_us_markers: [canada, mexico, india, china, taiwan, japan, korea, singapore, germany, netherlands, united kingdom, "\\buk\\b", london, ireland, france, israel, malaysia, philippines, vietnam, brazil, australia, poland, czech, hungary, italy, spain, switzerland, sweden, denmark, belgium, austria, costa rica, thailand]
+us_markers: ["united states", "\\busa?\\b", remote, ", (al|ak|az|ar|ca|co|ct|de|fl|ga|hi|id|il|in|ia|ks|ky|la|me|md|ma|mi|mn|ms|mo|mt|ne|nv|nh|nj|nm|ny|nc|nd|oh|ok|or|pa|ri|sc|sd|tn|tx|ut|vt|va|wa|wv|wi|wy|dc)\\b"]
+max_age_days: 21

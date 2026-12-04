@@ -1,0 +1,28 @@
+name: refresh sponsors and discover boards
+on:
+  schedule:
+    - cron: "41 9 * * 0"   # Sundays 09:41 UTC
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: radar-data
+  cancel-in-progress: false
+jobs:
+  sponsors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests pyyaml openpyxl
+      - run: python radar/sponsors.py
+      - run: python radar/discover.py
+      - name: commit results
+        run: |
+          git config user.name "job-radar bot"
+          git config user.email "job-radar@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "sponsors + boards $(date -u +%F)" && git pull --rebase && git push)

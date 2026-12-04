@@ -1,0 +1,37 @@
+# Hand-curated employer boards. Discovered boards are added to data/boards.yaml by discover.py.
+# ats: greenhouse | greenhouse_eu | lever | ashby | smartrecruiters | workday | eightfold | rmk | rivian
+# verified: true = checked by hand; false = best guess (scan reports it if it fails)
+- {company: TSMC Arizona, ats: rmk, host: ro.careers.tsmc.com, query: "", location: Arizona, verified: true}
+- {company: TSMC Washington, ats: rmk, host: ro.careers.tsmc.com, query: "", location: Camas, verified: true}
+- {company: Rivian, ats: rivian, host: careers.rivian.com, verified: true}
+- {company: Micron Technology, ats: eightfold, host: micron.eightfold.ai, domain: micron.com, verified: true}
+- {company: Applied Materials, ats: eightfold, host: careers.appliedmaterials.com, domain: appliedmaterials.com, verified: true}
+- {company: GlobalFoundries, ats: eightfold, host: globalfoundries.eightfold.ai, domain: globalfoundries.com, verified: true}
+- {company: Caterpillar / Solar Turbines, ats: workday, host: cat.wd5.myworkdayjobs.com, tenant: cat, site: CaterpillarCareers, verified: true}
+- {company: Jabil, ats: workday, host: jabil.wd5.myworkdayjobs.com, tenant: jabil, site: Jabil_Careers, verified: true}
+- {company: Etched, ats: ashby, slug: etched, verified: true}
+- {company: PhysicsX, ats: greenhouse_eu, slug: earlycareers-px, verified: true}
+- {company: PhysicsX, ats: greenhouse_eu, slug: physicsx, verified: false}
+- {company: Relativity Space, ats: greenhouse, slug: relativity, verified: true}
+- {company: Freeform, ats: greenhouse, slug: freeformfuturecorp, verified: true}
+- {company: Zipline, ats: greenhouse, slug: flyzipline, verified: false}
+- {company: Formlabs, ats: greenhouse, slug: formlabs, verified: false}
+- {company: Quilt, ats: greenhouse, slug: quilt, verified: false}
+- {company: SK hynix America, ats: greenhouse, slug: skhynixamerica, verified: false}
+- {company: Radiant, ats: greenhouse, slug: radiant, verified: false}
+- {company: LiquidStack, ats: greenhouse, slug: liquidstack, verified: true}
+- {company: Accelsius, ats: greenhouse, slug: accelsius, verified: false}
+- {company: Archer Aviation, ats: greenhouse, slug: archer56, verified: false}
+- {company: Joby Aviation, ats: greenhouse, slug: jobyaviation, verified: false}
+- {company: General Motors, ats: workday, host: generalmotors.wd5.myworkdayjobs.com, tenant: generalmotors, site: Careers_GM, verified: false}
+- {company: Hewlett Packard Enterprise, ats: workday, host: hpe.wd5.myworkdayjobs.com, tenant: hpe, site: Jobsathpe, verified: false}
+- {company: Intel, ats: workday, host: intel.wd1.myworkdayjobs.com, tenant: intel, site: External, verified: false}
+- {company: NVIDIA, ats: workday, host: nvidia.wd5.myworkdayjobs.com, tenant: nvidia, site: NVIDIAExternalCareerSite, verified: false}
+- {company: Carrier, ats: workday, host: carrier.wd5.myworkdayjobs.com, tenant: carrier, site: jobs, verified: false}
+- {company: KLA, ats: workday, host: kla.wd1.myworkdayjobs.com, tenant: kla, site: Search, verified: false}
+- {company: Cummins, ats: workday, host: cummins.wd1.myworkdayjobs.com, tenant: cummins, site: CumminsCareers, verified: false}
+- {company: Trane Technologies, ats: workday, host: tranetechnologies.wd5.myworkdayjobs.com, tenant: tranetechnologies, site: Trane_Technologies_Careers, verified: false}
+- {company: Honeywell, ats: workday, host: honeywell.wd5.myworkdayjobs.com, tenant: honeywell, site: Honeywell, verified: false}
+- {company: Vertiv, ats: workday, host: vertiv.wd1.myworkdayjobs.com, tenant: vertiv, site: Vertiv_Careers, verified: false}
+- {company: Lam Research, ats: workday, host: lamresearch.wd1.myworkdayjobs.com, tenant: lamresearch, site: LAM, verified: false}
+- {company: Westinghouse Electric, ats: workday, host: westinghouse.wd1.myworkdayjobs.com, tenant: westinghouse, site: Westinghouse, verified: false}
