@@ -12,6 +12,7 @@ Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern – FEA - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101 |
 | 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101 |
 | 4 | 2026-12-04 | Relativity Space | Vehicle Fluids Engineer I | Long Beach, California, United States | 2026-11-23 |  |  | https://boards.greenhouse.io/relativity/jobs/8929371002?gh_jid=8929371002 |
+| 4 | 2026-12-04 | Applied Materials | 2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA) | Gloucester,MA | 2026-11-24 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790319582593 |
 | 3 | 2026-12-04 | TSMC Arizona | Hookup Construction Engineer I | Phoenix, AZ, US | 2026-11-26 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Hookup-Construction-Engineer-I-AZ-85001/1370915966/ |
 | 3 | 2026-12-04 | Rivian | Early Career - Structural Safety Engineer (CAE) | Irvine, California | 2026-11-13 |  |  | https://careers.rivian.com/careers-home/jobs/35755 |
 | 3 | 2026-12-04 | Micron Technology | New College Grad - Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-03 |  | description not checked | https://micron.eightfold.ai/careers/job/44920629 |
@@ -23,6 +24,7 @@ Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-04 | Relativity Space | New Grad 2027 - Mission Reliability Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002 |
 | 3 | 2026-12-04 | PhysicsX | CFD Engineer | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/physicsx/jobs/4971199101 |
 | 3 | 2026-12-04 | PhysicsX | Simulation Engineer: FEA & Multi body simulation | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/physicsx/jobs/4989941101 |
+| 3 | 2026-12-04 | Applied Materials | Process Engineer New College Grad - BS/MS Degree (Santa Clara, CA) | Santa Clara,CA | 2026-12-03 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790318269579 |
 | 1 | 2026-12-04 | TSMC Arizona | Facilities Contract Coordinator | Phoenix, AZ, US | 2026-11-27 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facilities-Contract-Coordinator-AZ-85001/1357043466/ |
 | 1 | 2026-12-04 | TSMC Arizona | Facility VDC/BIM Engineer - New Fab Design | Phoenix, AZ, US, 85083 | 2026-11-24 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facility-VDCBIM-Engineer-New-Fab-Design-AZ-85083/1054654966/ |
 | 1 | 2026-12-04 | TSMC Arizona | Facilities I&C Engineer | Phoenix, AZ, US, 85083 | 2026-11-23 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facilities-I&amp;C-Engineer-AZ-85083/1065530466/ |
@@ -45,3 +47,4 @@ Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 0 | 2026-12-04 | Rivian | Supplier Development, Industrialization & Quality Engineer - Seats and Safety | Plymouth, Michigan; Normal, Illinois | 2026-11-30 |  |  | https://careers.rivian.com/careers-home/jobs/37900 |
 | 0 | 2026-12-04 | Etched | Manufacturing Test Engineer (Taiwan) | Taoyuan | 2026-11-20 |  |  | https://jobs.ashbyhq.com/Etched/e593a2f6-8f0b-4328-9fd9-b0ff85cf0827 |
 | 0 | 2026-12-04 | Etched | Manufacturing Test Engineer | San Jose | 2026-11-16 |  |  | https://jobs.ashbyhq.com/Etched/9898ef2a-f71f-415e-9033-dab0994290ec |
+| 0 | 2026-12-04 | Rivian | Manufacturing Engineer, Service | Normal, Illinois | 2026-12-04 |  |  | https://careers.rivian.com/careers-home/jobs/39816 |
