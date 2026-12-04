@@ -1,11 +1,16 @@
 # job-radar: new matching postings (first seen 2026-12-01 to 2026-12-04)
 
-Boards checked: 14 ok, 20 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
 | 6 | 2026-12-04 | Relativity Space | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002 |
 | 6 | 2026-12-04 | Relativity Space | New Grad 2027 - Thermal Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8957614002?gh_jid=8957614002 |
+| 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern - Casting Specialist - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101 |
+| 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern – CFD - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043646101 |
+| 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern – Explicit FEA - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044995101 |
+| 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern – FEA - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5043709101 |
+| 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101 |
 | 4 | 2026-12-04 | Relativity Space | Vehicle Fluids Engineer I | Long Beach, California, United States | 2026-11-23 |  |  | https://boards.greenhouse.io/relativity/jobs/8929371002?gh_jid=8929371002 |
 | 3 | 2026-12-04 | TSMC Arizona | Hookup Construction Engineer I | Phoenix, AZ, US | 2026-11-26 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Hookup-Construction-Engineer-I-AZ-85001/1370915966/ |
 | 3 | 2026-12-04 | Rivian | Early Career - Structural Safety Engineer (CAE) | Irvine, California | 2026-11-13 |  |  | https://careers.rivian.com/careers-home/jobs/35755 |
@@ -16,6 +21,8 @@ Boards checked: 14 ok, 20 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-04 | GlobalFoundries | Photolithography Track Equipment Engineer (2026 New College Graduate) | Malta, New York, United States of America | 2026-11-25 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980771087482 |
 | 3 | 2026-12-04 | GlobalFoundries | Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027) | Malta, New York, United States of America | 2026-12-02 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506352 |
 | 3 | 2026-12-04 | Relativity Space | New Grad 2027 - Mission Reliability Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8960854002?gh_jid=8960854002 |
+| 3 | 2026-12-04 | PhysicsX | CFD Engineer | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/physicsx/jobs/4971199101 |
+| 3 | 2026-12-04 | PhysicsX | Simulation Engineer: FEA & Multi body simulation | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/physicsx/jobs/4989941101 |
 | 1 | 2026-12-04 | TSMC Arizona | Facilities Contract Coordinator | Phoenix, AZ, US | 2026-11-27 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facilities-Contract-Coordinator-AZ-85001/1357043466/ |
 | 1 | 2026-12-04 | TSMC Arizona | Facility VDC/BIM Engineer - New Fab Design | Phoenix, AZ, US, 85083 | 2026-11-24 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facility-VDCBIM-Engineer-New-Fab-Design-AZ-85083/1054654966/ |
 | 1 | 2026-12-04 | TSMC Arizona | Facilities I&C Engineer | Phoenix, AZ, US, 85083 | 2026-11-23 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facilities-I&amp;C-Engineer-AZ-85083/1065530466/ |
