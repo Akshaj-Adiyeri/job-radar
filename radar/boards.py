@@ -15,8 +15,8 @@ UA = {"User-Agent": "Mozilla/5.0 (job-radar; personal job search)", "Accept": "a
 TIMEOUT = 30
 
 
-def _retry(fn):
-    for wait in (0, 15, 45, 90):
+def _retry(fn, waits=(0, 15, 45)):
+    for wait in waits:
         if wait:
             time.sleep(wait)
         r = fn()
@@ -31,8 +31,9 @@ def _get(url, **kw):
 
 
 def _post(url, payload):
+    # Workday often answers 429 to cloud IPs: one short retry, then give up so the run stays fast
     return _retry(lambda: requests.post(url, json=payload, headers={**UA, "Content-Type": "application/json"},
-                                        timeout=TIMEOUT))
+                                        timeout=TIMEOUT), waits=(0, 10))
 
 
 def _strip(s):
