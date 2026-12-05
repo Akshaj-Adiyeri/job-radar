@@ -1,6 +1,6 @@
 # job-radar: new matching postings (first seen 2026-12-02 to 2026-12-05)
 
-Boards checked: 15 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
