@@ -1,7 +1,8 @@
-# Board status 2026-12-04
+# Board status 2026-12-05
 
-16 boards OK, 15 failed.
+15 boards OK, 16 failed.
 
+- TSMC Arizona (rmk: ro.careers.tsmc.com): ReadTimeout: HTTPSConnectionPool(host='ro.careers.tsmc.com', port=443): Read timed out. (read timeout=30)
 - Caterpillar / Solar Turbines (workday: CaterpillarCareers): HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs
 - Jabil (workday: Jabil_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs
 - LiquidStack (greenhouse: liquidstack): HTTPError: 404 Client Error: Not Found for url: https://job-boards.greenhouse.io/liquidstack?page=1
