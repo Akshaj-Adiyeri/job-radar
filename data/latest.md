@@ -1,4 +1,4 @@
-# job-radar: new matching postings (first seen 2026-12-02 to 2026-12-05)
+# job-radar: new matching postings (first seen 2026-12-03 to 2026-12-06)
 
 Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
@@ -41,6 +41,7 @@ Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 1 | 2026-12-04 | Relativity Space | Avionics Production Supervisor, Electro Mechanical | Long Beach, California, United States | 2026-12-03 |  |  | https://boards.greenhouse.io/relativity/jobs/8968660002?gh_jid=8968660002 |
 | 1 | 2026-12-04 | Zipline | Mechanical Test Engineer, Ground Systems | South San Francisco, California, USA | 2026-11-19 |  |  | https://www.zipline.com/open-roles/8209557003?gh_jid=8209557003 |
 | 1 | 2026-12-04 | Zipline | Workplace Administrator / Facilities Supervisor, North Central Region, Nigeria | North Central, Nigeria | 2026-11-16 |  |  | https://www.zipline.com/open-roles/8204583003?gh_jid=8204583003 |
+| 0 | 2026-12-06 | Applied Materials | Process Engineer | Santa Clara,CA | 2026-11-24 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790319257499 |
 | 0 | 2026-12-04 | TSMC Arizona | Photomask Process/Equipment Engineer | Phoenix, AZ, US, 85083 | 2026-12-03 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Photomask-ProcessEquipment-Engineer-AZ-85083/1360044866/ |
 | 0 | 2026-12-04 | TSMC Arizona | Hookup Safety Engineer | 85083, AZ, US | 2026-11-26 |  | description not checked | https://ro.careers.tsmc.com/job/85083-Hookup-Safety-Engineer-AZ/1328903066/ |
 | 0 | 2026-12-04 | TSMC Arizona | Manufacturing Quality and Reliability Engineer | Phoenix, AZ, US, 85083 | 2026-11-24 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Manufacturing-Quality-and-Reliability-Engineer-AZ-85083/1065803466/ |
