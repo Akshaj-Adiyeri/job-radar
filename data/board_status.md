@@ -14,6 +14,6 @@
 - Cummins (workday: CumminsCareers): HTTPError: 429 Client Error: Too Many Requests for url: https://cummins.wd1.myworkdayjobs.com/wday/cxs/cummins/CumminsCareers/jobs
 - Trane Technologies (workday: Trane_Technologies_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://tranetechnologies.wd5.myworkdayjobs.com/wday/cxs/tranetechnologies/
 - Honeywell (workday: Honeywell): HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs
-- Vertiv (workday: Vertiv_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
+- Vertiv (workday: Vertiv_Careers): HTTPError: 422 Client Error: Unprocessable Entity for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
 - Lam Research (workday: LAM): HTTPError: 429 Client Error: Too Many Requests for url: https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs
 - Westinghouse Electric (workday: Westinghouse): HTTPError: 429 Client Error: Too Many Requests for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westinghou
