@@ -10,6 +10,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 6 | 2026-12-07 | Western Digital Technologies, Inc. | Intern - Manufacturing Engineer | Biñan City, LAGUNA, ph | 2026-11-19 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000162620259 |
 | 6 | 2026-12-07 | Alten Technology Usa, Inc. | Thermal Design Engineer | Derby, England, gb | 2026-11-30 | 23 | description not checked | https://jobs.smartrecruiters.com/alten/744000164315697 |
 | 6 | 2026-12-07 | Axon Enterprise, Inc | Mechanical Design Engineer I (Hybrid) | Sterling, Virginia, United States | 2026-11-25 | 13 |  | https://job-boards.greenhouse.io/axon/jobs/8196965003 |
+| 6 | 2026-12-07 | Micron Technology | New College Grad- Dry Etch Equipment Engineer | Boise, Idaho, United States of America | 2026-12-01 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45316376 |
 | 6 | 2026-12-04 | Relativity Space | New Grad 2027 - Aerodynamics Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8957620002?gh_jid=8957620002 |
 | 6 | 2026-12-04 | Relativity Space | New Grad 2027 - Thermal Engineer I | Long Beach, California, United States | 2026-11-24 |  |  | https://boards.greenhouse.io/relativity/jobs/8957614002?gh_jid=8957614002 |
 | 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern - Casting Specialist - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5044387101 |
