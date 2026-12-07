@@ -31,9 +31,17 @@ def any_rx(key, s):
     return any(r.search(s or "") for r in RX[key])
 
 
+CC_TAIL = re.compile(r",[^,]+,\s*([a-z]{2})\s*$")  # SmartRecruiters style "City, Region, cc" (lowercase country code)
+
+
 def is_us(loc):
     if not loc:
         return True
+    m = CC_TAIL.search(loc)
+    if m:
+        return m.group(1) == "us"
+    if any_rx("non_us_markers", loc) and not re.search(r"united states|\busa\b", loc, re.I):
+        return False
     if any_rx("us_markers", loc):
         return True
     return not any_rx("non_us_markers", loc)
