@@ -84,8 +84,24 @@ def recent_files(n_years=2):
     return found
 
 
+def _load(src):
+    """Workbook bytes from a URL or a local file path."""
+    if os.path.exists(src):
+        print("reading", src, flush=True)
+        with open(src, "rb") as f:
+            return f.read()
+    print("downloading", src, flush=True)
+    r = requests.get(src, timeout=900, headers=HEADERS)
+    r.raise_for_status()
+    return r.content
+
+
 def main():
-    files = recent_files()
+    # DOL's CDN refuses GitHub Actions IPs (HTTP 403), so the weekly run usually can't download.
+    # Quarterly refresh: download the latest LCA_Disclosure_Data_FY*_Q*.xlsx files in a browser, then run
+    #   python radar/sponsors.py path/to/FY2026_Q4.xlsx path/to/FY2025_Q4.xlsx
+    # and commit data/sponsors.csv. Pass the latest cumulative file of each fiscal year only.
+    files = sys.argv[1:] or recent_files()
     if not files:
         if os.path.exists(os.path.join(DATA, "sponsors.csv")):
             print("::warning::no DOL files reachable; keeping the existing data/sponsors.csv")
@@ -94,10 +110,7 @@ def main():
     agg = collections.defaultdict(lambda: {"name": "", "total": 0, "lane": 0, "titles": collections.Counter(),
                                            "states": collections.Counter(), "soc": collections.Counter()})
     for url in files:
-        print("downloading", url, flush=True)
-        r = requests.get(url, timeout=900, headers=HEADERS)
-        r.raise_for_status()
-        wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True)
+        wb = openpyxl.load_workbook(io.BytesIO(_load(url)), read_only=True)
         ws = wb.active
         rows = ws.iter_rows(values_only=True)
         hdr = [str(h or "").strip().upper() for h in next(rows)]
@@ -136,7 +149,7 @@ def main():
                         "; ".join(t for t, _ in a["titles"].most_common(4)),
                         " ".join(s for s, _ in a["states"].most_common(4)),
                         " ".join(f"{s}:{n}" for s, n in a["soc"].most_common())])
-    print("employers:", sum(1 for a in agg.values() if a["total"] >= 3), "files:", files)
+    print("employers:", sum(1 for a in agg.values() if a["total"] >= 3), "files:", [os.path.basename(f) for f in files])
 
 
 if __name__ == "__main__":

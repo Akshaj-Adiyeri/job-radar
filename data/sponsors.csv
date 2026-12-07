@@ -1,0 +1,754 @@
+key,employer,eng_lcas,lane_title_lcas,top_titles,top_states,by_occupation
+tesla,"Tesla, Inc.",439,0,manufacturing engineer; mechanical design engineer; process engineer; manufacturing equipment engineer,CA TX NV MN,industrial:278 mechanical:113 eng_other:26 chemical:12 materials:8 environmental:2
+apple,Apple Inc.,303,6,system product design engineer; manufacturing quality; product design epm; mechanical engineers,CA TX CO NY,industrial:146 mechanical:123 eng_other:21 materials:11 lane_title:2
+asml,"Asml Us, Lp",188,0,cs technical support engineer 3; mechatronics engineer 3; mechanical engineer 3; applications engineer 3,CT CA OR AZ,mechanical:85 eng_other:58 industrial:42 materials:3
+cummins,Cummins Inc.,166,15,thermal and fluid systems technical specialist; es product specialist; product engineering specialist; systems engineering product specialist,IN MN NC NY,mechanical:116 industrial:40 chemical:4 materials:2 eng_other:2 environmental:1 lane_title:1
+rivian automotive,"Rivian Automotive, Llc",165,7,staff mechanical engineer; sr. process engineer; senior industrial engineer; staff mechanical design engineer,CA IL MI GA,mechanical:89 industrial:67 eng_other:6 chemical:2 lane_title:1
+intellectt,"Intellectt, Inc.",143,1,quality engineer; manufacturing engineer; design quality engineer; validation engineer,CA MN TX IN,mechanical:79 industrial:62 chemical:1 eng_other:1
+intel,Intel Corporation ,120,0,process engineer; packaging engineer; industrial engineer; manufacturing engineer,OR AZ CA NM,materials:115 industrial:5
+l and t technology services,L&T Technology Services Llc,111,0,mechanical engineer; mechanical design engineer; industrial engineer; validation engineer,OH IL CA TX,mechanical:75 industrial:29 eng_other:5 chemical:2
+ford motor,Ford Motor Company,110,16,manufacturing engineer; product development engineer; vehicle crash safety engineer; vev simulation engineer,MI CA OH NC,mechanical:88 industrial:14 lane_title:5 eng_other:2 materials:1
+general motors,General Motors,105,17,design release engineer; computer aided engineering; senior systems engineer; virtual propulsion engineer,MI CA NC IL,mechanical:86 industrial:7 eng_other:6 lane_title:4 materials:1 chemical:1
+kla,Kla Corporation,100,0,mechanical design engineer; product development applications engineer; product development engineer; product engineer,CA MI OR NJ,eng_other:61 mechanical:29 materials:6 industrial:4
+lucid,"Lucid Usa, Inc.",98,8,"sr. manufacturing engineer; sr. plant floor systems engineer; sr. dimensional engineer, vehicle integration; sr. tpm, durability",CA AZ MI WA,mechanical:67 industrial:27 environmental:1 materials:1 lane_title:1 eng_other:1
+amazon com services,Amazon.Com Services Llc,96,1,industrial designer ii; industrial designer iii; hardware development engineer ii; industrial designer i,WA CA TN MA,industrial:84 eng_other:7 mechanical:4 materials:1
+applied materials,"Applied Materials, Inc.",92,0,process engineer; industrial engineer; process support engineer; mechanical engineer,CA TX MA OR,industrial:40 mechanical:21 materials:15 chemical:9 eng_other:7
+fca,Fca Us Llc,75,13,virtual engineering safety technical lead; process conformity/quality management system specialist; driveability & emissions calibration engineer; design release engineer (dre) - power inverter module (pim),MI,mechanical:61 industrial:10 eng_other:2 lane_title:2
+hcl,Hcl America Inc,69,0,senior design lead; design lead; technical architect; senior designer,CA IL MA PA,mechanical:69
+amazon data services,"Amazon Data Services, Inc.",64,0,technical operations engineer ii; technical operations engineer i; tech ops engineer iii; tech ops engineer ii,VA TX WA CA,industrial:61 mechanical:3
+caterpillar,Caterpillar Inc.,52,15,design engineer; senior design engineer; performance / simulation / application engineer; engineering project team leader,IL AZ CA MN,mechanical:31 industrial:10 eng_other:6 lane_title:5
+western digital technologies,"Western Digital Technologies, Inc.",51,0,"staff engineer, hardware development engineering; principal engineer, hardware development engineering; principal engineer, development engineering; senior engineer, development engineering",CA GA,mechanical:18 industrial:12 materials:12 chemical:9
+micron technology,"Micron Technology, Inc.",48,3,supply chain engineer; fab engineer; senior alignment (ma) engineer; semiconductor process engineer,ID VA CA CO,industrial:29 materials:9 mechanical:7 chemical:2 lane_title:1
+intuitive surgical operations,"Intuitive Surgical Operations, Inc.",44,0,senior industrial engineer; manufacturing engineer; mechanical engineer equipment; quality engineer,CA GA,industrial:30 mechanical:9 eng_other:5
+meta platforms,"Meta Platforms, Inc.",43,3,product design engineer; systems integration engineer; camera perception engineer; product designer,CA WA NY LA,industrial:20 mechanical:15 eng_other:5 lane_title:2 materials:1
+zoox,Zoox Inc.,42,2,"manufacturing process quality engineer; senior systems engineer, verification and validation; senior software engineer; verification and validation engineer",CA,industrial:20 mechanical:16 eng_other:5 lane_title:1
+medtronic,"Medtronic, Inc.",42,0,sr. supplier quality engineer; senior manufacturing engineer; principal supplier quality engineer; supplier quality engineer ii,MA MN TX FL,industrial:35 mechanical:4 eng_other:2 materials:1
+google,Google Llc,42,1,manufacturing engineer; technical program manager; program manager; senior manufacturing engineer,CA TX GA IL,industrial:28 mechanical:9 eng_other:3 lane_title:1 environmental:1
+microsoft,Microsoft Corporation,40,0,technical program management; mechanical engineering; supply chain program management; sourcing and category management,WA TX GA AZ,industrial:24 mechanical:14 environmental:1 eng_other:1
+molex,"Molex, Llc",38,8,cae manager - kbgfjg214553-10; process simulation engineer - kbgfjg226707-3; mechanical engineering supervisor - kbgfjg177950-5; project engineer - kbgfjg237967-1,MI IL AR NE,industrial:16 mechanical:16 lane_title:4 materials:1 eng_other:1
+samsung austin semiconductor,"Samsung Austin Semiconductor, Llc",37,0,"engineer ii; senior engineer; senior engineer, product operations; engineer, defect reduction",TX CA,industrial:17 materials:10 environmental:4 mechanical:4 eng_other:2
+vastek,Vastek Inc,36,1,validation engineer; quality engineer; validation and verification program manager; supplier quality engineer,CA MA IL NJ,industrial:36
+infosys,Infosys Limited,36,0,engineering consultant 3- aerospace; engineering consultant 3; engineering project lead 2; engineering consultant 2- automotive,KS TX MI WI,aerospace:28 mechanical:7 industrial:1
+sandisk technologies,"Sandisk Technologies, Inc.",36,0,"senior engineer, industrial engineering; principal engineer, packaging engineering; principal engineer, product development engineering; lead supply chain planning & optimization specialist",CA WA,industrial:24 mechanical:6 materials:4 chemical:2
+hermes microvision,"Hermes Microvision, Inc.",33,0,senior electron optics engineer 1; senior on product performance engineer 1; senior applications engineer 1; senior system industrialisation engineer 1,CA,eng_other:12 industrial:11 mechanical:8 materials:2
+zimmer,"Zimmer, Inc.",31,0,senior quality engineer i; quality senior engineer ii; manufacturing senior engineer i; quality senior engineer i,IN TX UT TN,industrial:31
+lam research,Lam Research Corporation ,30,1,process engineer; field process engineer; mechanical engineer; product engineer,CA OR AZ ID,materials:20 mechanical:7 industrial:2 lane_title:1
+unicon pharma,Unicon Pharma Inc,29,0,validation engineer; validation analyst; validation specialist; cqv engineer,NJ NY NC PA,industrial:27 mechanical:1 eng_other:1
+goken,"Goken America, Llc",29,2,design release engineer iii; sr. design engineer; design engineer ii; design release engineer ii,OH,mechanical:28 eng_other:1
+fusion life sciences technologies,Fusion Life Sciences Technologies Llc,29,0,manufacturing engineer; validation engineer; quality engineer; npi manufacturing engineer,IN MA FL PA,industrial:27 mechanical:2
+siemens industry,"Siemens Industry, Inc.",29,0,specialist engineer; system engineer; mechanical engineer; senior key expert,NC GA PA CA,mechanical:10 industrial:9 eng_other:9 environmental:1
+nd global consulting services,Nd Global Consulting Services Inc.,28,0,validation engineer; cqv engineer; quality engineer; manufacturing engineer,IN NY NJ OH,industrial:27 mechanical:1
+ler techforce,"Ler Techforce, Llc",26,0,senior embedded controls engineer; senior calibration engineer; calibration engineer; principal mechanical development engineer,IN MI VA TX,mechanical:26
+cepheid,Cepheid,25,0,senior process engineer; senior supplier quality engineer; lead process engineer; senior packaging engineer,CA,industrial:20 mechanical:3 eng_other:2
+sathram,Sathram Corporation,25,0,validation engineer; cqv engineer; process engineer/validation engineer; senior process engineer,NH MA NC NJ,industrial:25
+wal mart associates,"Wal-Mart Associates, Inc.",25,0,"manager, automation engineering; senior manager, automation engineering; senior manager, fleet services automation engineering; manager ii, process engineer - supply chain",AR CA GA VA,industrial:22 eng_other:2 mechanical:1
+kelith,"Kelith Group, Inc.",24,0,validation engineer; cqv engineer; automation engineer; csv/cqv engineer,IN NJ MA MD,industrial:24
+redwood materials,"Redwood Materials, Inc.",24,0,senior mechanical engineer; mechanical engineer; staff supplier quality engineer; manufacturing process engineer,NV,mechanical:13 industrial:9 eng_other:1 chemical:1
+united pharma technologies,"United Pharma Technologies, Inc.",23,0,validation engineer; qa specialist; qa csv; sr validation engineer,NY TX NJ MA,industrial:19 mechanical:3 chemical:1
+joby aero,"Joby Aero, Inc.",23,0,electromechanical test engineer; senior technical program manager; composites manufacturing engineer; senior structures/mechanism designer,CA OH,mechanical:11 aerospace:6 industrial:5 eng_other:1
+mastercard technologies,"Mastercard Technologies, Llc",23,0,"lead site reliability engineer; senior site reliability engineer; senior service management engineer; senior specialist, product experience design",MO TX KS NC,industrial:23
+alten technology,"Alten Technology Usa, Inc.",23,0,mechanical engineer; industrial engineer; mechanical engineer - design; automotive engineer - systems,NC MI CA OH,mechanical:16 industrial:7
+amgen,Amgen Inc.,22,0,senior engineer; engineer i; digital product manager; sr engineer,OH RI CA MA,industrial:11 chemical:6 mechanical:5
+tek labs,"Tek Labs, Inc.",22,2,embedded software engineer; validation engineer; test engineer “ supply chain support; systems engineer,IL PA NC MI,mechanical:16 industrial:4 eng_other:2
+milwaukee electric tool,Milwaukee Electric Tool Corporation,21,3,design engineer ii; principal simulation & analysis engineer; design engineer; project leader – value engineering (ve) accessories,WI IL IN,mechanical:17 materials:2 industrial:2
+virginia polytechnic institute and state university,Virginia Polytechnic Institute & State University,21,0,"research scientist; research associate; microfabrication-semiconductor process engineer; team leader, computer vision and machine learning",VA,industrial:6 eng_other:4 mechanical:4 environmental:3 materials:2 aerospace:1 chemical:1
+purdue university,Purdue University,21,0,postdoctoral research associate; research scientist; post-doctoral research associate; post doctoral research associate,IN,mechanical:6 materials:4 eng_other:4 chemical:3 aerospace:3 industrial:1
+honda development and manufacturing,"Honda Development & Manufacturing Of America, Llc",21,4,mechanical development sr. engineer; cae principal engineer; cae sr. engineer; quality assurance sr. engineer,OH,mechanical:19 industrial:2
+novozen healthcare,Novozen Healthcare Llc,21,0,senior design quality engineer; sr. r&d engineer; validation engineer; manufacturing engineer iii,MN IN CT NJ,industrial:13 mechanical:7 chemical:1
+corning research and development,Corning Research & Development Corporation,20,0,"sr engineer; sr. engineer; staff engineer, mechanical - forming equipment; staff engineer",NY NC,mechanical:7 materials:7 eng_other:6
+archer aviation,Archer Aviation Inc.,20,1,"sr. product quality engineer; manufacturing project manager; staff powertrain engineer - eps controls; senior manager, mechanical engineering",CA,industrial:9 aerospace:5 mechanical:5 lane_title:1
+epitec,"Epitec, Inc.",20,0,"design engineer; quality engineer; mechanical, test & validation engineer; system engineer",MI IL GA CA,mechanical:18 industrial:2
+eli lilly and,Eli Lilly And Company,20,0,principal engineer - device and packaging dpem; principal engineer - process; principal engineer - idap ts/ms product; principal scientist,IN NC MA NJ,industrial:13 chemical:4 eng_other:3
+corning,Corning Incorporated,20,2,staff engineer; project development leader; process simulation engineer; sr automation engineer,NY TX NC,mechanical:8 chemical:4 eng_other:4 materials:3 lane_title:1
+thermo fisher scientific,Thermo Fisher Scientific Inc.,19,0,advanced product design specialist; sr. product development engineer; bioprocess development specialist; sr. ppi business systems specialist,MN NJ CA MA,industrial:7 chemical:6 mechanical:5 eng_other:1
+covidien,Covidien Lp,19,0,senior quality engineer; principal supplier quality engineer; principal sourcing engineer; sr. r-d engineer,CA CO UT CT,industrial:15 mechanical:3 eng_other:1
+msr technology,Msr Technology Group Llc,19,0,cw calibration engineer; validation engineer; senior mechanical engineer; product and systems engineer,MI FL CA IN,industrial:10 mechanical:7 eng_other:2
+cummins emission solutions,Cummins Emission Solutions Inc.,18,3,thermal and fluid systems technical specialist; site quality engineer - senior; product systems design engineering product specialist; product systems validation technical specialist,IN WI,mechanical:13 industrial:5
+torc robotics,"Torc Robotics, Inc.",18,2,software engineer ii; senior software engineer; senior systems engineer; senior systems test engineer - simulation,TX MI MN NY,eng_other:15 mechanical:2 lane_title:1
+validation associates,Validation Associates Llc,18,0,validation engineer; materials engineer (validation); industrial engineer; mechanical engineer,NJ PA TX MD,industrial:15 materials:2 mechanical:1
+globalfoundries u s,"Globalfoundries U.S., Inc.",18,0,"sr engineer process engineering; principal eng device engineering; principal eng quality; technology development engineer, ultra-low power (ulp) cmos",NY TX VT,industrial:8 materials:5 eng_other:3 mechanical:2
+ler product design,"Ler Product Design, Llc",18,6,product engineer body; validation engineer - range & efficiency; kbe engineer; design engineer l2,MI OH IL,mechanical:16 industrial:1 aerospace:1
+pentangle tech services,Pentangle Tech Services Llc,17,0,design lead; validation engineer; senior vehicle systems engineer; project engineer,MI NC CA MD,mechanical:9 industrial:5 eng_other:2 aerospace:1
+te connectivity,Te Connectivity Corporation,17,0,"quality & reliability engineer; staff r&d/product development engineer; senior manager, continuous improvement; staff field application engineer",MN PA MI NC,mechanical:13 industrial:4
+populus,Populus Group Llc,17,0,calibration engineer; engineer 4; computer systems validation manager; mechanical enigneer 5,MI GA IL TX,mechanical:8 industrial:6 eng_other:3
+asm,Asm America Inc.,17,0,"snr process engineer ii; senior field process engineer i; engineer i, field service; senior engineer i, systems engineering",AZ TX OR NJ,mechanical:10 materials:6 industrial:1
+battelle memorial institute,Battelle Memorial Institute,17,0,phd intern (chemical engineer); post doctorate research associate (chemical engineer); chemical engineer; systems engineer (energy engineer),WA VA OR,chemical:10 environmental:3 eng_other:2 mechanical:1 industrial:1
+waymo,Waymo Llc,16,3,"systems engineer; system safety engineer; systems test engineer; senior software engineer, simulation ml infrastructure",CA,eng_other:7 mechanical:4 lane_title:3 industrial:2
+becton dickinson and,"Becton, Dickinson And Company",16,0,"senior engineer, human factors; gie epi engineer 3; gie eip engineer 3; sustaining hw delivery lead",CA NJ GA NC,industrial:9 materials:3 eng_other:3 mechanical:1
+st jude medical cardiology division,"St. Jude Medical, Cardiology Division, Inc.",16,0,manufacturing engineer ii; senior quality systems and capa engineer; senior manufacturing process engineer; senior production engineer,MN CA MA,industrial:16
+tata technologies,"Tata Technologies, Inc.",16,2,mechanical engineer; design engineer; cad engineer; automotive functional safety engineer,MI CA IN ND,mechanical:15 industrial:1
+arcadis u s,"Arcadis U.S., Inc.",16,0,staff water engineer; energy/mechanical engineer; project engineer; water engineer 2,NY TX NC KY,environmental:13 mechanical:3
+veenus infotechs,Veenus Infotechs Corporation,16,4,mechanical   engineer; mechanical  engineer; mechanical cae engineer; mechanical engineer,OH MI,mechanical:16
+stanley black and decker,Stanley Black & Decker Inc.,15,0,"engineer iii, mechanical; lead/principal design to verification engineer; advanced manufacturing engineer; global & row program manager, productivity",MD OH MI TX,mechanical:9 industrial:6
+toogann technologies,"Toogann Technologies, Llc",15,1,design engineer; senior design engineer; ux engineer; product engineer,OH MI CA,mechanical:15
+ut battelle oak ridge national laboratory,"Ut-Battelle, Llc (Oak Ridge National Laboratory)",15,6,cfd applications engineer; postdoctoral research associate - heterogenous catalysis; senior instrument design engineer; postdoctoral research associate-thermal energy storage group,TN,chemical:6 mechanical:4 lane_title:3 industrial:1 environmental:1
+tata consultancy services,Tata Consultancy Services Limited,15,0,validation engineer; design engineer; manufacturing engineer; desgin engineer,IN MI CA OH,industrial:10 mechanical:5
+onward technologies,Onward Technologies Inc,15,0,mechanical engineer; sr. mechanical engineer; industrial engineer; mechanical designer,PA OH MI IL,mechanical:13 industrial:2
+core tech construction,Core Tech Construction Corporation,15,0,mechanical engineer,GU,mechanical:15
+auris health,"Auris Health, Inc.",15,0,firmware engineer; staff software engineer - real-time sw; operations quality engineer; sr robotics & control software engineer,CA,eng_other:6 mechanical:6 industrial:3
+tech mahindra,"Tech Mahindra (Americas), Inc",15,0,mechanical engineer; design engineer,IL CA TX KY,mechanical:15
+validit solutions,Validit Solutions Llc,15,0,process validation engineer; sr. system engineer; sr. manufacturing engineer; sr. systems engineer,TX IL MA FL,industrial:15
+ls solutions,"Ls Solutions, Inc.",15,0,validation engineer; quality engineer; technology quality engineer,PA MD CA UT,industrial:15
+caresoft technologies,Caresoft Technologies Inc,15,0,mechanical engineer,MI,mechanical:15
+micron idaho semiconductor manufacturing triton,Micron Idaho Semiconductor Manufacturing (Triton) Llc,14,0,"equipment engineer; lead principal engineer, id1 pee euv equip; sr engineer, td ie ops; us expansion layout engineer",ID,industrial:10 materials:3 chemical:1
+kpit technologies,"Kpit Technologies, Inc.",14,0,technical specialist; technical lead; senior technical leader; senior technical lead,MI IL KS WI,mechanical:11 industrial:3
+stryker,Stryker Corporation,14,0,"staff manufacturing engineer; staff advanced quality engineer; staff quality engineer, post market; staff engineer, engineering",MI CA TX WA,industrial:8 mechanical:5 eng_other:1
+nvidia,Nvidia Corporation,14,1,mechanical engineer; analyst business senior; planner master production; engineer senior mechanical,CA TX VA,industrial:8 mechanical:4 eng_other:1 lane_title:1
+applied intuition,"Applied Intuition, Inc.",14,0,"system safety engineer, vehicle os; system safety engineer; validation engineer; systems engineer, perception - autonomy trucking",CA,industrial:7 mechanical:4 eng_other:3
+akkodis,"Akkodis, Inc.",14,0,design & release engineer; mechatronics - switches dre; mlp trans obd engineer; hil test manager,MI,mechanical:11 industrial:3
+eliquent life sciences,"Eliquent Life Sciences, Inc.",14,0,validation engineer 2; validation engineer; consultant 3; validation engineer 3,DC PA OH IN,industrial:14
+borgwarner pds,Borgwarner Pds (Usa) Inc.,14,0,sr. power electronics mechanical engineer; systems test engineer; sr. embedded software engineer; senior systems engineer,IN MI,mechanical:8 industrial:5 materials:1
+caresoft global technologies,Caresoft Global Technologies Inc,14,0,mechanical engineer; industrial engineer; project manager; manager projects,WI PA AZ SD,industrial:8 mechanical:6
+fuyao glass,Fuyao Glass America Inc.,13,0,product development engineer; design engineer; customer quality engineer; maintenance engineer,OH MI,mechanical:7 industrial:6
+shoolin,"Shoolin, Inc.",13,0,validation engineer; mrp buyer; qa batch record reviewer; process engineer,IN MI CA IL,industrial:10 mechanical:3
+trustees princeton university,The Trustees Of Princeton University,13,0,postdoctoral research associate; associate research scholar; associate professional specialist; associate research scientist,NJ,environmental:5 chemical:4 industrial:1 materials:1 mechanical:1 eng_other:1
+american axle and manufacturing,"American Axle & Manufacturing, Inc. ",13,2,"manager industrial engineering; senior manager, machining tooling & metrology; senior product engineer - actuation; senior mechatronic engineer",MI,mechanical:9 industrial:2 eng_other:1 lane_title:1
+university michigan,University Of Michigan,13,0,postdoctoral research fellow; research assistant professor,MI,materials:4 eng_other:4 chemical:3 environmental:2
+axon enterprise,"Axon Enterprise, Inc",13,0,manufacturing engineer ii; sr. manufacturing engineer i; quality engineer ii; senior mechanical engineer i,AZ VA,industrial:11 mechanical:2
+engineering technology associates,"Engineering Technology Associates, Inc. ",13,6,crash safety cae engineer; mechanical engineer; hil test engineer; product engineer,MI GA,mechanical:12 industrial:1
+entegris,"Entegris, Inc. ",13,0,"senior engineer, solutions engineering; senior engineer, equipment project management; capital equipment project manager; lead production engineer",MA CA IL TX,industrial:9 materials:3 chemical:1
+siemens mobility,"Siemens Mobility, Inc.",13,0,component engineer - rolling stock; lead industrial engineer; component engineer; materials project manager (mpm),CA NC,industrial:7 mechanical:6
+jabil,Jabil Inc.,13,0,industrial engineer iii - liquid cooling server racks; industrial engineer ii; electrical automation engineer; lead automation design engineer,KY CO TN MS,industrial:12 mechanical:1
+unicon sciences,Unicon Sciences,13,0,validation engineer; cqv engineer; project engineer; quality systems consultant,IN IL NY TX,industrial:13
+fedex freight,"Fedex Freight, Inc.",13,0,advisor-operations research; sr advisor-operations research; cust svc project engineer; ops research scientist ii,TN TX IL PA,industrial:13
+harbinger motors,Harbinger Motors Inc.,12,0,"senior mechanical engineer, battery; senior quality engineer, cabin; supplier quality engineer, high voltage systems; staff manufacturing engineer, eol",CA,mechanical:7 industrial:5
+premier life sciences,Premier Life Sciences Llc.,12,0,process engineer; business (labeling) process analyst; validation engineer; design quality engineer,MA IL NC NJ,industrial:5 mechanical:5 chemical:2
+hinduja tech,Hinduja Tech Inc.,12,1,design release engineer; cae engineer; senior lead engineer; lead engineer,MI,mechanical:12
+segula technologies,"Segula Technologies Usa, Inc.",12,0,product engineer; supplier quality engineer; exterior - front lighting “ dre; trim engineer,MI SC,mechanical:9 industrial:3
+massachusetts institute technology,Massachusetts Institute Of Technology,12,0,postdoctoral associate; research scientist; research engineer,MA,chemical:6 aerospace:2 materials:2 environmental:1 mechanical:1
+technosoft services,"Technosoft Services, Inc.",12,0,mechanical design engineer,TX VA OK MI,mechanical:12
+siemens industry software,Siemens Industry Software Inc.,12,1,product manager hpc works; custom ic simulation support manager; project test engineer - senior; presales solution consultant - advanced,MI OH TX GA,mechanical:11 lane_title:1
+aurora operations,"Aurora Operations, Inc.",12,0,"staff quality engineer; senior mechanical design engineer; software engineer ii, map orchestration; staff technical program manager - vehicle hardware v&v",CA PA,mechanical:4 eng_other:4 industrial:4
+productivity team,The Productivity Team Llc,12,0,industrial engineer; materials execution engineer; senior industrial engineer; project engineer,IN MI MO TN,industrial:12
+dassault systemes,Dassault Systemes Americas Corp,12,0,industry process consultant; industry services nam industry process consultant; industry services nam senior solution architect; vibro-acoustics industry process consultant,MI CA TX OH,mechanical:12
+lawrence berkeley national laboratory,Lawrence Berkeley National Laboratory,12,1,optics scientific engineering associate; postdoctoral scholar (bio-nanosensing devices engineering); mechanical research scientist/engineer; facilities civil/structural engineer 3,CA,eng_other:6 chemical:3 mechanical:2 lane_title:1
+bristol myers squibb,Bristol-Myers Squibb Company,11,0,"sr mgr, gxp it quality assurance & e-compliance; senior engineer - lab systems, cell therapy devens; lead engineer, mes, devens biologics digital plant; senior manager, csv & it compliance",MA NJ WA,industrial:9 chemical:1 eng_other:1
+qvalfocus,Qvalfocus Inc.,11,0,validation engineer; project engineer; validation specialist; process data engineer,NJ NY NC NH,industrial:11
+georgia institute technology,Georgia Institute Of Technology,11,0,research engineer ii; postdoctoral fellow; senior research engineer; research scientist ii,GA,mechanical:3 aerospace:3 materials:2 chemical:2 environmental:1
+california department corrections and rehabilitation,California Department Of Corrections And Rehabilitation,11,11,"registered dietitian, correctional facility; psychologist - clinical, correctional facility; clinical social worker (health/correctional facility) safety; clinical social worker (health/correctional facility)safety",CA,lane_title:11
+zt int l,"Zt Group Int'L, Inc.",11,0,staff manufacturing engineer; sr. staff product operations engineer; sr. supplier quality analyst; sr. staff reliability engineer,NJ TX,industrial:11
+cyient,"Cyient, Inc. ",11,1,customer interface sr. manager; senior manager (customer interface); manufacturing engineering manager; lead engineer-stress,CT WA FL OH,mechanical:10 industrial:1
+modernatx,"Modernatx, Inc.",11,0,"engineer iii, manufacturing sciences and technology; sr. engineer i, gxp systems; specialist, manufacturing execution systems; engineer iii, quality assurance",MA,industrial:8 chemical:3
+ryder system,"Ryder System, Inc.",11,0,lead continuous improvement engineer; continuous improvement engineer; manager continuous improvement; senior continuous improvement engineer,PA FL MI IL,industrial:11
+re car,"Re:Car, Inc.",11,2,"flash over-the-air (fota) validation engineer; accessories project manager — interiors & soft goods; battery management system (bms) engineer; senior controls engineer, body",MI IN AZ,mechanical:7 eng_other:2 industrial:2
+nyx,"Nyx, Llc.",11,0,mechanical engineer; quality engineer; industrial engineer; project engineer,MI,mechanical:8 industrial:3
+cymer,"Cymer, Llc",11,0,senior optical engineer 1; general system engineer 1; senior mechanical engineer 2; field service engineer 3,CA OR,mechanical:6 eng_other:4 industrial:1
+altair productdesign,"Altair Productdesign, Inc.",11,3,powertrain controls engineer; product engineer crash & safety; powertrain virtual analysis program lead; design release engineer - intermediate,MI OH IL,mechanical:11
+schlumberger technology,Schlumberger Technology Corporation,10,1,manufacturing engineer; mechanical engineer; supplier quality engineer; mechanical engineer - development,TX,mechanical:6 industrial:3 eng_other:1
+rensselaer polytechnic institute,Rensselaer Polytechnic Institute,10,0,postdoctoral research associate; research engineer,NY CA,materials:5 chemical:3 mechanical:2
+uchicago argonne,"Uchicago Argonne, Llc",10,0,energy systems analyst; postdoctoral appointee; energy systems engineer; fuel/chemical production technology assessment,IL,environmental:6 chemical:3 eng_other:1
+zipline international,Zipline International Inc.,10,0,systems engineer; battery manufacturing engineer; sie lead - mechanical; vibrations test engineer,CA,industrial:5 aerospace:2 mechanical:2 eng_other:1
+berkshire grey,Berkshire Grey Inc.,10,0,principal software engineer; senior software engineer; system engineering manager; installation manager,MA IL TX NH,eng_other:7 mechanical:2 industrial:1
+vertex pharmaceuticals,Vertex Pharmaceuticals Incorporated,10,0,gmp operational quality senior manager; process engineering associate director; process excellence manager; external manufacturing manager,MA CO,industrial:5 chemical:4 materials:1
+amd design,Amd Design Llc,10,0,mts hardware development eng.; mts quality engineer; smts product development eng.; mts product development engineer,NJ WA,mechanical:7 industrial:3
+eaton,Eaton Corporation,10,0,mechanical engineer; senior manufacturing engineer; lead digital controls and embedded software engineer; manager- manufacturing,NC SC TN PA,industrial:6 mechanical:3 eng_other:1
+mainspring energy,"Mainspring Energy, Inc.",10,1,manufacturing engineer; senior commissioning operations engineer; senior cfd modeling engineer; senior mechanical engineer,CA,industrial:5 mechanical:4 eng_other:1
+quantumscape battery,"Quantumscape Battery, Inc.",10,0,"smts, manager; principal mechanical engineer; principal process development engineer, pmts; smts, sr. controls and automation engineer",CA,chemical:3 materials:3 industrial:2 mechanical:1 eng_other:1
+motional ad,Motional Ad Inc.,10,0,associate engineer (av test engineering); senior engineer; principal engineer; senior engineer (autonomy – planning & controls),PA NV MA TX,eng_other:9 industrial:1
+microchip technology,Microchip Technology Inc.,10,0,engineer ii - validation; corporate sustainability engineer; engineer ii-validation; engineer ii - asic verification,AZ NY CA PA,industrial:8 environmental:2
+satyam venture engineering services pvt,Satyam Venture Engineering Services Pvt. Ltd,10,0,engineer; mechanical engineer; manufacturing engineer; design engineer/mechanical engineer,MI CA FL,mechanical:9 industrial:1
+magic leap,"Magic Leap, Inc.",10,0,"senior inkjet engineer; senior manufacturing engineer; sr optical engineer; lead, mechanical engineer, calibration",FL TX,mechanical:7 eng_other:2 materials:1
+ernst and young u s,Ernst & Young U.S. Llp,10,0,industrial engineers - kbgfjg218027-5; industrial engineers - kbgfjg49159-25; industrial engineers - kbgfjg190003-20,NY CA NJ PR,industrial:10
+infosys nova,"Infosys Nova Holdings, Llc",9,0,stress engineer; design engineer; quality engineer; stress engineer lead,TX KS NC,mechanical:6 aerospace:3
+magna services,"Magna Services Of America, Inc.",9,0,"senior research engineer, hardware & sensing; powertrain engineer; program engineer; senior engineer, test robotics",MI,mechanical:6 eng_other:2 industrial:1
+cellink,Cellink Corporation,9,0,"process engineer; manager, quality engineering; manufacturing equipment engineering manager; process engineer ii",CA TX,industrial:4 eng_other:3 mechanical:2
+cnh industrial,Cnh Industrial America Llc,9,0,controls engineer; senior quality engineer; manufacturing integration engineer; plant manufacturing engineer,IL WI ND AZ,mechanical:6 industrial:3
+energy and environmental economics,"Energy And Environmental Economics, Inc.",9,0,associate director - environmental engineer; environmental engineer - senior consultant; environmental engineer (consultant ii); senior managing consultant - environmental engineer,CA MA NY,environmental:9
+detroit diesel,Detroit Diesel Corporation,9,0,technical project management analyst iii; product design engineer iii; quality assurance engineer ii; manufacturing production process engineer iii,MI,industrial:6 mechanical:3
+genentech,"Genentech, Inc.",9,0,associate automation engineer; senior project engineer process automation; senior manager(drug substance manufacturing sciences & tech); technical development principal engineer,CA NC OR,industrial:7 chemical:1 mechanical:1
+niagara bottling,"Niagara Bottling, Llc",9,0,"plm change analyst ii; supply chain solutions associate manager, ci; staff engineer; sr. manager of process engineering",CA CO,industrial:6 mechanical:2 materials:1
+yanfeng international automotive technology i,Yanfeng International Automotive Technology Us I Llc,9,0,validation engineer; senior product engineer; senior advanced manufacturing engineer; programmable logic controller (plc) engineer,MI TN SC,industrial:6 mechanical:3
+apptronik,"Apptronik, Inc.",9,2,"senior engineer - product validation; sr. staff mechanical engineer, thermal simulation & analysis; robotics software engineer, navigation & controls; senior engineering manager, hardware simulation",TX,eng_other:6 industrial:1 mechanical:1 lane_title:1
+california institute technology jet propulsion laboratory,California Institute Of Technology/Jet Propulsion Laboratory,9,0,optical engineer; postdoctoral scholar; microdevices engineer; robotics mechanical engineer,CA,eng_other:5 aerospace:2 chemical:2
+kenco management services,"Kenco Management Services, Llc",9,0,sr. industrial engineer; lead ci engineer; senior operational excellence specialist; sr. director - supply chain solutions,TN TX KS NJ,industrial:9
+traton r and d,Traton R&D Us Llc,9,0,project engineer sr.; project engineer; product engineer; project engineer sr,IL MI,mechanical:9
+psc biotech,Psc Biotech Corporation,9,0,senior validation engineer,CA MO TX CO,chemical:9
+advantage technical resourcing,"Advantage Technical Resourcing, Inc.",9,0,quality engineer; failure analysis engineer; quality engineer iii,IN TX,industrial:9
+nuro,"Nuro, Inc",9,0,senior software engineer; systems engineer; vehicle validation engineer; mechanical engineer,CA,mechanical:8 industrial:1
+gulfstream aerospace,Gulfstream Aerospace Corporation ,9,0,technical specialist ii; stress analysis engineer- technical specialist iii; completions technical specialist iii; operations engineering specialist i,GA,mechanical:5 aerospace:3 industrial:1
+amp solutions,Amp Solutions Llc,9,0,automation/validation engineer; validation engineer; downstream cqv engineer; validation engineer 2,NH NJ NC TX,industrial:9
+smith and nephew,"Smith & Nephew, Inc.",9,0,"senior operational technology engineer - kbgfjg366771-1; manufacturing engineer  - kbgfjg235413-5; robotics engineer, application development  - kbgfjg407645-1; quality assurance engineer 2 - kbgfjg105085-5",TN PA TX OK,industrial:6 mechanical:2 eng_other:1
+wsp,Wsp Usa Inc.,8,2,"facilities designer; senior lead mineral processing engineer; lead consultant, digital solutions; senior consultant, environmental engineering",FL CO NC UT,environmental:5 lane_title:2 materials:1
+pi square technologies,Pi Square Technologies Llc,8,0,embedded software validation engineer; validation engineer; system safety engineer; systems integration engineer,MI IL NJ CA,mechanical:4 industrial:3 eng_other:1
+tsmc arizona,Tsmc Arizona Corporation,8,0,equipment engineer; yield excellence engineer; lithography process engineer; industrial reclaim water plant (irwp) design engineer,AZ,mechanical:5 industrial:1 materials:1 environmental:1
+anvi consulting,"Anvi Consulting, Inc.",8,0,cqv engineer; validation engineer; automation engineer; csv engineer,MA NC IN PA,industrial:8
+hl mando,Hl Mando America Corporation,8,0,systems engineer iii; mechanical engineer v; systems engineer; quality control engineer i,MI GA CA,mechanical:7 industrial:1
+quest global services n a,"Quest Global Services- N.A., Inc.",8,0,mechanical engineer; senior engineer; team lead; controls engineer,PA CO WI CA,mechanical:7 aerospace:1
+vehma international,"Vehma International Of America, Inc.",8,0,senior product engineer; sr. structural engineer; sr. dimensional engineer; senior product engineer ,MI,mechanical:8
+emd millipore,Emd Millipore Corporation,8,1,operational qa specialist; development engineer ii; head of single-use fluid management; dsp quality manager,NH MA,industrial:4 mechanical:3 lane_title:1
+siemens energy,"Siemens Energy, Inc.",8,1,service engineer / gis execution manager; project manager- r&d project; thermal structural design engineer; product design team lead,NC NJ TX PA,mechanical:6 industrial:2
+cbre,"Cbre, Inc.",8,0,senior automation engineer; area maintenance manager; sr. material maintenance manager; es systems sr. engineer,MI MD AR OR,eng_other:6 industrial:2
+magna electronics,"Magna Electronics, Inc.",8,0,engineer i - kpi development; engineer sr - software algorithm; program quality engineer; program manager,MI,mechanical:6 industrial:2
+biosense webster,"Biosense Webster, Inc.",8,0,staff quality engineer; lcm sr. quality engineer; senior r&d engineer; senior supplier quality engineer,CA MN,mechanical:6 industrial:2
+procept biorobotics,Procept Biorobotics Corporation,8,0,senior quality systems engineer; senior manufacturing engineer; manufacturing engineer; senior quality engineer,CA,industrial:8
+danfoss,"Danfoss, Llc",8,0,technical product owner; senior project manager; quality engineer; supply chain project manager,IL FL MI,mechanical:5 industrial:3
+celestica,Celestica Llc ,8,0,"engineer, manufacturing process - kbgfjg435075-2; lead engineer manufacturing process - kbgfjg445964-1; consultant, operations quality - kbgfjg442031-1; lead engineer, manufacturing process - kbgfjg440601-1",TX OR,industrial:6 mechanical:1 eng_other:1
+rivian,"Rivian, Llc",8,0,"staff remanufacturing engineer, quality; channel planner; staff service solutions engineer; manager, demand planning",CA KY SC IL,mechanical:4 industrial:4
+university alabama,The University Of Alabama,8,0,engineering researcher i; postdoctoral fellow; engineering researcher; associate research professional,AL,mechanical:3 materials:3 chemical:1 environmental:1
+lawrence livermore national security,"Lawrence Livermore National Security, Llc",8,0,postdoctoral research staff; research scientist (mechanical engineer); research scientist,CA,mechanical:6 materials:2
+wayve technologies,"Wayve Technologies, Inc",8,0,"platform engineer, machine learning operations; principal roboticist; vehicle validation engineer; hil platform scalability engineer",CA,eng_other:5 industrial:3
+nordstrom,"Nordstrom, Inc.",8,0,industrial engr sr 2; industrial engr sr; industrial engr 2,CA WA FL MD,industrial:8
+alkermes,"Alkermes, Inc. ",8,0,"lead validation engineer i; manager, engineering; lead engineer ii; lead validation engineer ii",OH,industrial:6 mechanical:1 chemical:1
+advanced micro devices,"Advanced Micro Devices, Inc.",8,0,smts product development eng.; pmts packaging engineer; smts hardware development eng.; mts systems design eng.,CA TX AZ,mechanical:6 industrial:2
+lear,Lear Corporation,8,0,senior quality engineer; senior advanced manufacturing engineer; advanced manufacturing engineer ii; senior terminals engineer,MI AL TX,industrial:5 mechanical:3
+quanta manufacturing nashville,"Quanta Manufacturing Nashville, Llc",8,0,manufacturing quality engineer; process engineer; supplier quality engineer,TN,industrial:8
+eshocan,Eshocan Llc,8,1,design engineer; design release engineer; engineer - seat engineering & advanced mobility engineer; electronics system routing engineer,MI CA,mechanical:8
+katalyst healthcares and life sciences,Katalyst Healthcares & Life Sciences Inc.,8,0,validation engineer; mechanical engineering team member; manufacturing engineer,TX NY OH NJ,industrial:6 mechanical:2
+accenture,Accenture Llp,7,0,mes mom senior manager; product engineering senior manager; business architecture senior manager; product & mfg. test eng specialist,NJ LA TX WA,industrial:4 mechanical:3
+woven by toyota u s,"Woven By Toyota, U.S., Inc.",7,0,"senior control engineer; senior machine learning engineer; software engineer; sr machine learning engineer, behavior planning & prediction",CA MI,mechanical:4 eng_other:3
+certainteed,Certainteed Llc,7,0,manufacturing 4.0 automation engineer; environmental engineer; central controls engineer; automation engineer,GA TX KS NY,eng_other:4 environmental:1 mechanical:1 industrial:1
+ncs engineers,"Ncs Engineers, Llc",7,4,"staff engineer water/wastewater facilities; design engineer, water/wastewater engineering; design engineer: water/wastewater engineering",AZ CA,environmental:5 lane_title:2
+form energy,"Form Energy, Inc.",7,0,"staff supplier industrialization engineer, metals; senior manufacturing engineer; staff reliability engineer; senior staff systems engineer",CA WV,industrial:6 mechanical:1
+university california at santa barbara,University Of California At Santa Barbara,7,2,postdoctoral scholar; educational facilities planner; associate specialist,CA,lane_title:2 eng_other:2 chemical:2 mechanical:1
+august bioservices,"August Bioservices, Llc",7,0,"senior director, validation and metrology; validation engineer iii; validation supervisor; manufacturing engineer i",TN,industrial:7
+volvo,"Volvo Group North America, Llc",7,0,project quality manager operations; digital driver; senior technical preparation engineer; cross functional technical leader,NC,industrial:4 mechanical:3
+scout motors,Scout Motors Inc.,7,0,"sr. specialist, obd requirements testing; lead range and energy consumption engineer; specialist, obd integration engineer; system engineer/ fo audio",MI SC,mechanical:6 eng_other:1
+ntess,"Ntess, Llc",7,0,mechanical engineer - engine combustion research; postdoctoral appointee – correlated oxide device physics; postdoctoral appointee – concentrating solar; postdoc appntee - applied combustion resrch experimentalist,CA NM,mechanical:4 eng_other:2 materials:1
+north american lighting,"North American Lighting, Inc.",7,1,design engineer ii; senior cae engineer; sr optical engineer; supervisor-design engineering,MI,mechanical:7
+heil,The Heil Co.,7,0,"manufacturing engineering manager; manufacturing engineer; manufacturing engineer, manager; engineer iv, mechanical",AL,industrial:5 mechanical:2
+may mobility,"May Mobility, Inc.",7,0,senior autonomy engineer; senior machine learning engineer; senior product safety engineer ii; senior systems engineer,MI NC CA VA,eng_other:6 mechanical:1
+sovereign technologies,"Sovereign Technologies, Llc",7,0,controls engineer; industrial engineer; staff manufacturing engineer; mechanical test engineer,MI SC CA TX,industrial:4 eng_other:2 mechanical:1
+fluence energy,"Fluence Energy, Llc",7,3,"chief thermal engineer; senior test engineering manager, global labs; senior system engineer; battery research data scientist",CA TX MA VA,mechanical:5 industrial:1 chemical:1
+cadence design systems,"Cadence Design Systems, Inc.",7,0,lead application engineer; principal design engineer; principal application engineer - principal systems; senior principal customer service engineer,CA MI OH,mechanical:7
+blue river technology,Blue River Technology Llc,7,0,sr. computer vision engineer; machine learning engineer; senior computer vision engineer; field application engineer,CA FL TX,eng_other:7
+solar landscape,Solar Landscape Llc,7,0,"solar project engineer; senior director, engineering; senior director, engineering and project development; principal project engineer",NJ MD IL,eng_other:7
+axiscades,Axiscades Inc,7,0,design engineer; design engineer - lead; fea analyst; mechanical engineer,IL NC IN GA,mechanical:7
+carollo engineers,"Carollo Engineers, Inc.",7,0,environmental engineer; technologist; senior engineer; sr environment engineer,CA NC IA MO,environmental:7
+abb,Abb Inc.,7,0,senior project lead engineer; mechanical design engineer; process engineer; quality engineer,WI MI TX NJ,mechanical:4 industrial:3
+veeco instruments,Veeco Instruments Inc.,7,0,"staff mechanical engineer; supplier quality assurance engineer 3; quality assurance engineer 3; manager, process development engineering",CA MA NJ NY,industrial:4 mechanical:3
+polaris industries,"Polaris Industries, Inc.",7,5,"sr. engineer, cae specialist - 1d performance; sr. engineer, specialist - engine design; senior cae engineer - durability; engineering supervisor, cae",MN MI,mechanical:6 lane_title:1
+schaeffler,Schaeffler Group Usa Inc.,7,0,senior buyer; group leader  - analytical; engineer senior – systems engineering; engineer senior - supplier management,SC MI CA,mechanical:5 industrial:2
+agility robotics,Agility Robotics Inc.,7,1,"senior manager, simulation; senior systems integration engineer; staff supplier quality engineer; triage & root cause analysis engineer",CA OR,eng_other:3 industrial:2 lane_title:1 mechanical:1
+vakula technologies,Vakula Technologies Inc.,7,0,manufacturing engineer; computer systems validation (csv) specialist; quality assurance specialist,NJ WI CA,industrial:7
+borgwarner noblesville,Borgwarner Noblesville Llc ,7,0,manufacturing test development engineer; ehw power module mechanical engineer; systems development lead; cost driving engineer,IN,mechanical:4 industrial:3
+zimmer biomet cmf and thoracic,"Zimmer Biomet Cmf And Thoracic, Llc",7,0,quality senior engineer ii; manufacturing sr. engineer ii; senior quality engineer ii; quality engineer principal i,FL MN,industrial:7
+triad national security,"Triad National Security, Llc",7,0,postdoctoral research associate; postdoctoral research associate/fellow; scientist 2; r&d engineer 3,NM CO MI,chemical:2 aerospace:2 eng_other:1 mechanical:1 environmental:1
+federal express,Federal Express Corporation,7,0,pgh engineer iii; engineer; engineering specialist iii; sr supply chain project manager,CA WI MI TX,industrial:7
+dnv energy insights,"Dnv Energy Insights Usa, Inc.",7,0,engineer; senior evaluation engineer; evaluation engineer; energy engineer,PA CT MA TX,eng_other:6 industrial:1
+first solar,"First Solar, Inc.",7,0,engineer- manufacturing principal; engineer- manufacturing ii; engineer- development ii; engineer - manufacturing technology scaling i,OH CA SC,industrial:6 eng_other:1
+dell products l p,Dell Products L.P.,7,2,mechanical principal engineer; thermal senior engineer; quality senior engineer; thermal principal engineer,TX MA,mechanical:4 eng_other:2 industrial:1
+zf active safety and electronics,"Zf Active Safety And Electronics Us, Llc",7,0,principal engineer - materials; technical project engineer; mechatronics test engineer ii; engineering project manager,IN MI,mechanical:4 materials:1 eng_other:1 industrial:1
+e technologies,"E-Technologies Group, Llc.",7,0,application engineer; lead engineer i; engineer iii; engineer i,TX CA IA NY,eng_other:7
+semiconductor components industries,"Semiconductor Components Industries, Llc",7,1,"industrial engineer; senior simulation engineer; engineer, process manufacturing; product engineer",NY OR AZ TX,industrial:3 materials:3 mechanical:1
+illinois tool works,"Illinois Tool Works, Inc.",7,0,quality engineer; senior advanced manufacturing process engineer; project manager; manufacturing engineer,IL CT MA MD,industrial:4 mechanical:3
+delta electronics,Delta Electronics (Americas) Ltd.,7,1,field application engineer; sr. thermal and integration engineer; sr. field application engineer; procurement engineer,CA WI TX,mechanical:5 industrial:2
+headway technologies,"Headway Technologies, Inc.",7,0,plating manufacturing engineer; process integration engineer; cmp manufacturing engineer; sr plating manufacturing engineer,CA,industrial:4 materials:3
+revereit,Revereit Llc,7,0,systems engineer; controls engineer; csv engineer; systems validation engineer,MN TX MA IN,mechanical:4 industrial:3
+university illinois,University Of Illinois,7,0,postdoctoral research associate; research scientist,IL MA,materials:3 eng_other:2 aerospace:2
+siemens medical solutions,"Siemens Medical Solutions Usa, Inc.",7,4,data analysis and simulation professional; data analysis and simulation professional 2; industrial engineer; staff transducer process engineer,PA WA NC IL,lane_title:4 industrial:3
+indus,Indus Usa Inc,7,1,design engineer; design engineer / mechanical engineer; cae engineer/ thermal system engineer,MI OH CA,mechanical:7
+s3staffingusa,S3Staffingusa Inc,7,0,controls  engineer; controls engineer; systems engineer; controls system engineer,PA MN IN MI,mechanical:6 eng_other:1
+sensata technologies,"Sensata Technologies, Inc.",7,0,mechanical design engineer ii; process engineer ii; mechanical design engineer iv-tl; process engineer iii,MA,mechanical:5 industrial:2
+nxp,"Nxp Usa, Inc.",7,0,senior design verification engineer; systems validation engineer; product quality engineer; principal etch process engineer,TX AZ CA,industrial:4 mechanical:2 materials:1
+g and j steel and tubing,G&J Steel & Tubing Inc.,7,0,mechanical engineer (automation); mechanical engineer,NJ,mechanical:7
+alliance for sustainable energy,"Alliance For Sustainable Energy, Llc",7,0,researcher iii - mechanical engineering; postdoctoral researcher - bioengineering; researcher iii - decision support analysis; researcher iii - environmental engineering,CO,eng_other:5 chemical:1 environmental:1
+altair engineering,"Altair Engineering, Inc.",7,1,technical account manager; seam solver development specialist; technical manager “ hyperworks; technical specialist-cfd solutions,MI CA MN,mechanical:7
+aecom technical services,"Aecom Technical Services, Inc.",7,0,civil engineering iii; sr. mechanical engineer; quality engineer; senior tunnel ventilation and fire protection engineer,GA CA MI NY,environmental:3 mechanical:3 industrial:1
+dexterity,"Dexterity, Inc.",7,0,"software deployment engineer; software engineer, infrastructure iii; robotics engineer iii; engineer iii, ethercat & peripherals",CA NY,eng_other:6 mechanical:1
+fev,"Fev North America, Inc. ",6,0,"senior engineer; technical program manager, fuel cells; senior project engineer; project engineer",MI PA,mechanical:6
+icu medical,"Icu Medical, Inc. ",6,0,"principal engineer, mechanical; senior engineer, quality; engineer iii, quality",IL UT CA MN,industrial:3 mechanical:3
+wichita state university,Wichita State University,6,0,"niar research engineer; niar computational mechanics engineer; niar research engineer, senior",KS,industrial:5 aerospace:1
+tav employer,"Tav Employer, Lp",6,0,senior robotics planning engineer; robotics planning engineer; robotics controls engineer,CA,eng_other:6
+veritas healthcare solutions,The Veritas Healthcare Solutions Llc,6,0,qa specialist; quality systems specialist; design quality engineer; quality disposition supervisor,NY MI TX VA,industrial:6
+novintix,Novintix Inc.,6,0,program director - mechanical engineering; mechanical engineer iii; senior manufacturing engineering manager; technical manager,OH MA PA IN,mechanical:6
+toyota motor engineering and manufacturing tema,"Toyota  Motor Engineering & Manufacturing North America, Inc. (Tema)",6,0,senior engineer - powertrain; automated driving systems (ads) senior development engineer; engineer ii - automotive engineering; engineer,MI CA,mechanical:5 eng_other:1
+sila nanotechnologies,"Sila Nanotechnologies, Inc.",6,0,"staff process engineer; senior staff quality engineer, manufacturing; software engineer, r&d battery operations; senior staff engineer, quality",CA WA,industrial:3 mechanical:2 materials:1
+catalent indiana,"Catalent Indiana, Llc",6,0,"sr representative, qa; sr engineer, ms&t; sr analyst, qa; sr engineer, engineering - process",IN,industrial:5 chemical:1
+denso international,"Denso International America, Inc.",6,0,research and development engineer 2; research and development engineer 3; design engineer 4; service engineer 3,MI,mechanical:5 industrial:1
+tetra pak,Tetra Pak Inc. ,6,0,service engineer; automation specialist; portfolio specialist; system support associate,TX CA,mechanical:5 industrial:1
+analog devices,"Analog Devices, Inc.",6,0,"senior engineer, quality engineering; senior analyst, supply chain planning; senior engineer, assembly engineering; senior engineer, manufacturing engineering",MA CA OR,industrial:5 materials:1
+parker hannifin,Parker Hannifin Corporation,6,0,engineer iii; engineering manager; division quality manager; systems engineer,OH IA NH MI,mechanical:4 industrial:1 chemical:1
+1x technologies,"1X Technologies, Inc.",6,1,"ai researcher; supplier development engineer; senior fea simulation engineer, thermal; robotics test engineer",CA,eng_other:2 industrial:2 mechanical:2
+taal technologies,Taal Technologies Inc,6,0,design engineer; process engineer; chemical engineer; mechanical design engineer,TX WI MN GA,mechanical:3 chemical:2 aerospace:1
+rolls royce solutions,Rolls-Royce Solutions America Inc.,6,0,"sr. sap functional specialist – sales & logistics; senior calibration engineer; sr. calibration engineer; sr. manager, quality management",MI SC,industrial:4 mechanical:2
+also,"Also, Inc.",6,0,staff technical program manager; senior battery systems engineer; senior battery pack design engineer; senior technical program manager,CA,mechanical:6
+robert bosch,Robert Bosch  Llc,6,0,innovation manager; principal calibration engineer; sr. application engineer; functional safety sw calibration engineer,MI CA,mechanical:5 eng_other:1
+lancesoft,Lancesoft Inc.,6,0,supplier quality engineer; validation engineer; staff supplier quality; supplier qual engineer ii,CA TX CT IL,industrial:6
+university minnesota,University Of Minnesota,6,0,research professional 6 - chemical engineering; research professional 5-mechanical engineering; bd spec 2-tech transfer,MN,materials:4 mechanical:2
+rivian and vw technology,"Rivian And Vw Group Technology, Llc",6,0,"controls engineer, state estimation; sr. integration and test engineer, body controls; senior data & analytics platform engineer; sr. bms control systems engineer",CA,mechanical:4 industrial:2
+doordash,"Doordash, Inc.",6,0,software engineer; systems engineer; aeroacoustic engineer; hardware engineer,CA,eng_other:4 aerospace:2
+hughes network systems,Hughes Network Systems Llc,6,0,principal engineer 1 – manufacturing; sr engineer; sr manager - box build operations; demand manager manufacturing operations,MD,industrial:5 mechanical:1
+bechtel energy,Bechtel Energy Inc.,6,1,project engineering senior engineer; process/chemical technical lead engineer; facility operations / operational readiness deputy; senior pipe stress engineer,TX,chemical:2 industrial:2 lane_title:1 mechanical:1
+techno pro solutions,"Techno Pro Solutions, Inc.",6,0,validation engineer; validation engineer ; sr. validation engineer,NJ PA,industrial:6
+carrier,Carrier Corporation,6,1,"senior engineer, mechanical engineering; senior systems engineer; senior mechanical systems engineer; senior thermal systems engineer",NC NY,mechanical:6
+geosyntec consultants,"Geosyntec Consultants, Inc.",6,0,engineer; senior staff engineer; senior staff professional; professional,CA PA WA WY,environmental:6
+oregon state university,Oregon State University,6,0,research associate; postdoctoral scholar,OR,chemical:2 eng_other:2 materials:1 industrial:1
+global connect technologies,Global Connect Technologies Inc.,6,0,lead validation engineer; manufacturing engineer; automotive validation engineer; senior validation project engineer,MI IL WI,industrial:4 mechanical:2
+m c dean,"M.C. Dean, Inc.",6,0,design engineer - modular solutions; deputy engineering lead; design engineering lead; control engineer,VA,mechanical:4 industrial:2
+techtronic cordless gp,Techtronic Cordless Gp,6,1,"project leader; sr. engineer (cfd) ii, advanced development; engineering manager; sr. project leader",SC,mechanical:6
+north carolina state university,North Carolina State University,6,0,postdoctoral research scholar; senior research scholar; laboratory manager; assistant research professor,NC,chemical:4 eng_other:1 mechanical:1
+university california san diego,"University Of California, San Diego",6,0,postdoctoral scholar-employee; assistant project scientist,CA,materials:3 mechanical:3
+lyten,"Lyten, Inc.",6,0,senior manufacturing quality assurance engineer; sr. process engineer - formation; senior manufacturing engineer - assembly; quality engineer,CA,industrial:5 mechanical:1
+ayar labs,"Ayar Labs, Inc.",6,0,"sr. engineer, system validation; sr. engineer, free-space optics; sr. staff engineer, photonics product development; sr. engineer, photonics test",CA,eng_other:5 industrial:1
+technosoft engineering,"Technosoft Engineering, Inc.",6,0,mechanical design engineer; process engineer; cad engineer,IL KY NH FL,mechanical:5 chemical:1
+deere and,Deere & Company,6,0,"systems engineer, diagnostic infrastructure; nvh engineer; senior product engineer, vd&v; manufacturing engineer",NC IA GA LA,mechanical:3 industrial:2 eng_other:1
+solize,Solize Usa Corporation,6,0,design release engineer; design engineer; senior design engineer; senior project engineer,OH MI,mechanical:5 industrial:1
+schaeffler transmission systems,"Schaeffler Transmission Systems, Llc",6,0,engineer senior –systems engineering; specilaist - project management; senior engineer – materials engineering; manager – industrial engineering,OH,mechanical:4 materials:1 industrial:1
+didi research,"Didi Research America, Llc ",6,0,senior software engineer; software engineer ii,CA,eng_other:3 mechanical:3
+dgn technologies,"Dgn Technologies, Inc",6,0,industrial engineer; component engineer; manufacturing engineer; senior program manager,CA,industrial:5 materials:1
+zf active safety,Zf Active Safety Us Inc.,6,0,lean continuous improvement specialist; cost engineer iii; engineer iii - systems; project manager iii - gen,MI,mechanical:3 industrial:3
+nevada gold mines,Nevada Gold Mines Llc,6,0,"maintenance field engineer; project engineer, process & infrastructure; drill maintenance specialist; superintendent, process operations",NV,mechanical:5 materials:1
+paccar,Paccar Inc,6,0,"project engineer - engine installation; sr. mechanical design engineer; design engineer; test engineer, embedded systems",WA TX,mechanical:5 industrial:1
+lg energy solution arizona,"Lg Energy Solution Arizona, Inc.",6,0,inspection technology engineer; field application sr. engineer; process sr. engineer; process engineer,AZ,industrial:4 mechanical:2
+priamba soft,Priamba Soft Llc,6,0,design engineer; mechanical   engineer; manufacturing engineer; mechanical   design engineer,KS MA NJ CA,mechanical:5 industrial:1
+zf,Zf North America Inc.,6,0,engineer iii - resident; calibration engineer; systems integration engineer ii; controls engineer ii,MI,mechanical:6
+valeo,"Valeo North America, Inc.",6,0,discipline senior engineer - system validation; system engineer; apu quality engineer; system test engineer end of line calibration lidar,MI CA,eng_other:4 industrial:1 mechanical:1
+source engineering services,Source Engineering Services,6,0,mechanical engineer; mechanical design engineer,CA CT,mechanical:6
+dako resources,"Dako Resources, Llc ",6,0,"telematics test engineer; quality engineer; systems engineer; adas system test engineer apps, verification & validation",CA,industrial:6
+astrazeneca pharmaceuticals,Astrazeneca Pharmaceuticals Lp,6,0,associate director quality assurance; associate director quality; senior process engineer - formulation; associate director process engineering,MD IN CA TX,industrial:6
+carnegie mellon university,Carnegie Mellon University,6,0,robotics engineer; robotics engineer ii; postdoctoral research associate; postdoctoral fellow,PA,eng_other:4 mechanical:1 chemical:1
+dexcom,"Dexcom, Inc.",6,0,staff regulatory affairs specialist; sr. mechanical engineer; senior automation engineer; sr. manufacturing engineer,CA AZ,industrial:3 mechanical:2 eng_other:1
+hill phoenix,"Hill Phoenix, Inc.",6,0,ci engineer - kbgfjg231351-3; senior new product development / design to value engineer -; sr. engineer - kbgfjg251800-6; senior engineer - kbgfjg259696-2,VA IA,industrial:3 mechanical:3
+consolidated metco,"Consolidated Metco, Inc.",6,0,design engineer; electrical engineer; product engineer; quality engineer,WA NC,mechanical:5 industrial:1
+boston dynamics,"Boston Dynamics, Inc.",5,0,staff research scientist; senior software engineer; staff software engineer; staff research engineer,MA,eng_other:5
+bcvs,Bcvs Group,5,0,systems engineer; cqv&cleaning validation engineer; process engineer,NJ MA NY,industrial:5
+ibm,Ibm Corporation,5,0,hardware developer; cmp hardware developer; hardware developer – semiconductor unit process,NY,materials:4 chemical:1
+kiewit engineering,Kiewit Engineering Group Inc. ,5,0,mechanical engineer; mechanical engineer  10755240; smart 3d developer; process engineer 5,TX KS,mechanical:4 chemical:1
+nokia,Nokia Of America Corporation,5,0,sr. engineer – yield & quality systems; senior pic test development engineer; optical test development engineer; process engineer,CA PA,eng_other:4 industrial:1
+boeing,The Boeing Company,5,0,senior quality engineer; design and analysis engineer (electronic sys design & analy); structural analysis engineer iii; structural analysis engineer,WA CA,industrial:2 mechanical:2 aerospace:1
+henkel operations,Henkel Us Operations Corporation,5,0,value stream engineer; plant hygiene manager; project engineer,CA KY UT,industrial:4 mechanical:1
+geodis logistics,"Geodis Logistics, Llc",5,0,manager automation maintenance engineering; industrial engineer iii - dc design; industrial engineer iv – continuous improvement; solutions manager,IN TN PA,industrial:5
+ts tech,"Ts Tech Americas, Inc.",5,0,assistant chief design engineer; assistant chief engineer; advanced mfg. project engineer; assistant section manager,OH,mechanical:4 industrial:1
+3m,3M Company,5,0,materials science engineer; product development specialist; senior product development engineer; research specialist,MN TX,chemical:2 materials:2 mechanical:1
+figure ai,Figure Ai Inc. ,5,0,"senior industrial engineer, battery supply chain; mechanical engineer - arms; senior mechanical engineer - hands",CA,mechanical:3 industrial:2
+university kentucky,University Of Kentucky,5,2,facilitations professional i; associate research engineer; research associate senior; associate research scientist,KY,lane_title:2 materials:1 mechanical:1 chemical:1
+trane technologies,Trane Technologies Company Llc,5,0,"engineering twin and optimization manager, ai in engineering; vice president, product; senior systems design engineer; run stand test engineer",WI NC CO MN,mechanical:4 industrial:1
+kforce,Kforce Inc. ,5,0,senior mechanical engineer; advanced mechanical engineer; advanced energy engineer; senior materials engineer,CA FL,mechanical:3 eng_other:1 materials:1
+catalent pharma solutions,"Catalent Pharma Solutions, Llc",5,0,"equipment automation engineer; manager, computer system validation; sr. specialist, qa batch disposition (systems validation); batch record reviewer i",MD NC,industrial:5
+alcon research,"Alcon Research, Llc",5,3,"principal i, r&d process & product design; sr. associate, modeling & simulation engineering; sr. associate i, modeling & simulation; manager, production management",TX GA CA,mechanical:4 industrial:1
+willdan energy solutions,Willdan Energy Solutions,5,0,senior mechanical design engineer; energy specialist i; energy specialist i (environmental engineer); project engineer,CT NC PA CA,eng_other:3 mechanical:1 environmental:1
+kartech solutions,Kartech Solutions Inc.,5,0,planning engineer; senior planning engineer; industrial engineer,TX,industrial:5
+may 1,May 1 Holdings Llc,5,0,senior design engineer; mrg - quality; mgr - quality; design & engineering on-site coordinator,IN,mechanical:5
+trinity consultants,"Trinity Consultants, Inc.",5,0,senior validation engineer; validation consultant; process engineer; validation engineer,NC IN PA,industrial:4 chemical:1
+fanuc,Fanuc America Corporation,5,0,research and development engineer; engineer; senior research and development engineer,MI CA,eng_other:3 mechanical:2
+ouraring,Ouraring Inc.,5,0,"staff technical program manager, manufacturing; mcad & plm engineer; senior hardware reliability engineer; senior product design engineer",CA,industrial:3 mechanical:2
+wisk aero,Wisk Aero Llc,5,1,"staff aerodynamics engineer; staff quality engineer; senior staff systems test engineer; sr. manager, aircraft systems engineering integration & test",CA,aerospace:2 mechanical:2 industrial:1
+jsw steel,Jsw Steel (Usa) Inc.,5,0,rolling mill manager; manager - metallurgist; project engineer; engineer,TX,mechanical:2 industrial:2 materials:1
+cisco systems,"Cisco Systems, Inc.",5,0,product designer; failure analysis engineer; mechanical engineering technical leader; user experience researcher,CA NY,industrial:4 mechanical:1
+penumbra,"Penumbra, Inc.",5,0,sr. industrial engineer; sr. industrial engineer - lean; quality engineer; industrial engineer i,CA,industrial:5
+university california berkeley,"University Of California, Berkeley",5,0,postdoctoral scholar employee,CA,chemical:4 environmental:1
+california air resources board,California Air Resources Board,5,0,air resources engineer,CA,environmental:5
+marvell semiconductor,"Marvell Semiconductor, Inc. ",5,0,test engineering senior staff engineer; advanced packaging senior staff engineer; hardware design senior engineer; customer quality engineering staff engineer,CA,industrial:4 materials:1
+yield engineering systems,"Yield Engineering Systems, Inc.",5,0,sr. process engineer; process engineer; director of technology; planning manager,CA AZ,industrial:3 materials:2
+rivian and volkswagen technologies,"Rivian And Volkswagen Group Technologies, Llc",5,1,sr. staff hardware thermal simulation engineer; sr. systems test and integration engineer; principal advanced development engineer; staff system validation engineer,CA,mechanical:4 eng_other:1
+mercedes benz research and development,"Mercedes-Benz Research & Development North America, Inc.",5,0,"staff powertrain engineer; senior engineer, pt ee - software development & coordination; senior engineer, ad/adas vehicle integration; senior development engineer, system integration ad",CA MI,mechanical:5
+flextronics international," Flextronics International Usa, Inc.",5,0,validation quality engineer; validation engineer; quality engineer,TX SC,industrial:4 mechanical:1
+regal rexnord,Regal Rexnord Corporation,5,0,it erp product lead senior; analytical engineer; design engineer; analytical engineer senior,WI IN MO,mechanical:5
+fluidstack,Fluidstack Inc.,5,1,facility operator; regional hse manager; senior mechanical engineer; supplier quality engineer,WA NY VA TX,industrial:2 mechanical:2 environmental:1
+canpack,Canpack Us Llc,5,0,operations engineer; operations engineer (spray necker),IN,mechanical:4 industrial:1
+brose,"Brose North America, Inc. ",5,0,production team manager - welding; test engineer; design engineer,MI,mechanical:4 industrial:1
+freeport minerals,Freeport Minerals Corporation,5,0,chief asset reliability engineer; chief research engineer; metallurgist ii,AZ,mechanical:2 environmental:2 materials:1
+amazon web services,"Amazon Web Services, Inc.",5,0,principal technical business development; tech business developer iii; technical infrastructure program manager iii; hardware dev engineer iii,CA NY TX TN,industrial:5
+virginia transformer vtcr,Virginia Transformer Corp. (Vtcr),5,0,continuous improvement engineer; materials planner; assistant technical manager; process engineer,VA,mechanical:3 industrial:2
+nidec motor,Nidec Motor Corporation,5,0,mechanical engineer; design engineer iv; mechanical design engineer,MO IL,mechanical:5
+aptiv services general partnership,Aptiv Us Services General Partnership,5,0,senior perception engineer; vehicle system integration engineer; project engineer; vehicle system triage engineer,MI CA,mechanical:3 eng_other:2
+creative synergies,"Creative Synergies Group, Llc.",5,0,mechanical engineer,MI,mechanical:5
+open avenues foundation,Open Avenues Foundation,5,0,mechanical engineering fellow; mechatronics engineering fellow; manufacturing engineering fellow; materials engineering fellow,CA TX NY AZ,mechanical:1 eng_other:1 industrial:1 materials:1 aerospace:1
+lightmatter,"Lightmatter, Inc.",5,1,staff system mechanical design engineer; sr. staff package assembly integrator/engineer; staff thermal engineer; staff thermo-mechanical engineer,CA OR,mechanical:3 materials:1 eng_other:1
+skyworks solutions,"Skyworks Solutions, Inc.",5,0,sr. industrial engineer; sr. mechanical engineer; staff process engineer; sr. materials/planning specialist 2,CA MA,industrial:3 mechanical:1 materials:1
+lila sciences,"Lila Sciences, Inc.",5,0,"senior engineer, scada, hardware & controls engineering; senior engineer, mechanical, sustained engineering; associate scientist, ls experiment, nucleic acid delivery; senior engineer ii, controls",MA,mechanical:4 chemical:1
+illumina,"Illumina, Inc.",5,0,staff engineer - development; validation engineer 2; senior business systems analyst; sr design quality engineer,CA TX,industrial:4 mechanical:1
+meritor heavy vehicle systems,"Meritor Heavy Vehicle Systems, Llc",5,0,product engineering specialist; plant manager; product engineering advisor,MI KY,mechanical:5
+magna seating,"Magna Seating Of America, Inc.",5,0,lead engineer; sr. controls engineer; senior manufacturing engineer; sr. product engineer,MI SC,mechanical:3 industrial:2
+institute gas technology,Institute Of Gas Technology,5,0,sr. program specialist i - digital & immersive technologies; principal engineer – pipeline infrastructure operations; sr. engineer i; principal engineer i,IL WI,mechanical:3 eng_other:2
+elliott,Elliott Company,5,0,engineer v - stress analyst; project manager iv; engineer v; application support engineer iii,PA,mechanical:5
+magna powertrain,"Magna Powertrain Of America, Inc.",5,1,"quality engineer; senior systems engineer, mechatronics; nvh engineer; cae engineer",MI IN,mechanical:4 industrial:1
+symbotic,Symbotic Llc,5,0,staff robotics controls engineer; senior quality engineer; advanced machine learning engineer; staff mechanical engineer,MA CA,eng_other:3 industrial:1 mechanical:1
+university colorado,University Of Colorado,5,0,"professional research assistant (mechanical engineer); postdoctoral associate, mechanical engineering; professional research assistant, aerospace engineering; postdoctoral associate (photonics engineers)",CO,mechanical:2 aerospace:2 eng_other:1
+lg energy solution michigan,"Lg Energy Solution Michigan, Inc.",5,0,"engineer ii, process; process manager; systems engineer; equipment engineer ii",MI,industrial:4 mechanical:1
+comau,Comau Llc,5,2,industrial mechanical engineer; process engineer - battery cell formation; technical leader simulation; cognitive robotics engineer,MI,mechanical:3 eng_other:2
+kelly services,"Kelly Services, Inc.",5,0,supplier quality engineer; test engineer; manufacturing engineer; junior industrial engineer,CA MN WI NY,industrial:5
+bsh home appliances,Bsh Home Appliances Corporation,5,0,"tooling engineer ii; engineer i, product develop; engineer ii, quality supply; engineer ii, quality",NC,industrial:4 mechanical:1
+tenneco automotive operating,Tenneco Automotive Operating Company Llc,5,0,designer; senior engineer; snr design engineer; quality engineer,MI,mechanical:4 industrial:1
+kmb design,"Kmb Design Group, Llc",5,0,senior solar engineer; solar engineer; solar pv engineer,NJ,eng_other:5
+wolfspeed,"Wolfspeed, Inc.",5,0,sr. process sustaining engineer; power r&d process engineer; process sustaining engineer; mes solutions engineer,NC NY,mechanical:2 eng_other:2 industrial:1
+air products and chemicals,"Air Products And Chemicals, Inc.",5,0,"oem senior sales engineer - americas, membrane solutions; mechanical design engineer; senior principal water treatment engineer",OH PA,chemical:3 mechanical:1 environmental:1
+rheem manufacturing,Rheem Manufacturing Company,5,1,quality engineer iii; hvac application engineer iii; sr. systems engineer (electronics); engineer v,AL TX GA AR,industrial:2 mechanical:2 eng_other:1
+crossword staffing solutions,Crossword Staffing Solutions Llc,5,1,quality engineer; cqv engineer; project engineer; process engineer,MI IL MA WA,industrial:3 mechanical:2
+occidental petroleum,Occidental Petroleum Corporation,5,2,"manager, hse; eng facilities staff sr; leader facilities eng; eng process staff sr",TX TN,industrial:2 environmental:1 lane_title:1 chemical:1
+airbus,"Airbus Americas, Inc",5,0,senior stress engineer; principal stress engineer; technical specialist engineer (a320 map structures); senior engineer floor covering,KS AL NC,mechanical:3 aerospace:2
+corporate employment resources,"Corporate Employment Resources, Inc.",5,1,simulation engineer general; supplier quality engineer; senior product engineer; engineer 4a,MI TX,mechanical:3 lane_title:1 industrial:1
+hire it people,"Hire It People, Inc",5,0,mechanical project engineer; software development engineer in test (sdet); r&d test engineer,IN CA NJ,industrial:3 mechanical:2
+dilisi,"The Dilisi Group, Inc.",5,0,senior validation engineer; commissioning and qualification engineer,FL,eng_other:5
+altext,Altext Inc,5,0,sustainability engineer; senior manufacturing engineer,MA,chemical:4 industrial:1
+nextracker,Nextracker Llc,5,0,robotic software engineer; senior systems engineer “ power conversion; truecapture project manager; reliability engineer,CA TN,eng_other:3 industrial:2
+autoliv asp,Autoliv Asp Inc.,5,1,application engineer; application engineer ii; application engineer iii; development engineer (cae),MI UT,mechanical:5
+methodica technologies,Methodica Technologies Llc,5,0,embedded software and systems engineer; lead product design architect; embedded software test engineer; lead hil system test engineer,MI,industrial:5
+safran seats,Safran Seats Usa Llc,5,0,dynamic fea engineer ii; dynamic fea engineer iii,TX,mechanical:4 industrial:1
+innocore solutions,"Innocore Solutions, Inc",5,0,validation engineer ; senior  consultant “ r&d lab equipment,MA,industrial:5
+cruise,Cruise Llc,5,0,senior applied scientist; staff system test engineer; staff applied scientist; senior ml systems engineer,CA,eng_other:4 mechanical:1
+california institute technology,California Institute Of Technology,5,0,postdoc scholar research associate in mechanical & civil eng; postdoc scholar research assoc applied physics materials sci; postdoctoral scholar research associate in aerospace; staff scientist,CA,aerospace:3 chemical:1 mechanical:1
+university maryland college park,University Of Maryland College Park,5,0,visiting post-doctoral associate; post-doctoral associate; postdoctoral associate; assistant research scientist,MD,mechanical:5
+qantas airways,Qantas Airways Ltd.,5,0,lame lax hangar (senior); licensed aircraft maintenance engineer; service engineer,CA,aerospace:5
+daikin comfort technologies manufacturing l p,"Daikin Comfort Technologies Manufacturing, L.P.",4,1,"facilities engineer 2; industrial engineer; engineer, team lead; industrial engineer 2",TX,mechanical:2 industrial:2
+ramboll engineering solutions,"Ramboll Americas Engineering Solutions, Inc.",4,0,"senior environmental engineer, air quality; technical manager; noise/acoustical senior",WA CA TX NY,environmental:3 eng_other:1
+astera labs,Astera Labs Inc,4,0,sr. manager of electrical validation; principal packaging engineer; principal engineer; senior validation engineer,CA,industrial:3 mechanical:1
+intralox,"Intralox, Llc",4,0,controls engineer; equipment mechanical engineer; quality engineer – advanced quality team,MD,eng_other:2 mechanical:1 industrial:1
+venture home solar,Venture Home Solar Llc,4,0,solar energy systems engineer,NY CT,eng_other:4
+skydio,"Skydio, Inc.",4,0,senior materials program manager; manufacturing quality engineer; senior material flow engineer; supplier quality engineer,CA,industrial:4
+faurecia interior systems,"Faurecia Interior Systems Usa Holdings, Llc",4,0,senior quality engineer; product lines & technologies engineer; industrial program engineer; controls engineer,MI TN MO,industrial:3 eng_other:1
+detroit engineered products,"Detroit Engineered Products, Inc.",4,0,project engineer; project manager,MI,mechanical:4
+confluent medical technologies,"Confluent Medical Technologies, Inc.",4,0,"quality engineer, staff; process development engineer, staff; quality engineer ii",CA TX RI,industrial:4
+space exploration technologies,Space Exploration Technologies Corp.,4,0,mechanical engineer; propulsion engineer; process engineer; senior build engineer,TX,mechanical:2 aerospace:1 chemical:1
+general electric,General Electric Company,4,2,advanced lead engineer - cfd & methods - kbgfjg368721-2; research engineer – combustion & dynamics - kbgfjg408366-1; lead research engineer - cfd & methods - kbgfjg411803-1; lead engineer - robotics & autonomy,NY,mechanical:3 aerospace:1
+modine manufacturing,Modine Manufacturing Company,4,0,application engineer; thermodynamic calculation engineer; procurement engineer,WI,mechanical:3 industrial:1
+harvard university,Harvard University,4,0,research associate; postdoctoral fellow,MA,eng_other:3 mechanical:1
+lennox international,Lennox International Inc. ,4,0,mechanical engineer lll; research manager; sr. mechanical engineer; mechanical engineer,TX,mechanical:4
+california energy commission,California Energy Commission,4,0,electric generation system program specialist i; electric generation system program specialist ii; electric generation system specialist i; associate energy specialist,CA,environmental:2 eng_other:2
+washington university,Washington University,4,2,hpc research facilitator iii; research scientist; micro/nanofabrication research specialist - engineering,MO,lane_title:2 mechanical:1 eng_other:1
+cintal,"Cintal, Inc.",4,0,dev/research engineer (mechanical engineer); mechanical engineer; manufacturing engineer; sr. manufacturing engineer,IL TX,mechanical:2 industrial:2
+alliance for energy innovation,"Alliance For Energy Innovation, Llc",4,0,researcher ii - electrical engineering; researcher iii - mechanical engineering; researcher iii - electrical engineering,CO,eng_other:3 industrial:1
+lehigh university,Lehigh University,4,0,research scientist 1; research scientist,PA,chemical:3 mechanical:1
+abbvie,Abbvie Inc.,4,0,"senior project engineer, api pilot plant; associate director, clinical data systems; validation engineer; strategic project manager",IL MD MA,industrial:3 chemical:1
+onto innovation,"Onto Innovation, Inc.",4,0,applications engineer; software engineer; senior applications engineer; staff applications engineer,MA OR,industrial:2 mechanical:1 eng_other:1
+boston scientific,Boston Scientific Corporation,4,0,quality engineer iii; senior design quality engineer; senior r&d engineer; principal r&d engineer,MN IN CA,industrial:2 mechanical:2
+chargepoint,"Chargepoint, Inc.",4,0,"staff mechanical design engineer, interconnect design; senior product design engineer, interconnect design; senior product manager-telematics and fleet (north america)",CA,mechanical:4
+nestle healthcare nutrition,Nestle Healthcare Nutrition Inc.,4,0,"manager, project engineering; sr. project engineer; sr project engineer; manager project engineering",MA NJ,industrial:4
+pickle robot,Pickle Robot Company,4,0,mechanical engineer; perception and computer vision software engineer,MA,eng_other:3 mechanical:1
+tau motors,"Tau Motors, Inc.",4,0,senior embedded engineer; test automation engineer,CA,eng_other:4
+exel,"Exel, Inc.",4,0,regional operations systems manager; industrial engineer; senior director,PA AZ OH,industrial:4
+beckman coulter,"Beckman Coulter, Inc.",4,0,senior mechanical engineer; staff manufacturing engineer; sr. manager innovation dbsl and ai; senior validation engineer,MN CA,industrial:3 mechanical:1
+id logistics warehousing,"Id Logistics Warehousing, Llc",4,0,"senior industrial engineer; sr. manager, industrial engineering; senior solutions engineering manager",GA OH PA,industrial:4
+ansys,"Ansys, Inc.",4,0,"applications engineering, staff engineer; r&d engineer ii; ux designer; r&d verification engineer ii",PA MI CA,mechanical:3 industrial:1
+techpro solutions,"Techpro Solutions, Inc.",4,0,quality assurance engineer; cqv engineer; validation engineer,NC OH NJ,industrial:3 mechanical:1
+penske logistics,Penske Logistics Llc,4,0,senior engineer – industrial solutions; industrial engineer ii; engineer 1 - industrial,SC PA WA,industrial:4
+clemson university,Clemson University,4,1,associate energy researcher and engineer; lecturer/director of quantum matter facilities; research associate/ev vehicle training specialist,SC,eng_other:2 lane_title:1 mechanical:1
+university tennessee,The University Of Tennessee,4,0,post-doctoral research associate,TN,materials:3 chemical:1
+solstice advanced materials,"Solstice Advanced Materials Us, Inc.",4,0,sr operations engineer - pilot plant; lead r&d engr/scientist; sr hse engineer; sr advanced r&d engr/scientist,NY NJ CA,chemical:3 environmental:1
+daimler truck,"Daimler Truck North America, Llc",4,0,mechanical product design engineer ii; process development engineer; battery cell system engineer; systems integration engineer iii,OR MI,mechanical:4
+texas instruments,Texas Instruments Incorporated,4,1,manufacturing process engineer; equipment engineer  9910843; industrial engineer; facilities engineer,TX UT,industrial:4
+langan engineering and environmental services,"Langan Engineering And Environmental Services, Llc",4,0,environmental engineer; environmental - project geologist,NY AZ NJ,environmental:4
+arcadis apm,Arcadis Apm Group Inc.,4,0,cqv engineer ii; quality assurance validation (qav) engineer; validation engineer,MA,industrial:3 chemical:1
+shyft,"The Shyft Group, Inc.",4,0,controls engineer; design engineer; manufacturing engineer,MI CA IN,mechanical:3 industrial:1
+o9 solutions,"O9 Solutions, Inc. ",4,0,"associate solution architect; manager, product management; manager, idb product management; senior consultant",TX,industrial:4
+white collar technologies,"White Collar Technologies, Inc",4,0,cqv engineer; validation engineer,NC OH VA,industrial:4
+battelle energy alliance,"Battelle Energy Alliance, Llc",4,0,materials engineer; chemical engineer; computational materials engineer,ID,materials:3 chemical:1
+orchid orthopedic solutions,"Orchid Orthopedic Solutions, Llc",4,0,"senior engineer, additive manufacturing; senior quality and manufacturing engineer; senior manufacturing engineer",MI TN,industrial:4
+gea systems,"Gea Systems North America, Llc",4,0,component engineer; senior process engineer; filed service engineer; application engineering supervisor,MN,mechanical:3 chemical:1
+university wisconsin system,University Of Wisconsin System,4,1,scientist i; research associate-postdegree trainee; instrumentation tech ii - em core facilities manager,WI,chemical:2 lane_title:1 mechanical:1
+field ai,"Field Ai, Inc.",4,0,"staff robotics ai engineer - mapping; research engineer; senior software engineer, test infrastructure; robotics engineer",CA MA,eng_other:4
+university chicago,The University Of Chicago,4,0,research professional; postdoctoral scholar; staff scientist,IL,materials:2 chemical:2
+servotech,Servotech Inc.,4,0,mechatronics engineer; mechanical engineer,AZ WI IL SC,eng_other:2 mechanical:2
+oracle robotics,Oracle Robotics Corp,4,0,research engineer; manufacturing engineer,IN IL,mechanical:3 industrial:1
+form factory 1,"Form Factory 1, Llc",4,0,senior equipment engineer; staff quality engineer; senior process engineer; staff packaging engineer,WV,industrial:3 mechanical:1
+samsung semiconductor,"Samsung Semiconductor, Inc.",4,0,"senior manager, customer quality engineering; staff engineer; senior staff engineer, ar/vr optics research, display lab",CA,industrial:3 eng_other:1
+hologic,"Hologic, Inc.",4,0,"quality engineer 2; reliability engineer 2, r&d, central engineering; sr quality engineer 3; supplier quality engineer 3",DE MA,industrial:4
+omron robotics and safety technologies,"Omron Robotics And Safety Technologies, Inc.",4,0,senior software engineer (robotics); staff systems engineer; senior mechanical engineer,CA,eng_other:3 mechanical:1
+gotion illinois new energy,Gotion Illinois New Energy Inc.,4,0,mechanical engineer; equipment engineer; controls engineer,IL,mechanical:4
+stark associates,Stark Associates Llc,4,0,validation engineer; computer systems validation (csv) specialist; quality assurance associate; quality engineer,NJ TX,industrial:4
+ragan consulting solutions,"Ragan Consulting Solutions, Llc",4,0,manufacturing engineer; mechanical engineer; principal quality engineer,MA IL DE,mechanical:4
+masimo,Masimo Corporation,4,0,"senior engineer ii, process; supplier quality engineer ii; engineer ii, manufacturing; sr engineer, mechanical",CA,industrial:3 mechanical:1
+andersen,Andersen Corporation,4,0,"engineer i; materials engineer iii; engineer i, fenestration/manufacturing engineer",MN GA AZ,industrial:2 materials:1 mechanical:1
+peak energy technologies,"Peak Energy Technologies, Inc.",4,0,"supplier industrialization engineer; manufacturing equipment engineer; senior mechanical design engineer, structures; techno-economic product manager",CA,industrial:2 mechanical:2
+optimal,"Optimal, Inc.",4,1,design release engineer; cae engineer; crash safety engineer,MI,mechanical:4
+jindal pipe,Jindal Pipe Usa Inc,4,0,industrial engineer; engineer - production; engineer - operations,TX,industrial:3 mechanical:1
+purem novi,"Purem Novi, Inc.",4,0,program quality; product engineer i,MI,industrial:3 mechanical:1
+halliburton technology partners,"Halliburton Technology Partners, Llc",4,0,"r&d mechanical engineer; r&d mechanical engineer, principal; technical professional, mechanical principal",TX,mechanical:4
+experis,"Experis Us, Llc",4,0,ux designer ii; sr. mechanical engineer; controls integration engineer; validation engineer,MI WA CO,industrial:2 mechanical:2
+amperesand,Amperesand Inc.,4,0,senior technical program manager – mechanical engineering; senior technical program manager – mechanical engi; manufacturing engineer; supplier industrialization engineer,NV CA,mechanical:2 industrial:2
+evalve,"Evalve, Inc.",4,0,supplier quality engineer ii; senior quality engineer; senior manufacturing process engineer; quality group lead,CA,industrial:4
+argon medical devices,Argon Medical Devices,4,0,manufacturing engineer; mechanical engineer ii; sustaining mechanical engineer,TX,industrial:2 mechanical:2
+heatcraft refrigeration products,Heatcraft Refrigeration Products Llc,4,0,"product development engineer iii; senior manager, mechanical engineer; product manager; mechanical engineer",GA,mechanical:4
+aeva,"Aeva, Inc.",4,0,systems engineer; staff reliability engineer; senior laser design engineer; senior system test development engineer,CA,mechanical:3 eng_other:1
+zf passive safety systems,Zf Passive Safety Systems Us Llc,4,0,project manager i - gen; engineering lead/supervisor - mechanical,MI,mechanical:4
+brooks automation,"Brooks Automation Us, Llc",4,0,mechanical engineer ii; senior mechanical engineer; senior product quality engineer; quality manager,CA MA,mechanical:2 industrial:2
+faraday and future,Faraday & Future Inc.,4,0,"manufacturing engineer; senior industrial engineer; staff engineer, battery mechanical; durability/nvh manager",CA,industrial:2 mechanical:2
+distinct engineering solutions,Distinct Engineering Solutions Inc,4,0,field special inspector; environmental engineer,NJ,environmental:4
+johns hopkins university,Johns Hopkins University,4,0,postdoctoral fellow; assistant research scientist; postdoctoral research fellow,MD,chemical:2 environmental:1 eng_other:1
+deka research and development,Deka Research & Development Corp.,4,0,control systems engineer; machine learning engineer; junior project engineering manager; manufacturing engineer project manager,NH,eng_other:2 mechanical:1 industrial:1
+university arizona,The University Of Arizona,4,1,"researcher/scientist iii; assistant director, arabic special programs/facilitator iii",AZ,mechanical:2 lane_title:1 chemical:1
+kia georgia,"Kia Georgia, Inc.",4,0,"exterior quality improvement engineer; senior exterior quality improvement engineer; program manager, assembly qc; engineering specialist, production control",GA,industrial:3 mechanical:1
+smartsheet,"Smartsheet, Inc.",4,0,"senior ux researcher ii; sr. product designer i; manager, ux research; principal product designer",NJ WA,industrial:4
+university notre dame du lac,University Of Notre Dame Du Lac,4,0,postdoctoral research associate,IN,chemical:3 environmental:1
+servicenow,"Servicenow, Inc.",4,0,staff product designer; product designer; senior ux researcher,CA UT,industrial:4
+communications test design,"Communications Test Design, Inc.",4,0,senior robotics engineer; automation engineering manager; lead engineer,PA IN,eng_other:3 mechanical:1
+csl behring l l c,Csl Behring L.L.C.,4,0,"principal engineer, process engineering; senior production engineer/system owner-fill finish; senior validation engineer; utilities engineer",IL,industrial:2 eng_other:1 chemical:1
+marquardt switches,"Marquardt Switches, Inc.",4,0,system engineer (rochester hills); system engineer; system integration network test lead,MI,mechanical:2 eng_other:1 industrial:1
+lg electronics u s a,"Lg Electronics U.S.A., Inc.",4,0,staff product development engineer; senior oem compressor engineer,GA TX,mechanical:4
+halliburton energy services,"Halliburton Energy Services, Inc.",4,0,"r&d mechanical engineer principal; technical professional manager - manufacturing; r&d mechanical engineer; account representative, business development",TX OK,mechanical:3 industrial:1
+abbott laboratories,Abbott Laboratories,4,0,"senior cad, plm administrator; it quality & regulatory assurance manager; quality engineer",TX IL AZ,industrial:2 mechanical:2
+astemo,"Astemo Americas, Inc",4,0,"lead engineer, design engineering; senior engineer, quality; senior engineer, design engineering",MI,mechanical:3 industrial:1
+toyota material handling,Toyota Material Handling Inc.,4,0,test engineer; automation software engineer ii; mechanical engineer ii; research engineer ii,IN NY,mechanical:3 eng_other:1
+acro service,Acro Service Corporation,4,0,continuous improvement engineer; research scientist; engineer quality i; parts data management analyst i - product engineering,IA MI IL GA,mechanical:2 industrial:2
+tbc boring,Tbc - The Boring Company,4,0,test & reliability engineer; sr. mechanical engineer; integration engineer; tunnel engineer,TX NV,mechanical:3 industrial:1
+icode technologies,Icode Technologies Llc,4,0,product engineering - tech lead; validation - application engineer; mechanical engineer,KS MI ND,mechanical:3 industrial:1
+kodiak robotics,"Kodiak Robotics, Inc.",4,0,senior systems engineer; senior autonomy systems safety engineer; senior sensor engineer; field integration engineer,MI PA CA TX,eng_other:2 mechanical:2
+sitime,Sitime Corporation,4,0,"sr. engineer, package design; systems engineer; engineer, mems operation; senior npi engineer",CA,industrial:3 eng_other:1
+ultium cells,Ultium Cells Llc,4,0,quality engineer ii; equipment tech engineer ii; smart factory engineer,OH,industrial:3 mechanical:1
+cyan robotics,"Cyan Robotics, Inc.",4,0,lead mechanical engineer,CA,mechanical:4
+productive resources,"Productive Resources, Llc",4,0,mechanical engineer,IL MN,mechanical:4
+prod design and analysis,"Prod Design & Analysis, Inc.",4,0,mechatronics engineer,TX,eng_other:4
+resmed motor technologies,Resmed Motor Technologies Inc.,4,0,"molding engineer, manufacturing engineering; project manager, qa systems; sr. engineer, manufacturing engineering",CA,industrial:4
+sia enginering,Sia Enginering (Usa) Inc,4,0,licensed aircraft engineer,CA WA,aerospace:4
+university texas at austin,The University Of Texas At Austin,4,0,postdoctoral fellow; research associate,TX,aerospace:2 materials:1 environmental:1
+alice consulting,Alice Consulting Llc,4,0,validation engineer,NJ NC MI,industrial:4
+strides pharma,Strides Pharma Inc,4,0,computer systems validation specialist,NY,industrial:4
+leidos engineering,"Leidos Engineering, Llc",4,0,industrial energy advisor; battery energy storage consultant; energy advisor associate,DE DC NY,eng_other:2 industrial:2
+regeneron pharmaceuticals,"Regeneron Pharmaceuticals, Inc.",4,0,process development engineer ii; staff engineer; principal dp msat engineer; sr process controls & validation scientist,NY,industrial:2 chemical:2
+kulicke and soffa industries,"Kulicke And Soffa Industries, Inc. ",4,0,"senior engineer, bb process engineering; senior engineer, as mechanical; senior engineer ii, software; senior manager ii, ap mechanical",PA CA,mechanical:3 eng_other:1
+shockwave medical,"Shockwave Medical, Inc.",4,0,senior quality engineer; senior manufacturing engineer contract manufacturing,CA,mechanical:3 industrial:1
+electrolux consumer products,Electrolux Consumer Products Inc.,4,0,"industrial engineer; group maintenance project leader, group maintenance; sr field quality engineer; manufacturing project manager “ food preservation",SC TN,industrial:3 mechanical:1
+brightsharks engineering services,Brightsharks Engineering Services Llc,4,0,vehicle software integration engineer; embedded controls engineer; hil validation engineer,MI IL,eng_other:2 mechanical:2
+10x genomics,"10X Genomics, Inc.",4,0,senior strategic planning analyst; senior research associate 2; demand planner,CA,industrial:3 materials:1
+research foundation at suny binghamton,The Research Foundation At Suny Binghamton,4,0,research scientist; post doctoral research associate; research assistant,NY,eng_other:3 industrial:1
+zf cv systems,Zf Cv Systems North America Llc,4,0,application engineer; project quality engineer; project manager ii; system developer functions,MI OH,mechanical:2 eng_other:1 industrial:1
+leland stanford jr university,"The Leland Stanford, Jr University",4,0,postdoctoral research affiliate; research engineer; social science research professional 1,CA,eng_other:2 aerospace:1 mechanical:1
+sanofi pasteur,Sanofi Pasteur Inc.,4,0,"validation manager; mrna sr. engineer; engineer; mrna, sr engineer “ gph&tt “ vaccine",MA PA,chemical:3 industrial:1
+smithgroup subsidiary smithgroup,"Smithgroup, Inc., Subsidiary Of Smithgroup Co., Inc.",4,0,mechanical engineer (non-licensed); mechanical engineer ii (non-licensed),AZ TX MI,mechanical:4
+kyyba,"Kyyba, Inc.",4,1,thermal design engineer; powertrain ee triage validation engineer; hil validation engineer; interior component engineer,MI,mechanical:2 industrial:2
+john mezzalingua associates," John Mezzalingua Associates, Llc",4,0,"mechanical engineer; manager,  mechanical engineering “ small cell; engineer - mechanical",NY TX,mechanical:4
+iziel healthcare,Iziel Healthcare Inc,4,0,senior project engineer; principal supplier quality engineer; engineer ii; manufacturing engineer ii,AZ MN IN CA,industrial:3 mechanical:1
+cy9,Cy9 Inc.,4,0,mechanical engineer,TX NC,mechanical:4
+twin peaks,Twin Peaks Inc,4,0,junior mechanical engineer; mechanical engineer,NY,mechanical:4
+certainteed gypsum,"Certainteed Gypsum, Inc.",4,0,automation engineer - ipg,IA WV NV AR,eng_other:4
+blueshift carbon,Blueshift Carbon Inc.,3,0,director of process engineering; electrochemical engineer,MA,chemical:3
+smart iops,"Smart Iops, Inc.",3,0,system design and manufacturing engineer,CA,industrial:3
+edwards lifesciences,Edwards Lifesciences Llc,3,0,"principal supplier quality engineer; sr prin engr, r&d; engineer ii, supplier development",CA UT,industrial:2 materials:1
+boxout,"Boxout, Llc",3,0,senior oracle functional analyst,OH,industrial:3
+rebo lighting and electronics,"Rebo Lighting & Electronics, Llc",3,0,advanced manufacturing engineer; sr. supplier quality engineer; quality assurance engineer,TN MI,industrial:3
+bendix commercial vehicle systems,Bendix Commercial Vehicle Systems Llc,3,0,"engineer 2, resident; product manager; engineer 3, controls vehicle ",OH IL,mechanical:2 eng_other:1
+arevon energy,"Arevon Energy, Inc.",3,0,"manager, performance engineering; senior analyst, performance engineer; sr. associate scada & operations",AZ CA,eng_other:2 industrial:1
+multiply labs,"Multiply Labs, Inc.",3,0,robotics engineer; advanced robotics field engineer,CA,mechanical:3
+power knot,Power Knot Llc,3,0,project engineer,CA,eng_other:3
+aesc,Aesc Us Llc,3,0,lead vision systems engineer,TN CA,mechanical:3
+texas a and m engineering experiment station,Texas A&M Engineering Experiment Station,3,0,postdoctoral researcher; senior research engineer i,TX,eng_other:2 mechanical:1
+leland stanford jr univ slac national accelerator lab,Leland Stanford Jr. Univ/Slac National Accelerator Lab,3,0,staff engineer 2; staff engineer 4,CA,eng_other:3
+fortune brands innovations,"Fortune Brands Innovations Group, Inc.",3,0,mechanical engineer; sr. industrial engineer,OH IN CT,mechanical:2 industrial:1
+gala and associates,"Gala And Associates, Inc.",3,0,mechanical engineer ii,MI,mechanical:3
+bergen marble and granite,Bergen Marble And Granite Inc,3,0,mechanical engineer,NJ,mechanical:3
+bayer healthcare,Bayer Healthcare Llc,3,0,"senior principal process control systems engineer; senior engineer; senior validation specialist, quality control",CA PA,eng_other:1 industrial:1 chemical:1
+guam ukudu power,"Guam Ukudu Power, Llc",3,0,mechanical engineer; mechanical engineer “ power generation i,GU,mechanical:3
+latitude ai,Latitude Ai Llc,3,0,senior software systems engineer; senior integration & test engineer,CA,eng_other:2 mechanical:1
+computer and engineering services,"Computer And Engineering Services, Inc.",3,1,quality engineer; validation engineer; hvac project performance engineer,MI TN,mechanical:2 industrial:1
+jbt marel,Jbt Marel Corporation,3,0,engineering manager; customer care manager,OH AR,mechanical:3
+grove technical resources,Grove Technical Resources Inc,3,0,supply quality engineer; senior quality engineer; sr. supplier quality engineer,CT UT MI,industrial:3
+czv,"Czv, Inc.",3,0,"staff composite design & release engineer, body system; director of mechanical design -chassis systems; senior industrial engineer",CA,industrial:2 mechanical:1
+intuitive surgical,"Intuitive Surgical, Inc.",3,0,"product management engineer, serviceability; product management engineer; senior manufacturing engineer debug engineering",CA GA,industrial:3
+wipro pari,Wipro Pari Inc.,3,0,senior project manager; project engineer; controls software engineer,MI,mechanical:2 eng_other:1
+solar turbines,Solar Turbines Incorporated,3,0,gas compressor electromechanical engineer; design services program manager i; principal gas turbine performance engineer,CA TX,mechanical:3
+globus medical,"Globus Medical, Inc.",3,0,"senior systems engineer; machine learning engineer; project engineer, packaging",CA MA PA,mechanical:1 eng_other:1 industrial:1
+marathon targets,Marathon Targets Inc,3,0,production engineer; training services manager; general manager,AL,eng_other:2 mechanical:1
+hoffman enclosures,"Hoffman Enclosures, Inc.",3,0,"npi manufacturing engineer; sr. manager, industrial engineering; quality engineer",MN,industrial:3
+gilead sciences,"Gilead Sciences, Inc",3,0,"sr process engineer i; associate director, packaging engineer; senior manager, r&d information systems",CA,industrial:2 chemical:1
+arista networks,"Arista Networks, Inc.",3,0,mechanical engineer; mechanical npi engineer; mdvt engineer,CA,mechanical:3
+applied manufacturing,"Applied Manufacturing, Llc",3,0,engineer; mechanical engineer,CA,industrial:2 mechanical:1
+american hydrostatics distribution,"American Hydrostatics Distribution, Inc. ",3,0,supply chain engineer; mechanical engineer,OH TX MI,industrial:2 mechanical:1
+mastec services,"Mastec  Services Company, Inc ",3,0,wireless network engineer; outside plant engineer,NC PA CA,eng_other:3
+sl tennessee,Sl Tennessee Llc,3,0,project buyer iii; supply chain engineer; industrial engineer,TN,industrial:3
+progress rail locomotive,Progress Rail Locomotive Inc.,3,0,"manager, engine purchasing; engineer iii, machine learning, advanced rail technology; supplier quality engineer - electrical",IL TX,mechanical:2 industrial:1
+samsung austin semiconductor l l c,"Samsung Austin Semiconductor, L.L.C.",3,0,"senior engineer; senior engineer tr, infra innovation gcs",TX,materials:1 environmental:1 chemical:1
+intellilink technologies,"Intellilink Technologies, Inc.",3,0,cqv technical engineer,NC,mechanical:3
+ensurge micropower,Ensurge Micropower Inc.,3,0,senior manufacturing engineer; principal manufacturing process engineer; battery cell electrical test engineer,CA,industrial:3
+applied medical resources,Applied Medical Resources Corporation,3,0,senior engineer; engineer; manager,CA,industrial:2 mechanical:1
+willdan lighting and electric,Willdan Lighting And Electric,3,0,energy specialist i - engineer; energy engineer,NC NY,mechanical:2 eng_other:1
+datascope,Datascope Corp.,3,0,"sr. director, quality and compliance; manager, complaints engineering",NJ,industrial:3
+climeworks,Climeworks Corporation,3,0,senior design engineer; project engineer; quality control specialist ,TX,mechanical:2 industrial:1
+e and i engineering,E&I Engineering Usa Corporation,3,0,mechanical engineer; test product engineer; r&d product development engineer,SC,mechanical:3
+visionnav robotics,Visionnav Robotics Usa Inc.,3,0,project manager; project engineer,KS GA,eng_other:2 mechanical:1
+hatch associates consultants,"Hatch Associates Consultants, Inc.",3,0,project engineer – rail vehicles; senior rail vehicle mechanical engineer; project consultant,PA TX MA,mechanical:3
+arrow international,Arrow International Llc,3,0,"senior process development engineer; validation qa engineer; r&d sustaining engineer ii, mdr",MN MA,industrial:2 mechanical:1
+unicon compliance,Unicon Compliance Inc,3,0,validation engineer,NC NH FL,industrial:3
+industrial technologies and services,Industrial Technologies And Services Llc,3,0,sr. category manager; plm business lead; design engineer,MO NC IL,mechanical:2 industrial:1
+autosystems plymouth,Autosystems Plymouth Inc.,3,0,assistant quality manager; advanced manufacturing engineer; advanced quality engineer,MI,industrial:2 mechanical:1
+aerosapien technologies,Aerosapien Technologies Llc,3,0,stress analysis engineer; aerospace integration engineer; mechanical design engineer,FL KS,mechanical:2 aerospace:1
+timken,The Timken Company,3,0,principal process engineer; senior process engineer; principal materials engineer,OH,industrial:2 materials:1
+marelli,"Marelli North America, Inc.",3,0,vave engineer; chief project engineer - mechanical; project engineer iii,MI TN,mechanical:2 industrial:1
+atlas operating,Atlas Operating Llc,3,0,regulatory compliance engineer; operations engineer,TX,environmental:2 industrial:1
+xylem services,Xylem Services Usa Llc,3,0,manufacturing engineer; continuous improvement engineer; business developer ii,IL WI GA,industrial:3
+novartis pharmaceuticals,Novartis Pharmaceuticals Corporation,3,0,"associate director, manufacturing systems; associate director, pm qa; sr. multi-discipline engineer",NJ MA,industrial:3
+eptam plastics,Eptam Plastics Ltd,3,0,quality engineer; manufacturing engineer,NH,industrial:3
+f tech r and d,F.Tech R&D North America Inc.,3,0,"senior engineer, validation; engineer, design; manager, design",OH,mechanical:3
+civica,"Civica, Inc.",3,0,validation engineer ii,VA,chemical:2 industrial:1
+aes clean energy services,"Aes Clean Energy Services, Llc",3,0,"project developer; senior owner's engineer; engineer, modeling solutions",CA IL NY,mechanical:2 eng_other:1
+bloom energy,Bloom Energy Corporation,3,0,"senior staff engineer; manufacturing operations project manager; staff engineer, mechanical",CA,mechanical:2 industrial:1
+danfoss power solutions,Danfoss Power Solutions (Us) Company,3,0,manufacturing engineering team leader; product engineer; product application engineer,IA SC,mechanical:2 industrial:1
+kashiv biosciences,Kashiv Biosciences Llc,3,0,analytical equipment engineer; validation engineer; validation engineer ii,NJ IL,industrial:3
+starkey laboratories,"Starkey Laboratories, Inc. ",3,0,mechanical engineer ii - r&d; sr mechanical engineer i - r&d; sr mechanical engineer i,MN,mechanical:3
+abbott diagnostics scarborough,"Abbott Diagnostics Scarborough, Inc.",3,0,manufacturing quality engineer; senior manufacturing line quality engineer; quality engineer ii,ME,industrial:3
+deel,Deel Us Llc,3,0,field engineer; solution architect; system engineer,CA MI,mechanical:2 eng_other:1
+jsr micro,"Jsr Micro, Inc.",3,1,facilities engineering manager; production engineer 3; staff control automation engineer,CA OR,industrial:2 eng_other:1
+city philadelphia,City Of Philadelphia,3,0,engineering specialist; environmental engineer 1,PA,environmental:3
+f l smidth,F.L. Smidth Inc.,3,0,advanced process control engineer; field service engineer; project manager - comminution products,UT,chemical:2 materials:1
+louisiana state university and a and m college,Louisiana State University And A&M College,3,0,postdoctoral researcher; assistant professor-research,LA,mechanical:2 environmental:1
+biozen therapeutics,Biozen Therapeutics Inc.,3,0,process engineer,NJ,chemical:3
+illuminate,Illuminate Usa Llc,3,0,reliability test engineer; npi engineer; solar module design engineer,OH,industrial:1 materials:1 eng_other:1
+invagen pharmaceuticals,"Invagen Pharmaceuticals, Inc.",3,1,validation engineer; site lead - operational excellence; facilities engineer,MA NY,industrial:3
+b e aerospace,"B/E Aerospace, Inc. ",3,0,"senior engineer, structural engineering; principal engineer, systems engineering; principal engineer, mechanical engineering",NC WA KS,mechanical:2 industrial:1
+autodesk,"Autodesk, Inc.",3,0,experience design professional; sr. experience designer; senior user experience designer,CA MD,industrial:3
+stant,Stant Usa Corp.,3,0,sr. product engineer,IN,mechanical:3
+mitsubishi electric automotive,"Mitsubishi Electric Automotive America, Inc.",3,0,sr. application engineer; application engineer 2,MI,eng_other:2 mechanical:1
+york international,York International Corporation,3,1,"principal thermal systems product engineer; product engineer; senior mechanical engineer, centrifugal compressors",PA TX,mechanical:3
+johnson controls,"Johnson Controls, Inc.",3,1,senior mechanical engineer; hvac installation manager; systems engineering leader,FL NV TX,mechanical:3
+navinta iii,Navinta Iii Inc.,3,0,mechanical engineer; validation specialist,FL,mechanical:2 industrial:1
+reenar it,Reenar It Inc,3,0,tech transfer equipment design engineer; validation engineer,WA VA,industrial:3
+kbr technical services,"Kbr Technical Services, Inc.",3,0,"technical advisor, piping - kbgfjg21761-9; principal technical professional – mechanical- kbgfjg54227-8; sr. technical professional - mechanical - kbgfjg218007-5",DE,mechanical:3
+noah medical,Noah Medical Corporation,3,0,sr. patent engineer; staff nps engineer; senior robotics and controls engineer,CA,mechanical:1 industrial:1 eng_other:1
+jr automation technologies,"Jr Automation Technologies, Llc",3,0,senior controls engineer,MI SC,eng_other:2 mechanical:1
+gm personnel service,"Gm Personnel Service, Inc",3,0,design release engineering; sr manufacturing project engineer; senior analyst - network design,MI,industrial:2 mechanical:1
+natus medical,Natus Medical Incorporated,3,0,"mechanical engineer; npi process development engineer; manager, r&d",WI WA,industrial:2 mechanical:1
+keysight technologies,"Keysight Technologies, Inc.",3,0,"researcher-ic design 4; manufacturing engineer, expert; application engineer, intermediate",CA MO,eng_other:1 industrial:1 mechanical:1
+generac power systems,Generac Power Systems,3,0,continuous improvement engineer; staff mechanical component quality engineer,WI NV,industrial:3
+sanofi services,Sanofi Us Services Inc.,3,0,"senior scientist, drug substance process engineering; digital device quality engineering lead; principal scientist",MA,chemical:2 industrial:1
+global life sciences solutions,Global Life Sciences Solutions Usa Llc,3,1,"scientist ii - msat; facilities director; continuous improvement engineer, product and process",MA,chemical:1 lane_title:1 industrial:1
+imperative care,"Imperative Care, Inc.",3,1,"sr. manufacturing engineer, fluidics consumables; senior sourcing engineer; senior manufacturing engineer, robotics",CA,industrial:1 materials:1 eng_other:1
+fci,Fci Usa Llc,3,0,staff development engineer; senior product development engineer; senior field application engineer,MI CA,mechanical:3
+ultra clean technology systems and service,"Ultra Clean Technology Systems And Service, Inc.",3,0,"engineer iv, account technologist; customer quality engineer; application engineer i",TX AZ,materials:1 industrial:1 mechanical:1
+aptiv,Aptiv Corporation,3,0,scene perception developer; algorithm developer,MI,mechanical:3
+stantec consulting services,Stantec Consulting Services Inc.,3,0,mechanical engineer; mechanical/ process engineer; process designer,IL CA TX,mechanical:2 chemical:1
+oracle,"Oracle America, Inc.",3,0,program manager-proddev; principal supply chain engineer,CA VA TX,industrial:3
+university texas at arlington,The University Of Texas At Arlington,3,1,research engineering scientist associate ii; research scientist; facilities engineer,TX,aerospace:1 materials:1 mechanical:1
+novelis,Novelis Corporation.,3,0,process engineering leader; finance transformation lead; product engineer,NY GA AL,materials:1 eng_other:1 mechanical:1
+smith and burgess,Smith & Burgess Llc,3,0,process safety engineer,TX,chemical:3
+atlas copco compressors,Atlas Copco Compressors Llc,3,0,mechanical engineer; industrial engineer,TX,mechanical:2 industrial:1
+albanese solutions,"Albanese Solutions, Llc",3,0,pipe designer; project engineer,NJ GA,mechanical:2 chemical:1
+compleat technical solutions,Compleat Technical Solutions Inc,3,0,test engineer - manual; validation engineer; lab validation engineer,WI OH MA,industrial:3
+colonial staffing,"Colonial Staffing Group, Inc",3,0,mechanical design engineer; sr. design engineer,TX,mechanical:3
+qualcomm technologies,"Qualcomm Technologies, Inc.",3,0,staff industrial engineer; senior mechanical engineer,CA,industrial:2 mechanical:1
+sharkninja operating,Sharkninja Operating Llc,3,0,"senior quality engineer; manager, business process improvement; test engineer",MA MS,industrial:2 mechanical:1
+suratech,"Suratech, Llc",3,0,cleanroom process engineer i; staff mechanical engineer ii,VA,materials:2 mechanical:1
+etched,"Etched, Inc.",3,1,thermal engineer; plm architect; mechanical engineer,CA,mechanical:2 industrial:1
+saint gobain shared services,Saint-Gobain Shared Services Corporation,3,0,advanced manufacturing integration leader,TX,industrial:3
+fountain,"The Fountain Group, Llc",3,0,manufacturing quality engineer; r&d engineer; development process engineer,MN FL,mechanical:2 industrial:1
+crusoe technologies,Crusoe Technologies Llc,3,0,"commissioning engineer; commissioning engineer, mechanical",CA,eng_other:2 mechanical:1
+archer daniels midland,Archer Daniels Midland Company,3,0,life cycle analysis specialist; plant superintendent; research process engineer,IL TN,chemical:2 industrial:1
+tri con,Tri-Con Corporation,3,0,mechanical engineer,GU,mechanical:3
+cpe 1,Cpe 1 Llc,3,0,product development / design engineer,FL,industrial:3
+endologix,Endologix Llc,3,0,supplier quality engineer,CA,industrial:3
+lan cargo s a,Lan Cargo S.A.,3,0,maintenance analyst; maintenance operations center analyst; digital product lead demand forecast,FL,industrial:2 mechanical:1
+exo s,Exo-S Us Llc,3,0,product design engineer,MI,mechanical:3
+midrex technologies,"Midrex Technologies, Inc.",3,0,senior operations engineer – global solutions; field engineer – global solutions; senior operations engineer “ global solutions,NC,industrial:3
+computek solutions,Computek Solutions Inc.,3,0,sap engineer; sap production planning consultant,TX MI,industrial:3
+embry riddle aeronautical university,Embry-Riddle Aeronautical University,3,3,"assistant professor, simulation science, games & animation",AZ,lane_title:3
+dream venture labs,Dream Venture Labs Inc.,3,0,mechanical engineering fellow; chemical engineering fellow,CA AZ MA,mechanical:2 chemical:1
+capri,Capri Usa Group Inc.,3,0,"principal engineer - engineering quality; senior engineer- quality, advanced problem solving; principal electronics engineer",MI,industrial:2 eng_other:1
+goodyear tire and rubber,The Goodyear Tire & Rubber Company,3,0,technology team leader for component prep; team lead - vehicle validation engineer; principal data scientist,OH,industrial:2 mechanical:1
+amphenol tcs a division amphenol,"Amphenol Tcs, A Division Of Amphenol Corporation",3,0,mechanical engineer; product engineer; field applications engineer,CT PA TX,mechanical:3
+mathworks,"The Mathworks, Inc.",3,0,user experience researcher; user experience designer,MA,industrial:3
+infotree global solutions,Infotree Global Solutions Llc,3,0,supplier quality engineer ii; sr r/d engineer,CT TX,industrial:2 mechanical:1
+meilbert de vera lopez,Meilbert De Vera Lopez,3,0,mechanical engineer,GU,mechanical:3
+verista,"Verista, Inc.",3,0,delivery manager; sr. validation engineer,CT MA TX,industrial:3
+asensus surgical,"Asensus Surgical Us, Inc.",3,0,robotics engineer; robotics software engineer; senior manufacturing engineer,NC,eng_other:2 industrial:1
+diamond foundry,Diamond Foundry Inc.,3,0,sr. mechanical systems  engineer- automation; sr. chip systems process engineer,CA,mechanical:2 industrial:1
+mastercard international,Mastercard International Incorporated,3,0,"lead site reliability engineer; senior specialist, product experience design; manager, product experience design",MO WA,industrial:3
+artisan consulting,"Artisan Consulting, Inc.",3,0,photovoltaic engineer; lead controls engineer,MI,eng_other:3
+pennsylvania state university,The Pennsylvania State University,3,0,postdoctoral scholar; assistant research professor,PA,industrial:2 materials:1
+grote industries,"Grote Industries, Llc",3,0,senior mechanical engineer; lead engineer; senior cad designer - automotive headlamps,IN,mechanical:3
+bruker nano,"Bruker Nano, Inc.",3,0,nrl development engineer (nanoscientist); atomic force microscopy (afm) applications scientist; manufacturing engineer - electrical (nanosystem eng),MN MA CA,eng_other:3
+contoro,Contoro Inc.,3,0,"robotics engineer iii, perception",TX,eng_other:3
+resource innovations,Resource Innovations Inc.,3,0,project engineer (energy); project engineer (mechanical engineer); project (energy )engineer ii,IL PA IA,eng_other:2 mechanical:1
+advanced accelerator applications,"Advanced Accelerator Applications Usa, Inc.",3,0,technical steward; product steward; process engineer,IN,industrial:3
+fuelcell energy,Fuelcell Energy Inc.,3,0,"continuous improvement engineer; senior engineer, chemical process engineering; senior systems engineer",NC CA,mechanical:3
+b d g wrap tite,"B D G Wrap-Tite, Inc.",3,0,mechanical engineer,OH,mechanical:3
+varian medical systems,"Varian Medical Systems, Inc.",3,0,product quality engineer; manufacturing engineer; senior validation specialist,CA,industrial:3
+fis management services,"Fis Management Services, Llc",3,0,user experience designer senior,GA,industrial:3
+sunland logistics solutions,"Sunland Logistics Solutions, Inc.",3,0,senior industrial engineer; industrial engineer,AL SC,industrial:3
+wayfair,Wayfair Llc,3,0,"sr. lead product designer; manager, operations business analytics; senior manager, commercial business analytics",MA,industrial:3
+cyngn,Cyngn Inc.,3,0,"lead technical manager; sr software engineer, autonomy-behavior, planning, control; lead technical manager - controls",CA,eng_other:3
+university california los angeles,"University Of California, Los Angeles",3,0,research and development engineer; assistant project scientist,CA,chemical:2 mechanical:1
+axtria, Axtria Inc,3,0,project leader (associate band); manager (manager band),NJ MA,industrial:3
+hewlett packard enterprise,Hewlett Packard Enterprise Company,3,0,procurement engineer iii; engineering program manager ii; product engineer ii,CA,industrial:2 chemical:1
+research foundation for state university new york,Research Foundation For The State University Of New York,3,0,research scientist; sr. research support specialist; postdoctoral associate,NY,materials:1 environmental:1 chemical:1
+cleveland cliffs steel,Cleveland-Cliffs Steel Corporation,3,2,cad/cae engineer; senior research engineer,MI OH,mechanical:2 materials:1
+akraya,"Akraya, Inc.",3,0,ux researcher; bom engineering analyst,CA NY,industrial:3
+amax engineering,Amax Engineering Corporation,3,0,program manager; manufacturing engineer,CA,industrial:3
+axcelis technologies,Axcelis Technologies Inc. ,3,0,commodity manager; manufacturing engineer manager,MA,industrial:3
+ptc,Ptc Inc.,3,0,senior product designer; quality assurance engineer,MA,industrial:2 mechanical:1
+biomet manufacturing formerly,"Biomet Manufacturing, Llc (Formerly Corp.)",3,0,manufacturing senior engineer i,IN,industrial:3
+wing aviation,Wing Aviation Llc,3,0,mechanical engineer; staff reliability engineer,CA,mechanical:3
+university massachusetts amherst,University Of Massachusetts Amherst,3,0,cleanrooms operations manager (inst. for applied life sci); research assistant professor (dept of mech and ind eng),MA,mechanical:2 industrial:1
+american honda motor,"American Honda Motor Co., Inc.",3,0,mechanical design sr. engineer; power performance design sr. engineer; development systems engineer iii,OH NC,mechanical:3
+american battery solutions,"American Battery Solutions, Inc.",3,0,senior mechanical engineer; senior systems engineer - operations; battery pack lead dre,MI OH,mechanical:3
+verne,Verne Inc.,3,0,"director, power engineering; mechanical engineering manager; control engineer ii",CA,mechanical:3
+leica biosystems richmond,"Leica Biosystems Richmond, Inc.",3,0,"senior engineer, quality assurance (dy. mgt. representative); senior packaging engineer; senior danaher business system leader, lean",IL,industrial:3
+bunge east,Bunge North America (East) Llc,3,0,project engineer; process engineer - special projects,IN,industrial:3
+span io,"Span.Io, Inc.",3,0,senior npi engineer; mechanical engineer; staff npi engineer,CA,mechanical:2 industrial:1
+oberon initiatives,Oberon Initiatives Inc.,3,0,sr. mechanical energy engineer; mechanical energy engineer iii,MA,mechanical:3
+integra lifesciences,Integra Lifesciences Corporation,3,0,"director, packaging development; packaging engineer; senior packaging engineer i",MD,mechanical:2 industrial:1
+pica manufacturing solutions,"Pica Manufacturing Solutions, Inc.",3,0,validation engineer; quality engineer,NH,industrial:3
+kmk consulting,"Kmk Consulting, Inc.",3,0,senior associate; associate manager; associate director,NJ,industrial:3
+flowserve,Flowserve Us Company,3,0,engineering supervisor; senior engineer; engineer,MD TN TX,mechanical:3
+valgenix,Valgenix Llc,3,0,upstream process equipment validation engineer; validation engineer,NC,industrial:3
+w r grace and conn,W.R. Grace & Co. - Conn,3,0,process control engineer; reliability engineer; production engineer,LA MD,industrial:3
+neapco,"Neapco Holdings, Llc",3,0,product development engineer,MI,mechanical:3
+diversified services network,"Diversified Services Network, Inc.",3,0,controls engineer; manufacturing engineer; design engineer,IL IN,mechanical:2 eng_other:1
+zf transmissions gray court,"Zf Transmissions Gray Court, Llc",3,0,supplier quality engineer ii; engineer iii - plant quality,SC,industrial:3
+gulfstream aerospace services,Gulfstream Aerospace Services Corporation ,3,0,completions technical specialist i; airworthiness engineer- technical specialist iii,WI TX,mechanical:3
+beone medicines,"Beone Medicines Usa, Inc.",3,0,"sr. engineer ii, site automation; sr. systems validation engineer",NJ CA,eng_other:2 industrial:1
+autonomous stuff,Autonomous Stuff Llc,3,0,controls test engineer; verification and validation engineer ii; manufacturing engineer,IL,industrial:2 mechanical:1
+nan,Nan Inc.,3,0,project engineer - mechanical; project engineer,GU,mechanical:3
+merck sharp and dohme,Merck Sharp & Dohme Llc,3,0,"senior specialist, engineering; senior specialist, manufacturing automation",NJ VA,chemical:2 industrial:1
+utopia compression,Utopia Compression Corporation,3,0,research & development scientist,CA,aerospace:3
+jindal tubular,Jindal Tubular Usa Llc.,3,0,industrial engineer; process/welding engineer; production engineer,MS,industrial:2 mechanical:1
+ww engineering,Ww Engineering Company Llc,3,0,industrial engineer; mechanical design engineer,IL,industrial:2 mechanical:1
+itc infotech,"Itc Infotech (Usa), Inc.",3,0,mechanical engineer,TX MI NE,mechanical:3
+serve operating,Serve Operating Co,3,0,senior systems verification & validation engineer; lead robotics engineer; senior mechanical engineer,CA,eng_other:2 mechanical:1
+wabtec rail,"Wabtec Us Rail, Inc.",3,0,quality specialist; advanced lead - controls engineer; senior validation engineer,PA FL,industrial:3
+sartorius stedim,Sartorius Stedim North America,3,0,supplier quality engineer; su development engineer,NY,industrial:2 mechanical:1
+curia global,"Curia Global, Inc. ",3,0,validation engineer iii; global operational procurement specialist; process engineer iii,MA NY NM,industrial:3
+jacobs engineering,Jacobs Engineering Group Inc.,3,0,mid-level environmental engineer; geotechnical engineering professional associate; project engineering professional associate,AR ID VA,environmental:2 mechanical:1
+kennecott utah copper,Kennecott Utah Copper Llc,3,0,graduate – mechanical engineer - kbgfjg278258-3; sr. process engineer - kbgfjg145903-3; senior engineer “ mine tailings studies  - kbgfjg234489-2,UT,mechanical:2 materials:1
+dps,"Dps Group, Inc",3,0,cqv project lead; senior validation consultant; cqv engineer,NC MA PA,chemical:2 industrial:1
+taurus industrial,"Taurus Industrial Group, Llc.",3,0,process  engineer; mechanical  engineer,TX,materials:2 mechanical:1
+lummus technology,Lummus Technology Llc,3,0,sr. technology specialist; sr. process engineer ii; senior power consultant ii,TX,chemical:2 eng_other:1
+meyers plus engineers,Meyers Plus Engineers,3,0,engineer; mechanical engineer/associate,CA,mechanical:3
+phillips and temro industries,Phillips And Temro Industries,3,0,sr. manufacturing engineer; senior quality engineer; supplier quality engineer,MN,industrial:3
+wsp buildings,Wsp Usa Buildings Inc.,3,0,"mechanical engineer; lead consultant, mechanical engineering",WA CA AZ,mechanical:3
+americold logistics,Americold Logistics Llc,3,0,business process engineer; industrial engineer,IL MN,industrial:3
+rockwell automation,"Rockwell Automation, Inc.",3,0,senior functional consultant; tech consultant - kbgfjg216929-3; project engineer mechanical design - kbgfjg367622-1,TX IA WI,industrial:1 eng_other:1 mechanical:1
+corning optical communications,Corning Optical Communications Llc,3,0,senior controls engineer; it control systems technical leader; sr. project leader,NC TX,eng_other:2 industrial:1
+thyssenkrupp supply chain services,"Thyssenkrupp Supply Chain Services Na, Inc.",3,0,industrial engineering manager; senior industrial engineering manager,TX CA,industrial:3
+artiminds,Artiminds Llc.,3,0,industrial engineer,KS NC,industrial:3
+leidos,"Leidos, Inc.",3,1,transportation simulation engineer; gas separation membrane scientist; research scientist,VA PA WV,lane_title:1 chemical:1 mechanical:1
+american panel solutions,American Panel Solutions Llc,3,0,production engineer; material engineer; process engineer,AZ,industrial:2 materials:1
+henniges automotive,"Henniges Automotive North America, Inc.",3,1,senior supplier quality engineer; chemical engineer; computer-aided engineering (cae) engineer,MI,industrial:1 chemical:1 mechanical:1
+maven companies,"Maven Companies, Inc.",3,0,quality engineer,TX CT,industrial:3
+trustees university pennsylvania,Trustees Of The University Of Pennsylvania,3,0,"research specialist d, cyclotron engineer; electronics engineer c; research associate",PA,eng_other:2 materials:1
+kennedy international software,Kennedy International Software Inc,3,0,regulatory engineer; validation engineer (tmv); validation engineer,IL CA MI,industrial:2 mechanical:1
+exxonmobil technology and engineering,Exxonmobil Technology And Engineering Company,3,0,discrete optimization scientist; thermodynamic process modeler; process development engineer,TX,chemical:3
+gentherm,Gentherm Incorporated,3,0,"product engineer; lead, ux engineer",MI,mechanical:3
+vibrant,Vibrant America Llc,3,0,manufacturing engineer; device manufacturing engineer,CA,mechanical:3
+chef robotics,"Chef Robotics, Inc.",3,0,"senior software engineer, robotics platform; senior mechanical engineer",CA,eng_other:2 mechanical:1
+northwestern university,Northwestern University,3,0,postdoctoral scholar; research associate,IL,mechanical:2 eng_other:1
+spirit construction services,Spirit Construction Services Inc.,3,0,assistant project manager,OH WI,mechanical:3
+coherent,Coherent Corp.,3,0,sr reliability engineer; staff process development engineer; senior process engineer-optical coating,CA CT,mechanical:1 materials:1 industrial:1
+broadrange technologies,Broadrange Technologies Inc,3,0,project engineer,LA,mechanical:3
+hims,"Hims, Inc.",3,0,validation engineer; sr. industrial engineer,OH AZ,industrial:3
+freudenberg nok general partnership,Freudenberg-Nok General Partnership,3,0,quality manager; process engineer; electrochemical engineer,NH MI,mechanical:2 industrial:1
+pacific biosciences california,"Pacific Biosciences Of California, Inc.",3,0,"engineer ii, optical ; engineer ii, chemistry",CA,eng_other:2 materials:1
+schrill technologies,Schrill Technologies Inc,3,0,project engineer,TX,industrial:3
+sba acquisition,Sba Acquisition Group,3,0,mechanical engineer; sourcing mechanical engineer,IL,mechanical:3
+jones lang lasalle,"Jones Lang Lasalle Americas, Inc.",3,0,control systems engineer; mechanical engineer,CA AZ,industrial:1 eng_other:1 mechanical:1
+celestial ai,Celestial Ai Inc.,3,0,packaging engineer; photonics engineer ; package layout engineer,CA,mechanical:2 eng_other:1
+livanova,"Livanova Usa, Inc. ",3,0,supplier quality engineer; sr. manufacturing engineer,CO TX,industrial:3
+trustees dartmouth college,Trustees Of Dartmouth College,3,0,research associate b; postdoctoral research fellow,NH,materials:2 eng_other:1
+markem imaje,Markem-Imaje Corporation,3,0,mechanical engineer ii - kbgfjg343256-1; lead mechanical engineer - kbgfjg105012-6; mechanical engineer iv - kbgfjg370557-1,NH MA,mechanical:3
+koch fertilizer wever,"Koch Fertilizer Wever, Llc",3,0,senior instrumentation and control engineer - kbgfjg318880-1; senior mechanical integrity engineer - kbgfjg318864-3; senior rotating equipment engineer - kbgfjg318843-2,IA,mechanical:2 industrial:1
+meyers manx,"Meyers Manx, Llc",3,0,"sr. manager, vehicle validation; sr. engineer, vehicle exteriors; principal engineer, chassis",CA MI,mechanical:3
+aurora innovation,"Aurora Innovation, Inc.",3,0,"staff technical program manager; staff safety engineer ; senior mechanical engineer, sensors",CA,mechanical:3
+otto aviation,"Otto Aviation Group, Llc",3,0,"senior engineer, supplier quality; quality engineer; principal engineer, systems test",TX FL GA,aerospace:2 industrial:1
+queue build,Queue Build Llc,3,0,project engineer,TX,industrial:2 mechanical:1
+budderfly,"Budderfly, Inc ",3,0,director solutions engineering; mechanical engineer,TX CT,eng_other:2 mechanical:1
+hdcc guam,"Hdcc Guam, Llc",3,0,project engineer (mechanical),GU,mechanical:3
+valencia merger sub ii,Valencia Merger Sub Ii Llc,3,0,robotics engineer; senior machine learning engineer,CA,eng_other:3
+formlabs,"Formlabs, Inc.",3,0,senior quality engineer- manufacturing; manufacturing software engineer,MA,industrial:3
+constellation energy solutions,"Constellation Energy Solutions, Llc",3,0,principal development engineer; sr. performance assurance engineer,MA NJ,industrial:2 mechanical:1
+impact displays,"Impact Displays Group, Llc",3,0,mechanical engineer,NJ,mechanical:2 chemical:1
+university north carolina at greensboro,University Of North Carolina At Greensboro,3,3,director of mass spectrometry core facility,NC,lane_title:3
+ionq quantum,"Ionq Quantum, Inc.",3,0,"staff engineer, pic architecture; optical packaging engineer; manager of integrated photonics technologies and devices",MD MA,eng_other:3
+steward plastics,Steward Plastics Inc. ,3,0,quality assurance manager; senior quality engineer,CA,industrial:3
+tmeic,Tmeic Corporation Americas,3,0,process automation engineer - models; system engineer,VA,industrial:2 eng_other:1
+gannect electronics,Gannect Electronics Limited Company,3,0,industrial engineer,TX,industrial:3
+nexteer automotive,Nexteer Automotive Corporation,3,0,systems engineer - controls; assoc systems engineer iii; system safety engineer,MI,mechanical:3
+hyundai technical center,Hyundai America Technical Center Inc.,3,2,safety cae engineer i; cae senior engineer; safety and crashworthiness performance engineer ii,MI,mechanical:3
+research foundation cuny,Research Foundation Of Cuny,3,0,junior engineer; research associate,NY,environmental:3
+belden,Belden Inc.,3,0,commodity manager - machine and molded parts; procurement engineer - machine and molded parts; commodity manager,IN,industrial:3
+powertec distribution and motor control,Powertec Distribution & Motor Control Corp.,3,0,senior mechanical engineer,AZ,mechanical:3
+caire,"Caire, Inc.",3,0,staff mechanical engineer,GA,mechanical:3
+calsoft labs,Calsoft Labs Inc,3,0,senior verification engineer; principal engineer; technical lead,CA,industrial:3
+wm engineering services,"Wm Engineering Services, Llc",3,0,mechanical engineer,GU,mechanical:3
+university connecticut,University Of Connecticut,3,0,postdoctoral research associate; assistant research professor,CT,chemical:2 environmental:1
+aeromech,Aeromech Incorporated,3,0,chief engineer; principal aerospace flight test engineer; validation engineer,WA,aerospace:2 industrial:1
+oneh2,"Oneh2, Inc.",3,0,operations monitoring engineer; project engineer,NC,mechanical:2 industrial:1
+faurecia emissions control technologies,"Faurecia Emissions Control Technologies, Usa, Llc",3,0,fes&p engineer; resident engineer,IN MI,industrial:3
+commex,Commex Corp.,3,0,manufacturing engineer,CA,industrial:3
+palni,Palni Inc.,3,0,cad design engineer,TX,mechanical:3
