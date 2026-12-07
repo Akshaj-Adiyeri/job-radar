@@ -1,0 +1,295 @@
+- company: Western Digital Technologies, Inc.
+  ats: smartrecruiters
+  slug: westerndigital
+  verified: false
+  eng_lcas: 51
+- company: Intuitive Surgical Operations, Inc.
+  ats: smartrecruiters
+  slug: intuitive
+  verified: false
+  eng_lcas: 44
+- company: Zoox Inc.
+  ats: lever
+  slug: zoox
+  verified: false
+  eng_lcas: 42
+- company: Unicon Pharma Inc
+  ats: smartrecruiters
+  slug: uniconpharma
+  verified: false
+  eng_lcas: 29
+- company: Redwood Materials, Inc.
+  ats: greenhouse
+  slug: redwoodmaterials
+  verified: false
+  eng_lcas: 24
+- company: United Pharma Technologies, Inc.
+  ats: smartrecruiters
+  slug: unitedpharma
+  verified: false
+  eng_lcas: 23
+- company: Alten Technology Usa, Inc.
+  ats: smartrecruiters
+  slug: alten
+  verified: false
+  eng_lcas: 23
+- company: Virginia Polytechnic Institute & State University
+  ats: greenhouse
+  slug: virginia
+  verified: false
+  eng_lcas: 21
+- company: Eli Lilly And Company
+  ats: ashby
+  slug: eli
+  verified: false
+  eng_lcas: 20
+- company: Torc Robotics, Inc.
+  ats: greenhouse
+  slug: torcrobotics
+  verified: false
+  eng_lcas: 18
+- company: Asm America Inc.
+  ats: greenhouse
+  slug: asm
+  verified: false
+  eng_lcas: 17
+- company: Waymo Llc
+  ats: greenhouse
+  slug: waymo
+  verified: false
+  eng_lcas: 16
+- company: Applied Intuition, Inc.
+  ats: ashby
+  slug: applied
+  verified: false
+  eng_lcas: 14
+- company: Axon Enterprise, Inc
+  ats: greenhouse
+  slug: axon
+  verified: false
+  eng_lcas: 13
+- company: Harbinger Motors Inc.
+  ats: greenhouse
+  slug: harbingermotors
+  verified: false
+  eng_lcas: 12
+- company: Segula Technologies Usa, Inc.
+  ats: smartrecruiters
+  slug: segulatechnologies
+  verified: false
+  eng_lcas: 12
+- company: Mainspring Energy, Inc.
+  ats: lever
+  slug: mainspringenergy
+  verified: false
+  eng_lcas: 10
+- company: Motional Ad Inc.
+  ats: greenhouse
+  slug: motional
+  verified: false
+  eng_lcas: 10
+- company: Microchip Technology Inc.
+  ats: smartrecruiters
+  slug: microchip
+  verified: false
+  eng_lcas: 10
+- company: Magic Leap, Inc.
+  ats: ashby
+  slug: magic
+  verified: false
+  eng_lcas: 10
+- company: Cellink Corporation
+  ats: greenhouse
+  slug: cellink
+  verified: false
+  eng_lcas: 9
+- company: Apptronik, Inc.
+  ats: greenhouse
+  slug: apptronik
+  verified: false
+  eng_lcas: 9
+- company: Nuro, Inc
+  ats: greenhouse
+  slug: nuro
+  verified: false
+  eng_lcas: 9
+- company: Wayve Technologies, Inc
+  ats: ashby
+  slug: wayve
+  verified: false
+  eng_lcas: 8
+- company: Quanta Manufacturing Nashville, Llc
+  ats: ashby
+  slug: quanta
+  verified: false
+  eng_lcas: 8
+- company: Katalyst Healthcares & Life Sciences Inc.
+  ats: greenhouse
+  slug: katalyst
+  verified: false
+  eng_lcas: 8
+- company: Form Energy, Inc.
+  ats: ashby
+  slug: formenergy
+  verified: false
+  eng_lcas: 7
+- company: August Bioservices, Llc
+  ats: ashby
+  slug: august
+  verified: false
+  eng_lcas: 7
+- company: Scout Motors Inc.
+  ats: greenhouse
+  slug: scoutmotors
+  verified: false
+  eng_lcas: 7
+- company: May Mobility, Inc.
+  ats: greenhouse
+  slug: maymobility
+  verified: false
+  eng_lcas: 7
+- company: Blue River Technology Llc
+  ats: lever
+  slug: blue
+  verified: false
+  eng_lcas: 7
+- company: Solar Landscape Llc
+  ats: lever
+  slug: solarlandscape
+  verified: false
+  eng_lcas: 7
+- company: Agility Robotics Inc.
+  ats: greenhouse
+  slug: agilityrobotics
+  verified: false
+  eng_lcas: 7
+- company: Triad National Security, Llc
+  ats: ashby
+  slug: triad
+  verified: false
+  eng_lcas: 7
+- company: Delta Electronics (Americas) Ltd.
+  ats: smartrecruiters
+  slug: deltaelectronics
+  verified: false
+  eng_lcas: 7
+- company: Headway Technologies, Inc.
+  ats: ashby
+  slug: headway
+  verified: false
+  eng_lcas: 7
+- company: Alliance For Sustainable Energy, Llc
+  ats: greenhouse
+  slug: alliance
+  verified: false
+  eng_lcas: 7
+- company: Dexterity, Inc.
+  ats: lever
+  slug: dexterity
+  verified: false
+  eng_lcas: 7
+- company: Sila Nanotechnologies, Inc.
+  ats: greenhouse
+  slug: silananotechnologies
+  verified: false
+  eng_lcas: 6
+- company: 'Tetra Pak Inc. '
+  ats: greenhouse
+  slug: tetra
+  verified: false
+  eng_lcas: 6
+- company: Analog Devices, Inc.
+  ats: ashby
+  slug: analog
+  verified: false
+  eng_lcas: 6
+- company: Parker Hannifin Corporation
+  ats: ashby
+  slug: parker
+  verified: false
+  eng_lcas: 6
+- company: Robert Bosch  Llc
+  ats: smartrecruiters
+  slug: robertbosch
+  verified: false
+  eng_lcas: 6
+- company: Techno Pro Solutions, Inc.
+  ats: greenhouse
+  slug: techno
+  verified: false
+  eng_lcas: 6
+- company: 'Didi Research America, Llc '
+  ats: greenhouse
+  slug: didi
+  verified: false
+  eng_lcas: 6
+- company: Dgn Technologies, Inc
+  ats: smartrecruiters
+  slug: dgntechnologies
+  verified: false
+  eng_lcas: 6
+- company: Source Engineering Services
+  ats: lever
+  slug: source
+  verified: false
+  eng_lcas: 6
+- company: 'Figure Ai Inc. '
+  ats: greenhouse
+  slug: figureai
+  verified: false
+  eng_lcas: 5
+- company: Fluidstack Inc.
+  ats: ashby
+  slug: fluidstack
+  verified: false
+  eng_lcas: 5
+- company: Virginia Transformer Corp. (Vtcr)
+  ats: greenhouse
+  slug: virginia
+  verified: false
+  eng_lcas: 5
+- company: Lightmatter, Inc.
+  ats: greenhouse
+  slug: lightmatter
+  verified: false
+  eng_lcas: 5
+- company: Lila Sciences, Inc.
+  ats: greenhouse
+  slug: lilasciences
+  verified: false
+  eng_lcas: 5
+- company: Air Products And Chemicals, Inc.
+  ats: greenhouse
+  slug: air
+  verified: false
+  eng_lcas: 5
+- company: Astera Labs Inc
+  ats: greenhouse
+  slug: asteralabs
+  verified: false
+  eng_lcas: 4
+- company: Skydio, Inc.
+  ats: ashby
+  slug: skydio
+  verified: false
+  eng_lcas: 4
+- company: Space Exploration Technologies Corp.
+  ats: greenhouse
+  slug: space
+  verified: false
+  eng_lcas: 4
+- company: General Electric Company
+  ats: greenhouse
+  slug: general
+  verified: false
+  eng_lcas: 4
+- company: Harvard University
+  ats: smartrecruiters
+  slug: harvarduniversity
+  verified: false
+  eng_lcas: 4
+- company: Alliance For Energy Innovation, Llc
+  ats: greenhouse
+  slug: alliance
+  verified: false
+  eng_lcas: 4
