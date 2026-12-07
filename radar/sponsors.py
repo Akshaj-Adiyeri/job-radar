@@ -2,13 +2,14 @@
 
 Counts CERTIFIED LCAs per employer for engineering occupations close to Akshaj's lanes
 (aerospace, mechanical, industrial, chemical, materials, environmental, "engineers, all other")
-over the most recent four quarterly files that exist. Run weekly by GitHub Actions.
+over the latest cumulative file of each of the last two fiscal years. Run weekly by GitHub Actions.
 """
 import collections
 import csv
 import datetime as dt
 import io
 import os
+import re
 import sys
 
 import openpyxl
@@ -19,23 +20,66 @@ from common import DATA, norm
 SOC = {"17-2011": "aerospace", "17-2141": "mechanical", "17-2199": "eng_other", "17-2112": "industrial",
        "17-2041": "chemical", "17-2131": "materials", "17-2081": "environmental"}
 LANE_WORDS = ("thermal", "cfd", "simulation", "aerodynam", "heat transfer", "hvac", "facilit", "fluid", "cae")
-URL = "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY{fy}_Q{q}.xlsx"
+PAGE = "https://www.dol.gov/agencies/eta/foreign-labor/performance"
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) "
+                  "Chrome/131.0 Safari/537.36",
+    "Accept": "text/html,application/xhtml+xml,application/vnd.openxmlformats-officedocument.spreadsheetml.sheet,*/*",
+    "Accept-Language": "en-US,en;q=0.9",
+}
+FILE_RE = re.compile(r'href="([^"]*LCA_Disclosure_Data_FY(\d{4})_Q(\d)\.xlsx)"', re.I)
+# DOL has moved these files before; try every known location when the page can't be read.
+PATTERNS = [
+    "https://www.dol.gov/media/LCA_Disclosure_Data_FY{fy}_Q{q}.xlsx",
+    "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/LCA_Disclosure_Data_FY{fy}_Q{q}.xlsx",
+    "https://www.dol.gov/sites/dolgov/files/ETA/oflc/pdfs/FY{yy}Q{q}/LCA_Disclosure_Data_FY{fy}_Q{q}.xlsx",
+]
 
 
-def recent_files(n=4):
+def _ok(url):
+    """True if url serves a real spreadsheet. Uses a streamed GET (DOL's CDN refuses some HEAD requests)."""
+    try:
+        with requests.get(url, headers=HEADERS, timeout=60, stream=True, allow_redirects=True) as r:
+            ctype = r.headers.get("content-type", "")
+            print(f"  probe {r.status_code} {ctype[:40]} {url}", flush=True)
+            return r.status_code == 200 and "html" not in ctype.lower()
+    except requests.RequestException as e:
+        print(f"  probe error {type(e).__name__} {url}", flush=True)
+        return False
+
+
+def recent_files(n_years=2):
+    """Latest cumulative file for each of the last n_years fiscal years.
+
+    Each quarterly file is cumulative for its fiscal year (Q4 holds the whole year), so we take only
+    the highest quarter per year. Summing Q1-Q4 of one year would count most cases several times.
+    """
+    links = {}
+    try:
+        html = requests.get(PAGE, headers=HEADERS, timeout=60).text
+        for href, fy, q in FILE_RE.findall(html):
+            url = href if href.startswith("http") else "https://www.dol.gov" + href
+            fy, q = int(fy), int(q)
+            if q > links.get(fy, (0, ""))[0]:
+                links[fy] = (q, url)
+        print("from DOL page:", {fy: v[1] for fy, v in links.items()}, flush=True)
+    except requests.RequestException as e:
+        print("could not read DOL page:", e, flush=True)
+
     today = dt.date.today()
-    fy = today.year + (1 if today.month >= 10 else 0)
-    cands = [(y, q) for y in range(fy, fy - 3, -1) for q in (4, 3, 2, 1)]
+    cur_fy = today.year + (1 if today.month >= 10 else 0)
     found = []
-    for y, q in cands:
-        url = URL.format(fy=y, q=q)
-        try:
-            h = requests.head(url, timeout=30, allow_redirects=True, headers={"User-Agent": "Mozilla/5.0"})
-            if h.status_code == 200 and int(h.headers.get("content-length", "0") or 0) > 1_000_000:
+    for fy in range(cur_fy, cur_fy - 4, -1):
+        cands = []
+        if fy in links:
+            cands.append(links[fy][1])
+        for q in (4, 3, 2, 1):
+            cands += [p.format(fy=fy, yy=str(fy)[2:], q=q) for p in PATTERNS]
+        for url in dict.fromkeys(cands):
+            if _ok(url):
                 found.append(url)
-        except requests.RequestException:
-            pass
-        if len(found) == n:
+                break
+        if len(found) == n_years:
             break
     return found
 
@@ -43,12 +87,15 @@ def recent_files(n=4):
 def main():
     files = recent_files()
     if not files:
-        sys.exit("no DOL files reachable")
+        if os.path.exists(os.path.join(DATA, "sponsors.csv")):
+            print("::warning::no DOL files reachable; keeping the existing data/sponsors.csv")
+            sys.exit(0)
+        sys.exit("no DOL files reachable (see probe lines above)")
     agg = collections.defaultdict(lambda: {"name": "", "total": 0, "lane": 0, "titles": collections.Counter(),
                                            "states": collections.Counter(), "soc": collections.Counter()})
     for url in files:
         print("downloading", url, flush=True)
-        r = requests.get(url, timeout=600, headers={"User-Agent": "Mozilla/5.0"})
+        r = requests.get(url, timeout=900, headers=HEADERS)
         r.raise_for_status()
         wb = openpyxl.load_workbook(io.BytesIO(r.content), read_only=True)
         ws = wb.active
