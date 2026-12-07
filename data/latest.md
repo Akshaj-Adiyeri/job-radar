@@ -1,4 +1,4 @@
-# job-radar: new matching postings (first seen 2026-12-03 to 2026-12-06)
+# job-radar: new matching postings (first seen 2026-12-04 to 2026-12-07)
 
 Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
@@ -13,6 +13,8 @@ Boards checked: 16 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 6 | 2026-12-04 | PhysicsX | Simulation Engineer Intern - Materials & Surface Chemistry - Summer 2027 | New York, United States |  |  | description not checked | https://job-boards.eu.greenhouse.io/earlycareers-px/jobs/5045096101 |
 | 4 | 2026-12-04 | Relativity Space | Vehicle Fluids Engineer I | Long Beach, California, United States | 2026-11-23 |  |  | https://boards.greenhouse.io/relativity/jobs/8929371002?gh_jid=8929371002 |
 | 4 | 2026-12-04 | Applied Materials | 2027 Summer Facilities & Reals Estate Technical Engineer Intern - Bachelors (Gloucester, MA) | Gloucester,MA | 2026-11-24 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790319582593 |
+| 3 | 2026-12-07 | GlobalFoundries | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | Malta, New York, United States of America | 2026-12-02 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506474 |
+| 3 | 2026-12-07 | GlobalFoundries | Design Application Engineer (2027 New College Grad) | Santa Clara, California, United States of America | 2026-12-06 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506009 |
 | 3 | 2026-12-05 | Applied Materials | New College Grad Test Engineer I  (Bachelors - Gloucester, MA) | Gloucester,MA | 2026-11-23 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790319634126 |
 | 3 | 2026-12-05 | Micron Technology | New College Grad - Shift Manufacturing Engineer | Boise, Idaho, United States of America | 2026-11-23 |  | description not checked | https://micron.eightfold.ai/careers/job/44430434 |
 | 3 | 2026-12-05 | Micron Technology | New College Grad Line Manufacturing Engineer | Boise, Idaho, United States of America | 2026-11-23 |  | description not checked | https://micron.eightfold.ai/careers/job/44734812 |
