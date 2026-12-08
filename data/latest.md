@@ -5,6 +5,8 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
 | 8 | 2026-12-07 | Waymo Llc | 2027 Summer Intern, PhD, Generative Sensor Simulation | Mountain View, California, United States | 2026-11-30 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8414710 |
+| 7 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA, us | 2026-12-08 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000166040699 |
+| 6 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Manufacturing Engineering Intern | Blacksburg, VA, us | 2026-12-08 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000166016920 |
 | 6 | 2026-12-07 | Micron Technology | New College Grad - Shift Process Engineer | Manassas, Virginia, United States of America | 2026-11-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45530218 |
 | 6 | 2026-12-07 | Western Digital Technologies, Inc. | Internship - Test Equipment Engineering | Petaling Jaya, Selangor, my | 2026-12-03 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000164960570 |
 | 6 | 2026-12-07 | Western Digital Technologies, Inc. | Intern - Manufacturing Engineer | Biñan City, LAGUNA, ph | 2026-11-19 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000162620259 |
