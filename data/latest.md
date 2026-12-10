@@ -1,11 +1,14 @@
-# job-radar: new matching postings (first seen 2026-12-06 to 2026-12-09)
+# job-radar: new matching postings (first seen 2026-12-07 to 2026-12-10)
 
 Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
+| 8 | 2026-12-10 | Rivian | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, Illinois | 2026-12-09 | 8 |  | https://careers.rivian.com/careers-home/jobs/40045 |
 | 8 | 2026-12-07 | Waymo Llc | 2027 Summer Intern, PhD, Generative Sensor Simulation | Mountain View, California, United States | 2026-11-30 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8414710 |
 | 7 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineering Intern – Intuitive Foundation | Sunnyvale, CA, us | 2026-12-08 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000166040699 |
+| 6 | 2026-12-10 | Micron Technology | New College Grad - PCVD Process Engineer | Boise, Idaho, United States of America | 2026-11-24 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45684899 |
+| 6 | 2026-12-10 | Micron Technology | INTERN - ATE PROCESS ENGINEER ID1 | Boise, Idaho, United States of America | 2026-12-01 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45501670 |
 | 6 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Manufacturing Engineering Intern | Blacksburg, VA, us | 2026-12-08 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000166016920 |
 | 6 | 2026-12-07 | Micron Technology | New College Grad - Shift Process Engineer | Manassas, Virginia, United States of America | 2026-11-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45530218 |
 | 6 | 2026-12-07 | Western Digital Technologies, Inc. | Internship - Test Equipment Engineering | Petaling Jaya, Selangor, my | 2026-12-03 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000164960570 |
@@ -14,8 +17,10 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 6 | 2026-12-07 | Axon Enterprise, Inc | Mechanical Design Engineer I (Hybrid) | Sterling, Virginia, United States | 2026-11-25 | 13 |  | https://job-boards.greenhouse.io/axon/jobs/8196965003 |
 | 6 | 2026-12-07 | Micron Technology | New College Grad- Dry Etch Equipment Engineer | Boise, Idaho, United States of America | 2026-12-01 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45316376 |
 | 6 | 2026-12-07 | Micron Technology | New College Grad - Semiconductor Process Engineer | Boise, Idaho, United States of America | 2026-11-24 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45232659 |
+| 5 | 2026-12-10 | Formlabs | Mechanical Engineer - Entry Level | Somerville, MA | 2026-12-09 | 3 |  | https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705 |
 | 5 | 2026-12-07 | Applied Intuition, Inc. | Simulation Engineer - Vehiclesim  | Ann Arbor | 2026-12-02 | 14 |  | https://jobs.ashbyhq.com/applied/e9905141-0bfe-4e24-b83a-ebc9698ffe41 |
 | 5 | 2026-12-07 | Nuro, Inc | Machine Learning Engineer, Sensor Simulation | Mountain View, California (HQ) | 2026-11-30 | 9 |  | https://nuro.ai/careersitem?gh_jid=8430558 |
+| 4 | 2026-12-10 | Formlabs | R+D Reliability/Test Engineer - Entry level | Somerville, MA | 2026-12-07 | 3 |  | https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136 |
 | 4 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineer, Manufacturing Equipment | Sunnyvale, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165859859 |
 | 4 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineer | Sunnyvale, CA, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165808463 |
 | 4 | 2026-12-07 | Western Digital Technologies, Inc. | Technologist, Mechanical Engineer | Cambridge, ENGLAND, gb | 2026-11-21 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000162837179 |
@@ -28,6 +33,9 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 4 | 2026-12-07 | Alten Technology Usa, Inc. | Mechanical Planning Engineer | Derby or Warrington, England, gb | 2026-11-20 | 23 | description not checked | https://jobs.smartrecruiters.com/alten/744000162769350 |
 | 4 | 2026-12-07 | Alten Technology Usa, Inc. | Mechanical Engineer (all gender) | Kelberg, RP, de | 2026-11-16 | 23 | description not checked | https://jobs.smartrecruiters.com/alten/744000161745286 |
 | 4 | 2026-12-07 | Lightmatter, Inc. | Photonics Circuit Simulation Intern – Summer 2027 | Mountain View, CA | 2026-11-18 | 5 | sponsorship/export wording - check | https://boards.greenhouse.io/lightmatter/jobs/5479849008?gh_jid=5479849008 |
+| 3 | 2026-12-10 | Relativity Space | Manufacturing Engineer I, Integrated Components | Long Beach, California, United States | 2026-12-09 |  |  | https://boards.greenhouse.io/relativity/jobs/8959218002?gh_jid=8959218002 |
+| 3 | 2026-12-10 | Relativity Space | Process Modeling and Simulation Engineer | Long Beach, California, United States | 2026-12-09 |  |  | https://boards.greenhouse.io/relativity/jobs/8975209002?gh_jid=8975209002 |
+| 3 | 2026-12-10 | Zipline | Manufacturing Quality Engineer — Electromechanical Systems | South San Francisco, California, USA | 2026-12-09 | 10 |  | https://www.zipline.com/open-roles/8227057003?gh_jid=8227057003 |
 | 3 | 2026-12-09 | Western Digital Technologies, Inc. | Consumer Solutions Quality Engineer | Irvine, CA, us | 2026-12-08 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000166076090 |
 | 3 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Manufacturing Engineer, Stapler Instruments | Sunnyvale, CA, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165820229 |
 | 3 | 2026-12-07 | GlobalFoundries | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | Malta, New York, United States of America | 2026-12-02 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506474 |
@@ -58,6 +66,8 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-07 | Alten Technology Usa, Inc. | Chef de Projet Manufacturing Engineering (H/F) | Toulouse, Occitanie, fr | 2026-11-16 | 23 | description not checked | https://jobs.smartrecruiters.com/alten/744000161849764 |
 | 3 | 2026-12-07 | Scout Motors Inc. | Mechanical Engineer | Blythewood, South Carolina, United States | 2026-11-18 | 7 |  | https://job-boards.greenhouse.io/scoutmotors/jobs/5300658007 |
 | 3 | 2026-12-07 | TSMC Arizona | Mechanical Construction Engineer - Fab Construction Department | Phoenix, AZ, US, 85086 | 2026-12-07 | 8 | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Mechanical-Construction-Engineer-Fab-Construction-Department-AZ-85086/1054402066/ |
+| 2 | 2026-12-10 | Waymo Llc | Systems Test Engineer | PERM - N/A | 2026-12-09 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8472088 |
+| 2 | 2026-12-10 | Fluidstack Inc. | Cx, QA, & Field Engineer, Fire Protection | Austin, TX | 2026-12-09 | 5 |  | https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9 |
 | 2 | 2026-12-09 | Cellink Corporation | Quality Engineer | Redwood City, CA | 2026-12-08 | 9 |  | https://cellinktechnologies.com/job-listing?gh_jid=4761919005 |
 | 2 | 2026-12-07 | Applied Intuition, Inc. | Fleet Reliability Engineer | Sunnyvale | 2026-12-03 | 14 |  | https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b |
 | 2 | 2026-12-07 | Cellink Corporation | Equipment Engineer (NPI) | San Carlos, CA | 2026-11-17 | 9 |  | https://cellinktechnologies.com/job-listing?gh_jid=4755110005 |
@@ -70,5 +80,3 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 2 | 2026-12-07 | Delta Electronics (Americas) Ltd. | Field Application Engineer - Data Center Solutions (on-site) | Hoofddorp, NH, nl | 2026-11-20 | 7 | description not checked | https://jobs.smartrecruiters.com/deltaelectronics/744000162726402 |
 | 1 | 2026-12-07 | Lightmatter, Inc. | Product & Test Engineering, Intern Summer 2027 | Boston, MA | 2026-11-17 | 5 | sponsorship/export wording - check | https://boards.greenhouse.io/lightmatter/jobs/5474690008?gh_jid=5474690008 |
 | 1 | 2026-12-07 | Space Exploration Technologies Corp. | Test Engineer (5875) (Boulder, CO) (Able to obtain Secret) | Boulder, CO | 2026-11-30 | 4 |  | https://job-boards.greenhouse.io/space/jobs/8219458003 |
-| 1 | 2026-12-06 | TSMC Arizona | Facilities Gas and Chemical Engineer | Phoenix, AZ, US, 85086 | 2026-12-06 |  | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Facilities-Gas-and-Chemical-Engineer-AZ-85086/1065530366/ |
-| 0 | 2026-12-06 | Applied Materials | Process Engineer | Santa Clara,CA | 2026-11-24 |  | description not checked | https://careers.appliedmaterials.com/careers/job/790319257499 |
