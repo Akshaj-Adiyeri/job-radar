@@ -21,6 +21,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 5 | 2026-12-07 | Applied Intuition, Inc. | Simulation Engineer - Vehiclesim  | Ann Arbor | 2026-12-02 | 14 |  | https://jobs.ashbyhq.com/applied/e9905141-0bfe-4e24-b83a-ebc9698ffe41 |
 | 5 | 2026-12-07 | Nuro, Inc | Machine Learning Engineer, Sensor Simulation | Mountain View, California (HQ) | 2026-11-30 | 9 |  | https://nuro.ai/careersitem?gh_jid=8430558 |
 | 4 | 2026-12-10 | Formlabs | R+D Reliability/Test Engineer - Entry level | Somerville, MA | 2026-12-07 | 3 |  | https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136 |
+| 4 | 2026-12-10 | Relativity Space | Fluids Subassemblies Manufacturing Engineer I | Long Beach, California, United States | 2026-12-10 |  |  | https://boards.greenhouse.io/relativity/jobs/8981559002?gh_jid=8981559002 |
 | 4 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineer, Manufacturing Equipment | Sunnyvale, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165859859 |
 | 4 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Mechanical Engineer | Sunnyvale, CA, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165808463 |
 | 4 | 2026-12-07 | Western Digital Technologies, Inc. | Technologist, Mechanical Engineer | Cambridge, ENGLAND, gb | 2026-11-21 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000162837179 |
@@ -36,6 +37,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-10 | Relativity Space | Manufacturing Engineer I, Integrated Components | Long Beach, California, United States | 2026-12-09 |  |  | https://boards.greenhouse.io/relativity/jobs/8959218002?gh_jid=8959218002 |
 | 3 | 2026-12-10 | Relativity Space | Process Modeling and Simulation Engineer | Long Beach, California, United States | 2026-12-09 |  |  | https://boards.greenhouse.io/relativity/jobs/8975209002?gh_jid=8975209002 |
 | 3 | 2026-12-10 | Zipline | Manufacturing Quality Engineer — Electromechanical Systems | South San Francisco, California, USA | 2026-12-09 | 10 |  | https://www.zipline.com/open-roles/8227057003?gh_jid=8227057003 |
+| 3 | 2026-12-10 | Fluidstack Inc. | Cx, QA, & Field Engineer, Mechanical | Remote - Central | 2026-12-10 | 5 |  | https://jobs.ashbyhq.com/fluidstack/921caae6-e07f-4a0b-bfe5-ffc0088f3d11 |
 | 3 | 2026-12-09 | Western Digital Technologies, Inc. | Consumer Solutions Quality Engineer | Irvine, CA, us | 2026-12-08 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000166076090 |
 | 3 | 2026-12-08 | Intuitive Surgical Operations, Inc. | Manufacturing Engineer, Stapler Instruments | Sunnyvale, CA, us | 2026-12-07 | 44 | description not checked | https://jobs.smartrecruiters.com/intuitive/744000165820229 |
 | 3 | 2026-12-07 | GlobalFoundries | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | Malta, New York, United States of America | 2026-12-02 |  | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506474 |
@@ -68,6 +70,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-07 | TSMC Arizona | Mechanical Construction Engineer - Fab Construction Department | Phoenix, AZ, US, 85086 | 2026-12-07 | 8 | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Mechanical-Construction-Engineer-Fab-Construction-Department-AZ-85086/1054402066/ |
 | 2 | 2026-12-10 | Waymo Llc | Systems Test Engineer | PERM - N/A | 2026-12-09 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8472088 |
 | 2 | 2026-12-10 | Fluidstack Inc. | Cx, QA, & Field Engineer, Fire Protection | Austin, TX | 2026-12-09 | 5 |  | https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9 |
+| 2 | 2026-12-10 | Asm America Inc. | Field Process Engineer / フィールドプロセスエンジニア | No education fields | 2026-12-10 | 17 |  | https://www.asm.com/open-vacancies/?gh_jid=5074006101 |
 | 2 | 2026-12-09 | Cellink Corporation | Quality Engineer | Redwood City, CA | 2026-12-08 | 9 |  | https://cellinktechnologies.com/job-listing?gh_jid=4761919005 |
 | 2 | 2026-12-07 | Applied Intuition, Inc. | Fleet Reliability Engineer | Sunnyvale | 2026-12-03 | 14 |  | https://jobs.ashbyhq.com/applied/144b24d2-49b6-4dc7-8e39-996d02c69c5b |
 | 2 | 2026-12-07 | Cellink Corporation | Equipment Engineer (NPI) | San Carlos, CA | 2026-11-17 | 9 |  | https://cellinktechnologies.com/job-listing?gh_jid=4755110005 |
