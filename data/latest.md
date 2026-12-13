@@ -1,4 +1,4 @@
-# job-radar: new matching postings (first seen 2026-12-09 to 2026-12-12)
+# job-radar: new matching postings (first seen 2026-12-10 to 2026-12-13)
 
 Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
@@ -10,6 +10,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 8 | 2026-12-11 | Waymo Llc | 2027 Summer Intern, MS/PhD, Vehicle Dynamics Modeling and Simulation | Mountain View, CA, USA  | 2026-12-10 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8471060 |
 | 8 | 2026-12-10 | Rivian | UIUC Research Park Intern - Computation Methods, Thermal Analysis | Champaign, Illinois | 2026-12-09 | 8 |  | https://careers.rivian.com/careers-home/jobs/40045 |
 | 7 | 2026-12-11 | KLA | Mechanical Engineering Internship | Milpitas, CA | 2026-12-01 | 100 | description not checked | https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechanical-Engineering-Internship_2643486-1 |
+| 6 | 2026-12-13 | Micron Technology | New College Grad - Photolithography Process Engineer | Boise, Idaho, United States of America | 2026-12-09 | 48 | description not checked | https://micron.eightfold.ai/careers/job/41923169 |
 | 6 | 2026-12-12 | Micron Technology | New College Grad - FAB Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46000708 |
 | 6 | 2026-12-12 | Micron Technology | New College Grad - Area Manufacturing Engineer | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46019356 |
 | 6 | 2026-12-10 | Micron Technology | New College Grad - PCVD Process Engineer | Boise, Idaho, United States of America | 2026-11-24 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45684899 |
@@ -24,9 +25,7 @@ Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-10 | Relativity Space | Process Modeling and Simulation Engineer | Long Beach, California, United States | 2026-12-09 |  |  | https://boards.greenhouse.io/relativity/jobs/8975209002?gh_jid=8975209002 |
 | 3 | 2026-12-10 | Zipline | Manufacturing Quality Engineer — Electromechanical Systems | South San Francisco, California, USA | 2026-12-09 | 10 |  | https://www.zipline.com/open-roles/8227057003?gh_jid=8227057003 |
 | 3 | 2026-12-10 | Fluidstack Inc. | Cx, QA, & Field Engineer, Mechanical | Remote - Central | 2026-12-10 | 5 |  | https://jobs.ashbyhq.com/fluidstack/921caae6-e07f-4a0b-bfe5-ffc0088f3d11 |
-| 3 | 2026-12-09 | Western Digital Technologies, Inc. | Consumer Solutions Quality Engineer | Irvine, CA, us | 2026-12-08 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000166076090 |
 | 2 | 2026-12-10 | Waymo Llc | Systems Test Engineer | PERM - N/A | 2026-12-09 | 16 |  | https://careers.withwaymo.com/jobs?gh_jid=8472088 |
 | 2 | 2026-12-10 | Fluidstack Inc. | Cx, QA, & Field Engineer, Fire Protection | Austin, TX | 2026-12-09 | 5 |  | https://jobs.ashbyhq.com/fluidstack/6da5fc86-c891-46e4-86df-7e9b14e345b9 |
 | 2 | 2026-12-10 | Asm America Inc. | Field Process Engineer / フィールドプロセスエンジニア | No education fields | 2026-12-10 | 17 |  | https://www.asm.com/open-vacancies/?gh_jid=5074006101 |
-| 2 | 2026-12-09 | Cellink Corporation | Quality Engineer | Redwood City, CA | 2026-12-08 | 9 |  | https://cellinktechnologies.com/job-listing?gh_jid=4761919005 |
 | -1 | 2026-12-11 | Lightmatter, Inc. | System Mechanical Design Engineer | Mountain View, CA | 2026-12-10 | 5 | sponsorship/export wording - check | https://boards.greenhouse.io/lightmatter/jobs/5505938008?gh_jid=5505938008 |
