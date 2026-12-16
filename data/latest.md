@@ -1,6 +1,6 @@
 # job-radar: new matching postings (first seen 2026-12-13 to 2026-12-16)
 
-Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -15,3 +15,4 @@ Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor histo
 | 3 | 2026-12-16 | Zoox Inc. | Manufacturing Equipment Engineer - General Assembly | Hayward, CA | 2026-12-16 | 42 |  | https://jobs.lever.co/zoox/cbdd3e67-ad02-431c-a852-3eb586e96628 |
 | 2 | 2026-12-16 | TSMC Washington | Equipment Engineer-Thin Film-CVD | Camas, WA, US, 98607 | 2026-12-15 | 8 | description not checked | https://ro.careers.tsmc.com/job/Camas-Equipment-Engineer-Thin-Film-CVD-WA-98607/1371730866/ |
 | 2 | 2026-12-16 | Rivian | Site Reliability Engineer, Platform SRE | Normal, Illinois; Atlanta, Georgia | 2026-12-15 | 8 |  | https://careers.rivian.com/careers-home/jobs/39056 |
+| 2 | 2026-12-16 | TSMC Arizona | Manufacturing Quality and Reliability Engineer | Phoenix, AZ, US, 85083 | 2026-12-15 | 8 | description not checked | https://ro.careers.tsmc.com/job/Phoenix-Manufacturing-Quality-and-Reliability-Engineer-AZ-85083/1371719466/ |
