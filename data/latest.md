@@ -1,6 +1,6 @@
-# job-radar: new matching postings (first seen 2026-12-13 to 2026-12-16)
+# job-radar: new matching postings (first seen 2026-12-14 to 2026-12-17)
 
-Boards checked: 76 ok, 14 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -8,7 +8,6 @@ Boards checked: 76 ok, 14 failed. Score = entry-level + lane fit + sponsor histo
 | 6 | 2026-12-16 | Western Digital Technologies, Inc. | Undergraduate Finance Rotational Program | San Jose, CA, us | 2026-12-15 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000167321162 |
 | 6 | 2026-12-14 | Micron Technology | New College Grad - Thin Films Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46000946 |
 | 6 | 2026-12-14 | Micron Technology | INTERN - ATE PROCESS ENGINEER ID1 | Boise, Idaho, United States of America | 2026-12-09 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45501731 |
-| 6 | 2026-12-13 | Micron Technology | New College Grad - Photolithography Process Engineer | Boise, Idaho, United States of America | 2026-12-09 | 48 | description not checked | https://micron.eightfold.ai/careers/job/41923169 |
 | 5 | 2026-12-16 | Jabil | Manufacturing Engineer I | Chihuahua | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Chihuahua/Manufacturing-Engineer-I_J2473786 |
 | 5 | 2026-12-16 | Jabil | Quality Engineer I - Jabil Defense and Aerospace | St. Petersburg/Tampa, FL | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Quality-Engineer-I---Jabil-Defense-and-Aerospace_J2475055 |
 | 5 | 2026-12-16 | Jabil | Quality Engineer I | Elmira, NY | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Elmira-NY/Quality-Engineer-I_J2475525 |
