@@ -1,15 +1,17 @@
 # job-radar: new matching postings (first seen 2026-12-14 to 2026-12-17)
 
-Boards checked: 75 ok, 15 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
+| 6 | 2026-12-17 | Micron Technology | MTS Thermal Simulation Engineer, APTD | Boise, Idaho, United States of America | 2026-12-08 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45973070 |
 | 6 | 2026-12-16 | Micron Technology | New College Grad - Night Shift Process Engineer - Thin Films | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46000853 |
 | 6 | 2026-12-16 | Western Digital Technologies, Inc. | Undergraduate Finance Rotational Program | San Jose, CA, us | 2026-12-15 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000167321162 |
 | 6 | 2026-12-14 | Micron Technology | New College Grad - Thin Films Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46000946 |
 | 6 | 2026-12-14 | Micron Technology | INTERN - ATE PROCESS ENGINEER ID1 | Boise, Idaho, United States of America | 2026-12-09 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45501731 |
 | 5 | 2026-12-17 | GlobalFoundries | Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027) | Malta, New York, United States of America | 2026-12-16 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506349 |
 | 5 | 2026-12-17 | GlobalFoundries | Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027) | Malta, New York, United States of America | 2026-12-16 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506354 |
+| 5 | 2026-12-17 | GlobalFoundries | 3DHI-Thermal Technology Development Engineer | Malta, New York, United States of America | 2026-12-15 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980768904569 |
 | 5 | 2026-12-16 | Jabil | Manufacturing Engineer I | Chihuahua | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Chihuahua/Manufacturing-Engineer-I_J2473786 |
 | 5 | 2026-12-16 | Jabil | Quality Engineer I - Jabil Defense and Aerospace | St. Petersburg/Tampa, FL | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Quality-Engineer-I---Jabil-Defense-and-Aerospace_J2475055 |
 | 5 | 2026-12-16 | Jabil | Quality Engineer I | Elmira, NY | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Elmira-NY/Quality-Engineer-I_J2475525 |
