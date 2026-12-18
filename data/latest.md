@@ -1,6 +1,6 @@
 # job-radar: new matching postings (first seen 2026-12-15 to 2026-12-18)
 
-Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
@@ -28,3 +28,4 @@ Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor histo
 | 2 | 2026-12-16 | Jabil | Manufacturing Engineer | St. Petersburg/Tampa, FL | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer_J2474808-1 |
 | 2 | 2026-12-16 | Jabil | Material Flow Engineer - Rotation Program | 4 Locations | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Prince-George-VA/Material-Flow-Engineer---Rotation-Program_J2474140 |
 | 2 | 2026-12-16 | Applied Intuition, Inc. | Supplier Quality Engineer | Sunnyvale | 2026-12-16 | 14 |  | https://jobs.ashbyhq.com/applied/66f7aeee-7048-4925-806b-473a5784d3b1 |
+| 1 | 2026-12-18 | Formlabs | Manufacturing Engineer | Somerville, MA | 2026-12-18 | 3 |  | https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801 |
