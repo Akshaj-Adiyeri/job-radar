@@ -1,4 +1,4 @@
-# job-radar: new matching postings (first seen 2026-12-15 to 2026-12-18)
+# job-radar: new matching postings (first seen 2026-12-16 to 2026-12-19)
 
 Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
 
@@ -29,5 +29,6 @@ Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor histo
 | 2 | 2026-12-16 | Jabil | Manufacturing Engineer | St. Petersburg/Tampa, FL | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/St-PetersburgTampa-FL/Manufacturing-Engineer_J2474808-1 |
 | 2 | 2026-12-16 | Jabil | Material Flow Engineer - Rotation Program | 4 Locations | 2026-12-16 | 13 | description not checked | https://jabil.wd5.myworkdayjobs.com/Jabil_Careers/job/Prince-George-VA/Material-Flow-Engineer---Rotation-Program_J2474140 |
 | 2 | 2026-12-16 | Applied Intuition, Inc. | Supplier Quality Engineer | Sunnyvale | 2026-12-16 | 14 |  | https://jobs.ashbyhq.com/applied/66f7aeee-7048-4925-806b-473a5784d3b1 |
+| 1 | 2026-12-19 | Skydio, Inc. | Flight Test Engineer - Camera Quality | San Mateo, California, United States | 2026-12-18 | 4 |  | https://jobs.ashbyhq.com/skydio/8b79b158-2805-4a5f-b2de-e054850b1f62 |
 | 1 | 2026-12-18 | Formlabs | Manufacturing Engineer | Somerville, MA | 2026-12-18 | 3 |  | https://careers.formlabs.com/job/8500801/apply/?gh_jid=8500801 |
 | 1 | 2026-12-18 | Formlabs | Manufacturing Test Engineer  | Somerville, MA | 2026-12-18 | 3 |  | https://careers.formlabs.com/job/8500887/apply/?gh_jid=8500887 |
