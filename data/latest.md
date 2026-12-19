@@ -4,9 +4,12 @@ Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor histo
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
+| 9 | 2026-12-19 | Micron Technology | New College Grad - Thermals IC Packaging Engineer | Boise, Idaho, United States of America | 2026-12-17 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45973074 |
+| 6 | 2026-12-19 | Applied Materials | New College Grad - Process Engineer - MS/PhD (Spring 2027) | Santa Clara,CA | 2026-12-17 | 92 | description not checked | https://careers.appliedmaterials.com/careers/job/790320176802 |
 | 6 | 2026-12-17 | Micron Technology | MTS Thermal Simulation Engineer, APTD | Boise, Idaho, United States of America | 2026-12-08 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45973070 |
 | 6 | 2026-12-16 | Micron Technology | New College Grad - Night Shift Process Engineer - Thin Films | Manassas, Virginia, United States of America | 2026-12-10 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46000853 |
 | 6 | 2026-12-16 | Western Digital Technologies, Inc. | Undergraduate Finance Rotational Program | San Jose, CA, us | 2026-12-15 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000167321162 |
+| 5 | 2026-12-19 | GlobalFoundries | SMTS - 3DHI-Thermal Technology Development Engineer | Malta, New York, United States of America | 2026-12-15 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980768959153 |
 | 5 | 2026-12-18 | GlobalFoundries | Advanced Manufacturing Equipment Engineer (2027 New College Graduate) | Malta, New York, United States of America | 2026-12-15 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506431 |
 | 5 | 2026-12-17 | GlobalFoundries | Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027) | Malta, New York, United States of America | 2026-12-16 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506349 |
 | 5 | 2026-12-17 | GlobalFoundries | Advanced Manufacturing Engineering Intern, Process & Equipment (Summer 2027) | Malta, New York, United States of America | 2026-12-16 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770506354 |
