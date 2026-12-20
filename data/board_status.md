@@ -1,7 +1,8 @@
 # Board status 2026-12-20
 
-74 boards OK, 16 failed.
+73 boards OK, 17 failed.
 
+- TSMC Arizona (rmk: ro.careers.tsmc.com): ReadTimeout: HTTPSConnectionPool(host='ro.careers.tsmc.com', port=443): Read timed out. (read timeout=30)
 - Rivian (rivian: careers.rivian.com): ConnectTimeout: HTTPSConnectionPool(host='careers.rivian.com', port=443): Max retries exceeded with url: /api/jobs?keywords=&limit=100&p
 - Caterpillar / Solar Turbines (workday: CaterpillarCareers): HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs
 - Jabil (workday: Jabil_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://jabil.wd5.myworkdayjobs.com/wday/cxs/jabil/Jabil_Careers/jobs
