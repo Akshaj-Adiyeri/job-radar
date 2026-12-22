@@ -1,4 +1,4 @@
-# Board status 2026-12-21
+# Board status 2026-12-22
 
 74 boards OK, 16 failed.
 
@@ -12,7 +12,7 @@
 - NVIDIA (workday: NVIDIAExternalCareerSite): HTTPError: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSi
 - Carrier (workday: jobs): HTTPError: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs
 - KLA (workday: Search): HTTPError: 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs
-- Cummins (workday: CumminsCareers): HTTPError: 429 Client Error: Too Many Requests for url: https://cummins.wd1.myworkdayjobs.com/wday/cxs/cummins/CumminsCareers/jobs
+- Cummins (workday: CumminsCareers): HTTPError: 422 Client Error: Unprocessable Entity for url: https://cummins.wd1.myworkdayjobs.com/wday/cxs/cummins/CumminsCareers/jo
 - Trane Technologies (workday: Trane_Technologies_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://tranetechnologies.wd5.myworkdayjobs.com/wday/cxs/tranetechnologies/
 - Honeywell (workday: Honeywell): HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs
 - Vertiv (workday: Vertiv_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
