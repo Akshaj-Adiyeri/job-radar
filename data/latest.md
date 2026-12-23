@@ -4,6 +4,7 @@ Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor histo
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
+| 6 | 2026-12-23 | Micron Technology | Equipment Engineer Intern - VMEC | Manassas, Virginia, United States of America | 2026-12-21 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45389613 |
 | 5 | 2026-12-21 | GlobalFoundries | New Product Development Test Engineer (2027 New College Graduate) | Richardson, Texas, United States of America | 2026-12-21 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770505706 |
 | 5 | 2026-12-21 | GlobalFoundries | New Product Development Test Engineer (2027 New College Graduate) | Richardson, Texas, United States of America | 2026-12-21 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770505719 |
 | 4 | 2026-12-22 | Western Digital Technologies, Inc. | Facilities Engineer (Wafer Fab & Central Utility Plant) | San Jose, CA, us | 2026-12-21 | 51 | description not checked | https://jobs.smartrecruiters.com/westerndigital/744000168319469 |
