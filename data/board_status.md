@@ -1,6 +1,6 @@
 # Board status 2026-12-23
 
-74 boards OK, 16 failed.
+73 boards OK, 17 failed.
 
 - Rivian (rivian: careers.rivian.com): HTTPError: 403 Client Error: Forbidden for url: https://events.riviancareers.com/riviancareersinterim
 - Caterpillar / Solar Turbines (workday: CaterpillarCareers): HTTPError: 429 Client Error: Too Many Requests for url: https://cat.wd5.myworkdayjobs.com/wday/cxs/cat/CaterpillarCareers/jobs
@@ -18,3 +18,4 @@
 - Vertiv (workday: Vertiv_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
 - Lam Research (workday: LAM): HTTPError: 429 Client Error: Too Many Requests for url: https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs
 - Westinghouse Electric (workday: Westinghouse): HTTPError: 429 Client Error: Too Many Requests for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westinghou
+- Triad National Security, Llc (ashby: triad): HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/triad?includeCompensation=false
