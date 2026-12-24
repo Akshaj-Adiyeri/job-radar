@@ -4,6 +4,7 @@ Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor histo
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
+| 6 | 2026-12-24 | Micron Technology | New College Grad - PCVD Process Engineer | Boise, Idaho, United States of America | 2026-12-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46355319 |
 | 6 | 2026-12-23 | Micron Technology | Equipment Engineer Intern - VMEC | Manassas, Virginia, United States of America | 2026-12-21 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45389613 |
 | 6 | 2026-12-23 | Micron Technology | New College Grad - Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-18 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46201955 |
 | 5 | 2026-12-21 | GlobalFoundries | New Product Development Test Engineer (2027 New College Graduate) | Richardson, Texas, United States of America | 2026-12-21 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770505706 |
