@@ -13,9 +13,9 @@
 - Carrier (workday: jobs): HTTPError: 429 Client Error: Too Many Requests for url: https://carrier.wd5.myworkdayjobs.com/wday/cxs/carrier/jobs/jobs
 - KLA (workday: Search): HTTPError: 429 Client Error: Too Many Requests for url: https://kla.wd1.myworkdayjobs.com/wday/cxs/kla/Search/jobs
 - Cummins (workday: CumminsCareers): HTTPError: 422 Client Error: Unprocessable Entity for url: https://cummins.wd1.myworkdayjobs.com/wday/cxs/cummins/CumminsCareers/jo
-- Trane Technologies (workday: Trane_Technologies_Careers): HTTPError: 422 Client Error: Unprocessable Entity for url: https://tranetechnologies.wd5.myworkdayjobs.com/wday/cxs/tranetechnologi
-- Honeywell (workday: Honeywell): HTTPError: 422 Client Error: Unprocessable Entity for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/job
-- Vertiv (workday: Vertiv_Careers): HTTPError: 422 Client Error: Unprocessable Entity for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
-- Lam Research (workday: LAM): HTTPError: 422 Client Error: Unprocessable Entity for url: https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs
-- Westinghouse Electric (workday: Westinghouse): HTTPError: 422 Client Error: Unprocessable Entity for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westing
+- Trane Technologies (workday: Trane_Technologies_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://tranetechnologies.wd5.myworkdayjobs.com/wday/cxs/tranetechnologies/
+- Honeywell (workday: Honeywell): HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs
+- Vertiv (workday: Vertiv_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
+- Lam Research (workday: LAM): HTTPError: 429 Client Error: Too Many Requests for url: https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs
+- Westinghouse Electric (workday: Westinghouse): HTTPError: 429 Client Error: Too Many Requests for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westinghou
 - Triad National Security, Llc (ashby: triad): HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/triad?includeCompensation=false
