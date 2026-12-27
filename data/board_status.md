@@ -17,5 +17,5 @@
 - Honeywell (workday: Honeywell): HTTPError: 429 Client Error: Too Many Requests for url: https://honeywell.wd5.myworkdayjobs.com/wday/cxs/honeywell/Honeywell/jobs
 - Vertiv (workday: Vertiv_Careers): HTTPError: 429 Client Error: Too Many Requests for url: https://vertiv.wd1.myworkdayjobs.com/wday/cxs/vertiv/Vertiv_Careers/jobs
 - Lam Research (workday: LAM): HTTPError: 429 Client Error: Too Many Requests for url: https://lamresearch.wd1.myworkdayjobs.com/wday/cxs/lamresearch/LAM/jobs
-- Westinghouse Electric (workday: Westinghouse): HTTPError: 429 Client Error: Too Many Requests for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westinghou
+- Westinghouse Electric (workday: Westinghouse): HTTPError: 422 Client Error: Unprocessable Entity for url: https://westinghouse.wd1.myworkdayjobs.com/wday/cxs/westinghouse/Westing
 - Triad National Security, Llc (ashby: triad): HTTPError: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/triad?includeCompensation=false
