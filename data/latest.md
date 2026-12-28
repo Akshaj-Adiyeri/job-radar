@@ -1,8 +1,8 @@
-# job-radar: new matching postings (first seen 2026-12-24 to 2026-12-27)
+# job-radar: new matching postings (first seen 2026-12-25 to 2026-12-28)
 
-Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 74 ok, 16 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
-| 6 | 2026-12-24 | Micron Technology | New College Grad - PCVD Process Engineer | Boise, Idaho, United States of America | 2026-12-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46355319 |
-| 3 | 2026-12-24 | GlobalFoundries | Engineer - Facilities Engineering | Essex Junction, Vermont, United States of America | 2026-12-22 | 18 | description not checked | https://globalfoundries.eightfold.ai/careers/job/563980770641855 |
+| 2 | 2026-12-28 | Hewlett Packard Enterprise | Mechanical Manufacturing Engineer | Aguadilla, Puerto Rico, Puerto Rico | 2026-12-09 | 3 | description not checked | https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Aguadilla-Puerto-Rico-Puerto-Rico/Mechanical-Manufacturing-Engineer_1214334-2 |
+| 2 | 2026-12-28 | Hewlett Packard Enterprise | Mechanical Manufacturing Engineer | Sunnyvale, California, United States of America | 2026-12-16 | 3 | description not checked | https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/NPI-Manufacturing-Engineer_1219643-2 |
