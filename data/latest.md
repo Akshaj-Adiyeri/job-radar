@@ -1,11 +1,12 @@
 # job-radar: new matching postings (first seen 2026-12-27 to 2026-12-30)
 
-Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor history.
+Boards checked: 72 ok, 18 failed. Score = entry-level + lane fit + sponsor history.
 
 | Score | First seen | Company | Role | Location | Posted | Sponsor eng LCAs | Flags | Link |
 |---|---|---|---|---|---|---|---|---|
 | 7 | 2026-12-28 | KLA | Mechanical Engineering Intern | USA-CA-Milpitas-KLA | 2026-12-22 | 100 | description not checked | https://kla.wd1.myworkdayjobs.com/Search/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790-1 |
 | 7 | 2026-12-28 | KLA | Mechanical Design Engineer Intern | Milpitas, CA | 2026-12-11 | 100 | description not checked | https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechanical-Design-Engineer-Intern_2643835-2 |
+| 6 | 2026-12-30 | Micron Technology | Intern - RDA Application Engineer | Boise, Idaho, United States of America | 2026-12-28 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45050320 |
 | 6 | 2026-12-29 | Micron Technology | New College Grad - Thin Films Fab Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46358326 |
 | 6 | 2026-12-28 | Carrier | Mechanical Engineering – Co-op | CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA | 2026-12-11 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795 |
 | 5 | 2026-12-28 | Carrier | Quality Engineer Intern - Summer | CAT02: Carrier -Collierville, 97 South Byhalia Road, Collierville, TN, 38017 USA | 2026-12-21 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/CAT02-Carrier--Collierville-97-South-Byhalia-Road-Collierville-TN-38017-USA/Quality-Engineer-Intern---Summer_30224385 |
