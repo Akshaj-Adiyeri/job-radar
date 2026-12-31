@@ -1,4 +1,4 @@
-# job-radar: new matching postings (first seen 2026-12-27 to 2026-12-30)
+# job-radar: new matching postings (first seen 2026-12-28 to 2026-12-31)
 
 Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor history.
 
@@ -6,6 +6,7 @@ Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor histo
 |---|---|---|---|---|---|---|---|---|
 | 7 | 2026-12-28 | KLA | Mechanical Engineering Intern | USA-CA-Milpitas-KLA | 2026-12-22 | 100 | description not checked | https://kla.wd1.myworkdayjobs.com/Search/job/USA-CA-Milpitas-KLA/Mechanical-Engineering-Intern_2643790-1 |
 | 7 | 2026-12-28 | KLA | Mechanical Design Engineer Intern | Milpitas, CA | 2026-12-11 | 100 | description not checked | https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechanical-Design-Engineer-Intern_2643835-2 |
+| 6 | 2026-12-31 | Micron Technology | New College Grad - Diffusion Process Engineer | Boise, Idaho, United States of America | 2026-12-29 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46439148 |
 | 6 | 2026-12-30 | Micron Technology | Intern - RDA Application Engineer | Boise, Idaho, United States of America | 2026-12-28 | 48 | description not checked | https://micron.eightfold.ai/careers/job/45050320 |
 | 6 | 2026-12-29 | Micron Technology | New College Grad - Thin Films Fab Equipment Engineer | Manassas, Virginia, United States of America | 2026-12-23 | 48 | description not checked | https://micron.eightfold.ai/careers/job/46358326 |
 | 6 | 2026-12-28 | Carrier | Mechanical Engineering – Co-op | CAV20: ALC - Virginia, 4948 Dominion Boulevard, Glen Allen, VA, 23060 USA | 2026-12-11 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/CAV20-ALC---Virginia-4948-Dominion-Boulevard-Glen-Allen-VA-23060-USA/Mechanical-Engineering---Co-op_30223795 |
@@ -23,3 +24,4 @@ Boards checked: 73 ok, 17 failed. Score = entry-level + lane fit + sponsor histo
 | 2 | 2026-12-28 | Carrier | Field Engineer - Automated Logic | CAG15: AL Georgia (SAV), 529 Stephenson Avenue, Savannah, GA, 31405 USA | 2026-12-07 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/CAG15-AL-Georgia-SAV-529-Stephenson-Avenue-Savannah-GA-31405-USA/Field-Engineer---Automated-Logic_30217454 |
 | 2 | 2026-12-28 | Carrier | Building Automations Field Engineer | CAF43: AL Florida (MCO), 7305 Greenbriar Parkway, Orlando, FL, 32819 USA | 2026-12-15 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/CAF43-AL-Florida-MCO-7305-Greenbriar-Parkway-Orlando-FL-32819-USA/Building-Automations-Field-Engineer_30222523 |
 | 2 | 2026-12-28 | Carrier | Field Engineer-Automated Logic | NV24: 300 E 2nd Street, Reno, NV, 89501 USA | 2026-12-08 | 6 | description not checked | https://carrier.wd5.myworkdayjobs.com/jobs/job/NV24-300-E-2nd-Street-Reno-NV-89501-USA/Field-Engineer-Automated-Logic_30222474-1 |
+| 0 | 2026-12-31 | SK hynix America | FAB Manufacturing Engineer | West Lafayette, IN | 2026-12-31 |  |  | https://job-boards.greenhouse.io/skhynixamerica/jobs/5522094008 |
